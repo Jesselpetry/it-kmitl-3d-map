@@ -99,6 +99,8 @@ git lfs pull
 
 ### 4. เปิดเล่นบนเว็บ (Interactive 3D Web Explorer ใน `web/`)
 
+- **Live Demo:** **[https://it-kmitl-3d-map.vercel.app](https://it-kmitl-3d-map.vercel.app)**
+
 > **หมายเหตุ (Work in Progress):** เว็บสำรวจ 3 มิติและโมเดลชุดนี้เป็นเวอร์ชันทดสอบที่ยังอยู่ระหว่างพัฒนา รายละเอียดบางจุดอาจยังไม่สมบูรณ์หรืออาจแตกต่างจากสถานที่จริง
 
 เว็บแอป **Next.js + Tailwind CSS + shadcn/ui + React Three Fiber** สำหรับเปิดสำรวจคณะไอทีแบบ Interactive บนเบราว์เซอร์ (หมุนดูแผนที่, กดบินไปยัง 16 จุดจาก Sidebar, สลับเวลา 4 ช่วง `Day / Gold / Sunset / Night`, ตั้งค่ากราฟิกได้ตั้งแต่ `Low` ถึง `Ultra 2K` พร้อมแถบวัด FPS สด และกด **"ลงไปเดินเล่น"** ด้วย `WASD` + ลากเมาส์)
