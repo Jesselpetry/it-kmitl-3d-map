@@ -20,11 +20,7 @@ const kanit = Kanit({
 function resolveSiteUrl(): string {
   const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (explicit) return explicit;
-  const vercelProd = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
-  if (vercelProd) return `https://${vercelProd}`;
-  const vercelUrl = process.env.VERCEL_URL?.trim();
-  if (vercelUrl) return `https://${vercelUrl}`;
-  return "http://localhost:3000";
+  return "https://it3d.chatan.in.th";
 }
 
 const SITE_URL = resolveSiteUrl();

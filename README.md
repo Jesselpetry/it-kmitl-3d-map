@@ -99,7 +99,7 @@ git lfs pull
 
 ### 4. เปิดเล่นบนเว็บ (Interactive 3D Web Explorer ใน `web/`)
 
-- **Live Demo:** **[https://it-kmitl-3d-map.vercel.app](https://it-kmitl-3d-map.vercel.app)**
+- **Live Demo:** **[https://it3d.chatan.in.th](https://it3d.chatan.in.th)**
 
 > **หมายเหตุ (Work in Progress):** เว็บสำรวจ 3 มิติและโมเดลชุดนี้เป็นเวอร์ชันทดสอบที่ยังอยู่ระหว่างพัฒนา รายละเอียดบางจุดอาจยังไม่สมบูรณ์หรืออาจแตกต่างจากสถานที่จริง
 
