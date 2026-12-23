@@ -106,7 +106,7 @@
 
 ## Poly Haven
 
-texture และท้องฟ้าของโมเดล `kmitl_exterior` สัญญาอนุญาต [CC0 1.0](https://polyhaven.com/license) ไฟล์อยู่ใน `shared/blender/cc0/` ไม่ขึ้น git `./studio build-kmitl` โหลดไฟล์ที่ขาดและตรวจ md5 ให้เอง รายชื่อกับค่า md5 อยู่ใน `engine/blender/kmitl_exterior/assets.py` หน้าต้นทางของแต่ละชื่อคือ `https://polyhaven.com/a/<ชื่อ>`
+texture และท้องฟ้าของโมเดล `kmitl_exterior` สัญญาอนุญาต [CC0 1.0](https://polyhaven.com/license) ไฟล์อยู่ใน `assets/cc0/` ไม่ขึ้น git `./map build` โหลดไฟล์ที่ขาดและตรวจ md5 ให้เอง รายชื่อกับค่า md5 อยู่ใน `src/kmitl_exterior/assets.py` หน้าต้นทางของแต่ละชื่อคือ `https://polyhaven.com/a/<ชื่อ>`
 
 | ใช้ทำ | ชื่อใน Poly Haven |
 |---|---|

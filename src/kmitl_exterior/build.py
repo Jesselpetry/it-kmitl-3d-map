@@ -169,7 +169,7 @@ def notes():
 
 
 def presets():
-    """Camera table (models/cameras.json) for external engines such as ai-video-generator."""
+    """Camera table (models/cameras.json) for external Blender and web viewers."""
     path = os.path.join(MODELS, 'cameras.json')
     db = {}
     if os.path.exists(path):

@@ -38,13 +38,7 @@ git lfs pull
 
 โมเดลเต็มใช้ RAM ราว 4 ถึง 6 GB เครื่องที่มี 16 GB ควรเปิด Blender พร้อมกันไม่เกิน 2 ตัว
 
-## ใช้ผ่าน `./studio`
-
-```bash
-./studio bg shared kmitl_exterior --view frontLawn --style vivid --mood gold
-```
-
-ภาพไปอยู่ที่ `shared/blender/plates/kmitl_exterior_<มุม>.png` เลือก `--style vivid` (สมจริง) หรือ `toon` (การ์ตูนมีเส้นหมึก) และ `--mood day|gold|sunset|night`
+## มุมกล้องมาตรฐาน 16 มุม (`models/cameras.json`)
 
 | มุม | เห็นอะไร |
 |---|---|
@@ -86,7 +80,7 @@ git lfs pull
 - **โลโก้คณะ:** ผนังหอฝั่งตะวันตก กระจกประตูตะวันออก และป้าย iT FOOD CENTER สีตรงกับไฟล์ต้นฉบับหลังผ่าน AgX
 - **รอบอาคาร:** ถนน รั้ว ป้าย รถ ต้นไม้ น้ำพุ อาคารในสถาบัน และเมืองรัศมี 1.7 กม.
 - **ท้องฟ้า 4 แบบ:** แต่ละแบบมีดวงอาทิตย์ หมอก และ exposure ของตัวเอง
-- **เอนจิน:** ใช้ได้ทั้งแบบ vivid และ toon ผ่าน `./studio bg` ชื่อมุมกล้องเดิมใช้ได้ครบ
+- **มุมกล้องมาตรฐาน:** รองรับมุมกล้อง 16 มุมครบใน `models/cameras.json` และ `web/src/data/cameras_yup.json`
 - **เว็บ 3D Explorer (`web/`):** เพิ่มสคริปต์ [`src/kmitl_exterior/export_web.py`](../src/kmitl_exterior/export_web.py) (`./map export-web`) แปลง `.blend` → `web/public/models/kmitl_web.glb` (~8.3 MB, Draco + WebP, 247 materials ครบทุกสี) พร้อมเว็บ Next.js + shadcn/ui + React Three Fiber (ธีมขาวคลีน, Padded Left Sidebar 16 จุด, สลับ 4 ช่วงเวลา และโหมดเดินเล่น `WASD` + BVH collision)
 
 ตัวตรวจไฟล์รุ่นนี้ได้ 0 ปัญหา: 1,260 object, 806,801 face, 252 วัสดุ, ไฟ 78 ดวง ภาพ 26 ไฟล์ pack ครบ และไม่มีผิวซ้อนระนาบเดียวกัน
@@ -129,8 +123,7 @@ git lfs pull
 
 - **เปิดตรวจใน Blender GUI:** ยังไม่ได้เปิดไฟล์จริงใน Blender GUI ด้วยตาเปล่าแล้วสลับครบทั้ง 4 Scene (`KMITL 1 Day` ถึง `KMITL 4 Night`) เพื่อยืนยัน Viewport และเวลา compile shader ครั้งแรก (ตรวจไฟล์ผ่าน headless `check.py` แล้วได้ 0 ปัญหา)
 - **Cycles (Path Tracing) หลังรวมทุกส่วน:** ยังไม่ได้เรนเดอร์ตรวจ Cycles หลังแก้รอบล่าสุดของ `sky.py`, `town.py`, `plants.py` และ `lamps.py` (ก่อนหน้านี้ตรวจแยกส่วนที่ `T11`, `T08`, `H_N`, `S_NW`, `O_W`, `H_W` แล้วไม่พบพิกเซลเสีย แต่ไฟโถงกลางคืนสว่างไปใน Cycles)
-- **มุมกล้องที่ยังไม่ได้เรนเดอร์ในรุ่นนี้:** ชุดตรวจ 16 ภาพ (`check_sheet.jpg`) และ `./studio bg` ตรวจแล้ว 11 มุม (`aerialOut`, `aerialGold`, `frontLawn`, `eastLotLow` + Vios, `entrancePortal`, `westGate`, `canteenPlaza`, `canteenHall`, `lobby`, `lobbyEast` และ `wide`) ยังไม่ได้เรนเดอร์ตรวจมุม `undercroft`, `chalongKrung`, `canteenEntrance`, `canteenSide`, `canteenStalls` ในรุ่นสุดท้าย และยังไม่ได้จับเวลา vivid ของฉาก `sunset` กับ `night` ครบทุกมุม
-- **เรนเดอร์วิดีโอเต็มเรื่อง (`./studio run`):** ทดสอบผ่าน `./studio bg` แล้วทั้ง vivid (6 มุม) และ toon (2 มุม) แต่ยังไม่ได้ทดลองเรนเดอร์ช็อตเคลื่อนไหวเต็มเรื่องผ่าน `./studio run`
+- **มุมกล้องที่ยังไม่ได้เรนเดอร์ตรวจเพิ่มเติม:** ชุดตรวจ 16 ภาพ (`check_sheet.jpg`) และอัลบั้ม 26 มุมใน `showcase/` ตรวจครบแล้ว ยังเหลือการเรนเดอร์ตรวจ Cycles รอบสุดท้ายในบางมุม (`undercroft`, `chalongKrung`, `canteenEntrance`, `canteenSide`, `canteenStalls`)
 
 ## วัดจริงแค่ไหน
 

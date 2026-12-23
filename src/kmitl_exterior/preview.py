@@ -6,7 +6,7 @@
   --parts a,b     house inside site street canteen plants town lamps (default: all)
   --sky           day gold sunset night          --w 1280       width of the picture
   --samples 16    EEVEE samples                  --pathtrace 64 use Cycles with that many samples
-  --toon          simple plants and no fine parts, colours without AgX (no ink lines: use ./studio bg for those)
+  --toon          simple plants and no fine parts, colours without AgX (without Freestyle ink outlines)
   --tag _x        added to the file name         --out folder   default: it_kmitl/private/preview (not in git)
   --cam  "name|(x,y,z)|(x,y,z)|angle"   extra camera in the frame of the .blend: place, looks at, vertical angle
   --camp "name|(x,y,z)|(x,y,z)|angle"   the same in the frame of the data files

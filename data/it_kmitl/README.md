@@ -120,11 +120,9 @@ P=_dropzone/02_location_references/it_kmitl/blender
 โค้ดอยู่ใน `src/kmitl_exterior/` อ่านขนาดจาก `building.json`, `site.json`, `surroundings_traced.json` และ `surroundings_wide.json` ใน `data/` ส่วนโรงอาหารในไฟล์เดียวกันมีชุดข้อมูลแยกที่ [it_canteen/](../it_canteen/)
 
 1. แก้ตัวเลขใน `data/` หรือแก้โค้ด แล้วรัน `./map build` คำสั่งนี้เขียนทับ `models/kmitl_exterior.blend` ทั้งไฟล์ ถ้าแก้ไฟล์ด้วยมือไว้ ให้ Save As เป็นชื่ออื่นก่อน
-2. มุมกล้องอยู่ในตาราง `CAMERAS` ของ `build.py` คำสั่งเดียวกันเขียนลง `shared/blender/models/v1_cameras.json` ให้ ห้ามเปลี่ยนชื่อมุม เพราะโปรเจกต์วิดีโอเดิมอ้างชื่อพวกนี้
-3. ดูภาพเร็ว ๆ โดยไม่แตะไฟล์จริงด้วย `src/kmitl_exterior/preview.sh` วิธีใช้อยู่ในข้อ 5 ของ[แผน](../../docs/BUILD_PLAN.md) กล้อง `T01`, `T02` เป็นต้น ตรงกับภาพจริง `private/matched/tour_01.jpg`, `tour_02.jpg`
-4. `./studio import-v1` ข้ามโมเดลนี้ เพราะรายการของมันใน `v1_cameras.json` มีช่อง `source`
-5. รถ Vios จะโผล่เฉพาะฉากชื่อ `kmitl_exterior` เมื่อใส่ `--include-vios` ตำแหน่งรถอยู่ใน `load_blend_location()` ของ `engine/blender/locations.py`
-6. เส้นรอยต่อผนังในบล็อกเอาต์ห่างผนังแค่ 0.008 ม. ใช้ดูตำแหน่งเท่านั้น
+2. มุมกล้องอยู่ในตาราง `CAMERAS` ของ `src/kmitl_exterior/build.py` คำสั่งเดียวกันเขียนลง `models/cameras.json` ให้ ห้ามเปลี่ยนชื่อมุมเดิมเพื่อไม่ให้กระทบโปรเจกต์ที่อ้างอิงชื่อมุมพวกนี้
+3. ดูภาพเร็ว ๆ โดยไม่แตะไฟล์จริงด้วย `./map preview` (ดูตัวเลือกใน `src/kmitl_exterior/preview.py`) กล้อง `T01`, `T02` เป็นต้น ตรงกับภาพจริง `private/matched/tour_01.jpg`, `tour_02.jpg`
+4. เส้นรอยต่อผนังในบล็อกเอาต์ห่างผนังแค่ 0.008 ม. ใช้ดูตำแหน่งเท่านั้น
 
 ## ฉากตั้งในปีไหน
 

@@ -15,7 +15,7 @@
 
 > **Open Source · Work in Progress (`v0.2.0`):** โปรเจกต์นี้เปิดเป็น Open Source ภายใต้ [MIT License](LICENSE) และยังอยู่ระหว่างพัฒนาต่อเนื่อง ยินดีต้อนรับ Pull Request ทั้งฝั่ง 3D Blender และเว็บ Next.js — อ่านคู่มือร่วมพัฒนาที่ [CONTRIBUTING.md](CONTRIBUTING.md) และมาตรฐานเวอร์ชันที่ [VERSION.md](VERSION.md)
 
-คลังแมพ 3D ส่วนกลางสำหรับแชร์ใช้งานร่วมกันในโปรเจกต์ละคร AI (`ai-video-generator`), แอนิเมชัน, เกม และการนำเสนอ 3 มิติ — สร้างทั้งหมดจากข้อมูลที่วัดจริง (`data/`) และโค้ด Python (`src/`) พร้อมท้องฟ้า 4 ช่วงเวลา, โถงทางเข้าจริง, โรงอาหารทั้งภายนอกและภายใน, พื้นที่รอบอาคาร และเมืองรอบข้างรัศมี 1.7 กม.
+คลังแมพ 3D Open Source สำหรับแอนิเมชัน, เกม, เว็บ 3 มิติ และการนำเสนอสถาปัตยกรรม — สร้างทั้งหมดจากข้อมูลที่วัดจริง (`data/`) และโค้ด Python (`src/`) พร้อมท้องฟ้า 4 ช่วงเวลา, โถงทางเข้าจริง, โรงอาหารทั้งภายนอกและภายใน, พื้นที่รอบอาคาร และเมืองรอบข้างรัศมี 1.7 กม.
 
 <div align="center">
   <img src="showcase/01_Hero_Front_Lawn_Day.jpg" alt="IT KMITL 3D Model Hero View" width="880"/>
@@ -145,16 +145,14 @@ pnpm dev                        # เปิดดูที่ http://localhost:3
 
 ---
 
-## การเชื่อมต่อเข้ากับ `Chatan Video Engine` (และโปรเจกต์ละคร AI อื่นๆ)
+## การนำไปใช้งานในโปรเจกต์ Blender / เอนจิน 3D ภายนอก
 
-โมเดลใน `models/kmitl_exterior.blend` ออกแบบให้มีคอลเลกชันบนสุดชื่อ `kmitl_exterior` และ World ที่มี custom property `mood` (`day`, `gold`, `sunset`, `night`) เพื่อให้เอนจินภายนอก append ไปใช้ได้ทันที
+โมเดลใน `models/kmitl_exterior.blend` ออกแบบให้มีคอลเลกชันบนสุดชื่อ `kmitl_exterior`, ตารางมุมกล้องมาตรฐาน 16 มุมใน `models/cameras.json` และ World ที่มี custom property `mood` (`day`, `gold`, `sunset`, `night`) เพื่อให้โปรเจกต์ Blender, เกม หรือเอนจินภายนอก append ไปใช้งานต่อได้ทันที
 
 ```bash
-# ซิงก์โมเดล + มุมกล้องไปยัง repo Chatan Video Engine ที่อยู่โฟลเดอร์ข้างๆ
-./map sync ../chatan-video-engine
+# ซิงก์ไฟล์ .blend + มุมกล้องไปยังโฟลเดอร์โปรเจกต์ภายนอกที่ต้องการ
+./map sync <target-project-dir>
 ```
-
-หรือจากฝั่ง `Chatan Video Engine` (`chatan-video-engine`) สามารถรัน `./studio sync-kmitl` (หรือ `./studio build-kmitl`) ได้เช่นกัน และเปิดทั้ง 2 repo พร้อมกันได้ผ่าน `chatan_video_engine.code-workspace`
 
 ---
 

@@ -9,7 +9,7 @@
 
 ## 2. กติกาสำคัญที่ห้ามละเมิด
 - **Code-Driven Single Source of Truth:** แก้ใน `src/kmitl_exterior/*.py` และ `data/*/data/*.json` แล้วสร้าง `.blend` ใหม่ด้วย `./map build` ห้ามแก้ `.blend` ด้วยมือแล้วทิ้งโค้ดให้ไม่ตรงกัน
-- **ห้ามเปลี่ยนชื่อคอลเลกชันบนสุด `kmitl_exterior` และชื่อมุมกล้องเดิมใน `CAMERAS`** เพราะเอนจินภายนอก (`ai-video-generator`) append ด้วยชื่อนี้
+- **ห้ามเปลี่ยนชื่อคอลเลกชันบนสุด `kmitl_exterior` และชื่อมุมกล้องเดิมใน `CAMERAS`** เพื่อให้ไฟล์และโปรเจกต์ภายนอกที่ append ไปใช้งานยังคงอ้างอิงชื่อเดิมได้ครบ
 - **QA Gate ก่อนส่งงานทุกครั้ง:**
   - รัน `python3 -m py_compile src/*.py src/kmitl_exterior/*.py`
   - รัน `./map build` แล้วตามด้วย `./map check` ต้องได้ **`RESULT 0 problems`**
