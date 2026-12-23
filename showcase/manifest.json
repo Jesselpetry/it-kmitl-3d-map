@@ -1,0 +1,158 @@
+[
+  {
+    "file": "01_Hero_Front_Lawn_Day.jpg",
+    "mood": "day",
+    "category": "มุมหลักหน้าอาคาร",
+    "title": "หน้าคณะไอที สจล. และสระน้ำพุ (กลางวัน)"
+  },
+  {
+    "file": "02_Hero_Front_Lawn_Gold.jpg",
+    "mood": "gold",
+    "category": "มุมหลักหน้าอาคาร",
+    "title": "หน้าคณะไอที สจล. แสงเย็นแดดทอง"
+  },
+  {
+    "file": "03_Hero_Front_Lawn_Night.jpg",
+    "mood": "night",
+    "category": "มุมหลักหน้าอาคาร",
+    "title": "หน้าคณะไอที สจล. และไฟโถงกลางคืน"
+  },
+  {
+    "file": "04_Entrance_Portal_Day.jpg",
+    "mood": "day",
+    "category": "มุมหลักหน้าอาคาร",
+    "title": "บันไดทางเข้าและโถงกระจกโค้ง (กลางวัน)"
+  },
+  {
+    "file": "05_Entrance_Terrace_Night.jpg",
+    "mood": "night",
+    "category": "มุมหลักหน้าอาคาร",
+    "title": "ระเบียงทางเข้ามองทะลุโถงและโลโก้ประตู (กลางคืน)"
+  },
+  {
+    "file": "06_South_Facade_Full_Day.jpg",
+    "mood": "day",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "ด้านหน้าอาคารฝั่งทิศใต้เต็มแนว (ถนนฉลองกรุง)"
+  },
+  {
+    "file": "07_East_Side_CarPark_Day.jpg",
+    "mood": "day",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "ด้านข้างฝั่งตะวันออกจากลานจอดรถ"
+  },
+  {
+    "file": "08_West_Gate_KMITL_Fight_Day.jpg",
+    "mood": "day",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "ซุ้มประตู KMITL FIGHT ฝั่งตะวันตก (กลางวัน)"
+  },
+  {
+    "file": "09_West_Gate_Sunset.jpg",
+    "mood": "sunset",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "ซุ้มประตู KMITL FIGHT ยามพระอาทิตย์ตก"
+  },
+  {
+    "file": "10_West_Side_Logo_Tower_Day.jpg",
+    "mood": "day",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "ด้านตะวันตกเฉียงใต้และผนังโลโก้ IT KMITL"
+  },
+  {
+    "file": "11_North_Rear_Facade_Day.jpg",
+    "mood": "day",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "ด้านหลังอาคารฝั่งทิศเหนือ"
+  },
+  {
+    "file": "12_Chalong_Krung_Road_Sunset.jpg",
+    "mood": "sunset",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "มุมจากถนนฉลองกรุงยามเย็น"
+  },
+  {
+    "file": "13_Undercroft_Hall_Day.jpg",
+    "mood": "day",
+    "category": "วิวไซต์รอบอาคาร",
+    "title": "โถงใต้ถุนอาคารฝั่งตะวันตก"
+  },
+  {
+    "file": "14_Aerial_Campus_SE_Day.jpg",
+    "mood": "day",
+    "category": "มุมสูงและภาพรวมไซต์",
+    "title": "มุมสูงทิศตะวันออกเฉียงใต้ (กลางวัน)"
+  },
+  {
+    "file": "15_Aerial_Campus_SE_Sunset.jpg",
+    "mood": "sunset",
+    "category": "มุมสูงและภาพรวมไซต์",
+    "title": "มุมสูงทิศตะวันออกเฉียงใต้ (พระอาทิตย์ตก)"
+  },
+  {
+    "file": "16_Aerial_Campus_SE_Night.jpg",
+    "mood": "night",
+    "category": "มุมสูงและภาพรวมไซต์",
+    "title": "มุมสูงทิศตะวันออกเฉียงใต้ (กลางคืน)"
+  },
+  {
+    "file": "17_Aerial_Back_NW_Gold.jpg",
+    "mood": "gold",
+    "category": "มุมสูงและภาพรวมไซต์",
+    "title": "มุมสูงด้านหลัง เห็นแผงโซลาร์และโรงอาหาร (แดดทอง)"
+  },
+  {
+    "file": "18_Aerial_High_City_Gold.jpg",
+    "mood": "gold",
+    "category": "มุมสูงและภาพรวมไซต์",
+    "title": "มุมสูงไกล เห็นสถาบันและเมืองรอบข้าง 1.7 กม."
+  },
+  {
+    "file": "19_Lobby_Interior_Stairs_Day.jpg",
+    "mood": "day",
+    "category": "ภายในโถงทางเข้า",
+    "title": "โถงทางเข้ามองไปทางบันไดและป้าย KMITL FIGHT (กลางวัน)"
+  },
+  {
+    "file": "20_Lobby_Interior_Stairs_Night.jpg",
+    "mood": "night",
+    "category": "ภายในโถงทางเข้า",
+    "title": "โถงทางเข้าเปิดไฟ (กลางคืน)"
+  },
+  {
+    "file": "21_Lobby_Interior_Entrance_Day.jpg",
+    "mood": "day",
+    "category": "ภายในโถงทางเข้า",
+    "title": "โถงทางเข้ามองย้อนไปทางประตูกระจกและป้าย IT KMITL"
+  },
+  {
+    "file": "22_Canteen_Front_Day.jpg",
+    "mood": "day",
+    "category": "โรงอาหาร iT FOOD CENTER",
+    "title": "ด้านหน้าโรงอาหารและป้าย iT FOOD CENTER (กลางวัน)"
+  },
+  {
+    "file": "23_Canteen_Front_Night.jpg",
+    "mood": "night",
+    "category": "โรงอาหาร iT FOOD CENTER",
+    "title": "ด้านหน้าโรงอาหารเปิดไฟ (กลางคืน)"
+  },
+  {
+    "file": "24_Canteen_Side_SW_Day.jpg",
+    "mood": "day",
+    "category": "โรงอาหาร iT FOOD CENTER",
+    "title": "มุมข้างโรงอาหารฝั่งตะวันตกเฉียงใต้"
+  },
+  {
+    "file": "25_Canteen_Interior_Hall_Day.jpg",
+    "mood": "day",
+    "category": "โรงอาหาร iT FOOD CENTER",
+    "title": "ภายในโถงโรงอาหาร โต๊ะ 72 ตัว และระเบียงชั้น 2"
+  },
+  {
+    "file": "26_Canteen_Interior_Stalls_Day.jpg",
+    "mood": "day",
+    "category": "โรงอาหาร iT FOOD CENTER",
+    "title": "แถวร้านค้าและเคาน์เตอร์ในโรงอาหาร"
+  }
+]

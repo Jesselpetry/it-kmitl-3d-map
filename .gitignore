@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Python caches
+**/__pycache__/
+*.pyc
+
+# Blender backups
+**/*.blend1
+**/*.blend2
+
+# CC0 Poly Haven textures & EXR skies (auto-downloaded by `./map build`)
+assets/cc0/
+
+# Copyrighted / private reference photos & local preview renders (never push)
+data/it_kmitl/private/
+data/it_canteen/private/
+data/it_kmitl/blender/*.blend
+
+# Local temporary renders
+renders/
+tmp/

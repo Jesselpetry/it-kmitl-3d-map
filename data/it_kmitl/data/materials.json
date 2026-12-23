@@ -1,0 +1,411 @@
+{
+ "schema": "it_kmitl_materials/1",
+ "color_space": "sRGB hex",
+ "note": "base_color is a suggested albedo. seen_in_photos holds raw pixel colours, so it includes light, sky and camera processing.",
+ "materials": [
+  {
+   "id": "wall_white",
+   "name_th": "กระเบื้องโมเสกสีขาวแผ่นเล็ก",
+   "base_color": "#DAD8D1",
+   "roughness": 0.55,
+   "metallic": 0,
+   "used_on": "all outside walls, slabs, columns and towers",
+   "seen_in_photos": {
+    "sun": [
+     "#DDDAD9",
+     "#D9D7D0",
+     "#D6D8CD"
+    ],
+    "shade": [
+     "#A7A7AB",
+     "#9B9C9D",
+     "#8B8A88"
+    ],
+    "overcast": [
+     "#B1B5B8",
+     "#9AA2A0",
+     "#CAD1D1"
+    ]
+   },
+   "note": "Small white mosaic tile, about 5 cm, not painted plaster. Looks smooth from far away, the grid shows up within about 10 m. Wide white joints cut it into 4 m panels. Faint grey rain streaks under the slabs."
+  },
+  {
+   "id": "glass_ribbon",
+   "name_th": "กระจกแถบหน้าต่าง",
+   "base_color": "#3E6A92",
+   "roughness": 0.08,
+   "metallic": 0,
+   "used_on": "ribbon windows, penthouse, north bar windows",
+   "seen_in_photos": {
+    "sky_reflection": [
+     "#40719B",
+     "#688DB5",
+     "#436A8C"
+    ],
+    "dark": [
+     "#0B0F12",
+     "#293339"
+    ]
+   },
+   "note": "Blue-tinted, mirrors the sky from below. Use a dark blue base with strong reflection, not a transparent pane.",
+   "ior": 1.52
+  },
+  {
+   "id": "glass_lobby",
+   "name_th": "กระจกล็อบบี้",
+   "base_color": "#2C4268",
+   "roughness": 0.05,
+   "metallic": 0,
+   "used_on": "lobby curtain wall, entrance doors",
+   "seen_in_photos": {
+    "sky_reflection": [
+     "#405D8A",
+     "#476191",
+     "#506993"
+    ],
+    "dark": [
+     "#121923"
+    ]
+   },
+   "note": "Lower panes look almost black. Interior is dim in daytime.",
+   "ior": 1.52
+  },
+  {
+   "id": "mullion",
+   "name_th": "เส้นกรอบอะลูมิเนียม",
+   "base_color": "#D9DBDC",
+   "roughness": 0.45,
+   "metallic": 0.2,
+   "used_on": "curtain walls, lobby glass, opening sashes",
+   "seen_in_photos": {
+    "sun": [
+     "#D5D8DA"
+    ]
+   },
+   "note": "White powder coat, 0.07 to 0.10 m wide on curtain walls. Ribbon windows have no visible frame, only hairline joints and a short white rail on each opening sash."
+  },
+  {
+   "id": "fascia_metal",
+   "name_th": "แผ่นโลหะสีเงินเหนือกระจกโค้ง",
+   "base_color": "#DCDCE0",
+   "roughness": 0.38,
+   "metallic": 0.55,
+   "used_on": "metal band over the lobby glass",
+   "seen_in_photos": {
+    "sun": [
+     "#F0EFF4",
+     "#EBEBEF",
+     "#DEDDE2"
+    ]
+   },
+   "note": "Flat panels, dark thin joints, light brown stains from the joints."
+  },
+  {
+   "id": "granite_black",
+   "name_th": "หินแกรนิตดำ",
+   "base_color": "#33383B",
+   "roughness": 0.35,
+   "metallic": 0,
+   "used_on": "entrance portals, pool sides",
+   "seen_in_photos": {
+    "sun": [
+     "#666A6C",
+     "#5A6167"
+    ],
+    "shade": [
+     "#2C3233"
+    ]
+   },
+   "note": "Visible tile joints about 0.6 m high. Wet and glossier on the pool."
+  },
+  {
+   "id": "concrete_panel",
+   "name_th": "แผงคอนกรีตเปลือย",
+   "base_color": "#B9B5A6",
+   "roughness": 0.85,
+   "metallic": 0,
+   "used_on": "sign wall, stair side walls, low walls",
+   "seen_in_photos": {
+    "sun": [
+     "#969889"
+    ],
+    "shade": [
+     "#888987"
+    ]
+   },
+   "note": "Warm grey, vertical joints every 0.9 to 1.0 m, water marks."
+  },
+  {
+   "id": "letters_bronze",
+   "name_th": "ตัวอักษรโลหะสีน้ำตาลทอง",
+   "base_color": "#8A7448",
+   "roughness": 0.4,
+   "metallic": 0.8,
+   "used_on": "sign wall letters",
+   "seen_in_photos": {
+    "sun": [
+     "#B1AF87",
+     "#9D8F70"
+    ],
+    "shade": [
+     "#4F4938"
+    ]
+   }
+  },
+  {
+   "id": "letters_blue",
+   "name_th": "ตัวอักษรสีน้ำเงิน",
+   "base_color": "#2B3C9B",
+   "roughness": 0.5,
+   "metallic": 0,
+   "used_on": "north roof lettering, iT logo on the west tower",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "steel",
+   "name_th": "สเตนเลส",
+   "base_color": "#C6CACC",
+   "roughness": 0.25,
+   "metallic": 1,
+   "used_on": "column rings, handrails",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "roof_white",
+   "name_th": "หลังคาเมทัลชีตขาว",
+   "base_color": "#DFE1DF",
+   "roughness": 0.6,
+   "metallic": 0.1,
+   "used_on": "main roof",
+   "seen_in_photos": {},
+   "note": "Ribbed sheet. Main roof has light dirt streaks along the slope."
+  },
+  {
+   "id": "solar_panel",
+   "name_th": "แผงโซลาร์",
+   "base_color": "#1B2733",
+   "roughness": 0.2,
+   "metallic": 0.3,
+   "used_on": "roof arrays",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "hedge",
+   "name_th": "พุ่มไม้ตัดแต่ง",
+   "base_color": "#3A4D22",
+   "roughness": 0.9,
+   "metallic": 0,
+   "used_on": "hedges",
+   "seen_in_photos": {
+    "sun": [
+     "#49592C"
+    ],
+    "shade": [
+     "#31411C"
+    ]
+   }
+  },
+  {
+   "id": "lawn",
+   "name_th": "สนามหญ้า",
+   "base_color": "#5C7F1A",
+   "roughness": 0.95,
+   "metallic": 0,
+   "used_on": "lawn",
+   "seen_in_photos": {
+    "sun": [
+     "#628514",
+     "#638A0C"
+    ]
+   }
+  },
+  {
+   "id": "water_pool",
+   "name_th": "น้ำในสระ",
+   "base_color": "#33524A",
+   "roughness": 0.05,
+   "metallic": 0,
+   "used_on": "pool",
+   "seen_in_photos": {},
+   "note": "Dark green, white foam at the jets.",
+   "ior": 1.33
+  },
+  {
+   "id": "pump_slab",
+   "name_th": "แท่นเครื่องสูบน้ำสีเขียวมิ้นต์",
+   "base_color": "#4FB79F",
+   "roughness": 0.8,
+   "metallic": 0,
+   "used_on": "pump slab at (43,-28)",
+   "seen_in_photos": {
+    "sun": [
+     "#87E5CD"
+    ]
+   },
+   "note": "Low slab with white and green valves beside the pool."
+  },
+  {
+   "id": "brick_path",
+   "name_th": "ทางเท้าอิฐแดง",
+   "base_color": "#9A5B45",
+   "roughness": 0.9,
+   "metallic": 0,
+   "used_on": "footpath along the south side",
+   "seen_in_photos": {},
+   "note": "Kerb is painted in blue and white blocks."
+  },
+  {
+   "id": "asphalt",
+   "name_th": "ถนน",
+   "base_color": "#6B6A68",
+   "roughness": 0.95,
+   "metallic": 0,
+   "used_on": "roads, forecourt",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "joint_white",
+   "name_th": "ร่องแบ่งแผ่นผนังสีขาว",
+   "base_color": "#F3F2EE",
+   "roughness": 0.7,
+   "metallic": 0,
+   "used_on": "wall joints every 4 m, both directions",
+   "seen_in_photos": {},
+   "note": "About 6 cm wide, brighter than the tile."
+  },
+  {
+   "id": "glass_joint",
+   "name_th": "รอยต่อกระจกและแผ่นโลหะ",
+   "base_color": "#26323D",
+   "roughness": 0.6,
+   "metallic": 0,
+   "used_on": "hairline joints of ribbon glass, fascia panel joints",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "metal_panel",
+   "name_th": "แผ่นอะลูมิเนียมสีเงิน",
+   "base_color": "#A9ACAC",
+   "roughness": 0.4,
+   "metallic": 0.6,
+   "used_on": "gate canopy, auditorium walls",
+   "seen_in_photos": {
+    "overcast": [
+     "#889BA7",
+     "#777873",
+     "#788287"
+    ]
+   },
+   "note": "Flat panels, thin dark joints about 1.2 m apart."
+  },
+  {
+   "id": "panel_perforated",
+   "name_th": "แผ่นโลหะฉลุลายใต้หลังคาซุ้มประตู",
+   "base_color": "#8F8E88",
+   "roughness": 0.6,
+   "metallic": 0.2,
+   "used_on": "underside of the gate canopy",
+   "seen_in_photos": {},
+   "note": "Dark metal lines in a cracked-glass (Voronoi) pattern over a white light panel, squares of 1.2 m. Make it as an image texture."
+  },
+  {
+   "id": "corrugated_steel",
+   "name_th": "เหล็กลูกฟูก",
+   "base_color": "#9AA1A5",
+   "roughness": 0.45,
+   "metallic": 0.7,
+   "used_on": "motorbike shelter vaults and end plates",
+   "seen_in_photos": {
+    "overcast": [
+     "#767E81"
+    ]
+   }
+  },
+  {
+   "id": "louvre",
+   "name_th": "บานเกล็ดระบายอากาศ",
+   "base_color": "#7E8283",
+   "roughness": 0.6,
+   "metallic": 0.3,
+   "used_on": "louvres, vents, air conditioner boxes",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "aggregate",
+   "name_th": "พื้นหินล้าง",
+   "base_color": "#A39A8A",
+   "roughness": 0.9,
+   "metallic": 0,
+   "used_on": "east terrace and stairs",
+   "seen_in_photos": {
+    "sun": [
+     "#7B694F"
+    ]
+   },
+   "note": "Exposed aggregate in beige and brown, joints every 2 m, one black granite strip across the terrace."
+  },
+  {
+   "id": "concrete_floor",
+   "name_th": "พื้นคอนกรีตขัด",
+   "base_color": "#A6A7A0",
+   "roughness": 0.8,
+   "metallic": 0,
+   "used_on": "parking floor under the building",
+   "seen_in_photos": {
+    "shade": [
+     "#A6A7A0"
+    ]
+   },
+   "note": "White parking lines."
+  },
+  {
+   "id": "paint_light_blue",
+   "name_th": "สีฟ้าอ่อน",
+   "base_color": "#A9D3E6",
+   "roughness": 0.6,
+   "metallic": 0,
+   "used_on": "wall and columns beside the parking entrance, event banner",
+   "seen_in_photos": {
+    "shade": [
+     "#C4EEEB"
+    ]
+   }
+  },
+  {
+   "id": "paint_blue_grey",
+   "name_th": "สีเทาอมฟ้า (ช่วงล่างของเสา)",
+   "base_color": "#7C93A3",
+   "roughness": 0.7,
+   "metallic": 0,
+   "used_on": "lower part of the parking columns, up to 1.3 m",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "letters_red",
+   "name_th": "ตัวอักษร KMITL สีแดง",
+   "base_color": "#C8321E",
+   "roughness": 0.5,
+   "metallic": 0,
+   "used_on": "gate canopy letters",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "letters_dark",
+   "name_th": "ตัวอักษร FIGHT TOGETHER สีเข้ม",
+   "base_color": "#2B3136",
+   "roughness": 0.5,
+   "metallic": 0,
+   "used_on": "gate canopy letters",
+   "seen_in_photos": {}
+  },
+  {
+   "id": "cabinet_pink",
+   "name_th": "ตู้ดับเพลิงสีชมพู",
+   "base_color": "#DE8E88",
+   "roughness": 0.6,
+   "metallic": 0,
+   "used_on": "fire hose cabinet on the east stair box",
+   "seen_in_photos": {}
+  }
+ ]
+}

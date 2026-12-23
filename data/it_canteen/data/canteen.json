@@ -1,0 +1,1107 @@
+{
+ "schema": "it_canteen_building/1",
+ "name": {
+  "th": "โรงอาหารคณะเทคโนโลยีสารสนเทศ สจล.",
+  "en": "KMITL School of Information Technology food centre"
+ },
+ "units": {
+  "length": "metre",
+  "angle": "degree"
+ },
+ "frame": {
+  "origin_wgs84": [13.7310173, 100.7812353],
+  "origin_utm47n": [692606.33, 1518689.3],
+  "epsg": 32647,
+  "x": "along the building, east",
+  "y": "across the building, north",
+  "z": "up, 0 = road beside the building",
+  "building_north_true_azimuth": 1.1,
+  "to_utm": "a=-0.69 deg; E=692606.33+x*cos(a)-y*sin(a); N=1518689.30+x*sin(a)+y*cos(a)",
+  "same_as": "../../it_kmitl/data/building.json",
+  "note": "The canteen axes are parallel to the axes of the faculty building within 0.1 degree. Add 9.3, 14.7, 0 for the frame of the .blend."
+ },
+ "accuracy": {
+  "flags": {
+   "measured": "read from solved panoramas",
+   "estimated": "seen, but size or depth not sharp, about 0.3 m",
+   "guess": "not visible in any picture, follows the grid or common practice"
+  },
+  "relative": "0.02 to 0.08 m between things inside the hall",
+  "absolute": "0.1 m in y, 0.3 m in x (both panoramas solved on the faculty building)",
+  "checks": ["pano 10 on 35 points of the faculty building: median 1.7 px (0.09 degree)", "pano 9 on 6 points of the faculty building seen through the openings: median 0.25 px", "42 column edges in both panoramas: median 0.06 degree = 8 mm, largest 78 mm", "free fit of the column grid gives 4.997 x 5.025 m, column 0.595 m", "satellite roof 35 x 34.4 m (blurred edge) against 34.2 x 34.1 m here"]
+ },
+ "facts": "see facts.json (web research)",
+ "levels": [
+  {
+   "name": "road",
+   "z": 0.0,
+   "how": "measured"
+  },
+  {
+   "name": "paving around the canteen",
+   "z": 0.17,
+   "how": "estimated"
+  },
+  {
+   "name": "south landing",
+   "z": 1.09,
+   "how": "measured",
+   "err_m": 0.03
+  },
+  {
+   "name": "floor 1",
+   "z": 1.25,
+   "how": "measured",
+   "err_m": 0.05
+  },
+  {
+   "name": "gallery band, lower edge",
+   "z": 4.91,
+   "how": "measured"
+  },
+  {
+   "name": "floor 2",
+   "z": 5.6,
+   "how": "estimated",
+   "err_m": 0.12,
+   "note": "top of the outer band is 5.62, handrail 6.46, door heads 7.89"
+  },
+  {
+   "name": "soffit of the roof beams",
+   "z": 8.55,
+   "how": "measured"
+  },
+  {
+   "name": "edge of the roof opening, upper",
+   "z": 9.2,
+   "how": "measured"
+  },
+  {
+   "name": "roof edge",
+   "z": 9.5,
+   "how": "measured"
+  },
+  {
+   "name": "start of the hall roof",
+   "z": 10.2,
+   "how": "estimated"
+  },
+  {
+   "name": "skylight",
+   "z": 12.4,
+   "how": "estimated",
+   "err_m": 0.6
+  }
+ ],
+ "grid": {
+  "x_lines": [78.33, 83.33, 88.33, 93.33, 98.33, 103.33, 108.33],
+  "y_lines": [1.11, 6.11, 11.11, 16.11, 21.11, 26.11, 31.11],
+  "module": 5.0,
+  "column": 0.6,
+  "how": "measured",
+  "round_column": {
+   "at": [83.33, 1.11],
+   "diameter": 0.6,
+   "how": "measured"
+  },
+  "no_columns_at": [
+   [88.33, 11.11],
+   [88.33, 16.11],
+   [88.33, 21.11],
+   [93.33, 11.11],
+   [93.33, 16.11],
+   [93.33, 21.11],
+   [98.33, 11.11],
+   [98.33, 16.11],
+   [98.33, 21.11]
+  ],
+  "column_skin": "light grey ceramic tiles 0.15 x 0.068 m, stack bond, dark plinth 0.12 m high. Columns in the north stall wall are painted white",
+  "note": "The hall is the inner 4 x 4 bays without columns, the ring around it is one bay deep."
+ },
+ "outside": {
+  "platform": {
+   "x": [77.18, 109.48],
+   "y": [-0.04, 32.26],
+   "z": 1.25,
+   "how": "measured",
+   "note": "south and west edge measured, north and east by symmetry (guess). Dark grey painted side."
+  },
+  "slab_band": {
+   "x": [76.43, 110.2],
+   "y": [-0.74, 32.97],
+   "z": [4.93, 5.62],
+   "how": "measured",
+   "err_m": {
+    "west, south, north": 0.05,
+    "east": 0.5
+   },
+   "note": "White band around floor 2. It stops at the stair tower: west band ends at y 3.3, south band starts at x 80.15."
+  },
+  "roof_band": {
+   "x": [76.23, 110.4],
+   "y": [-0.97, 33.17],
+   "z": [8.55, 9.3],
+   "cap": 9.5,
+   "how": "measured",
+   "note": "white band with a metal cap"
+  },
+  "roof": {
+   "rise_to": 10.15,
+   "how": "estimated",
+   "hall_roof": {
+    "centre": [93.33, 16.11],
+    "half": 8.25,
+    "z": [10.2, 12.4],
+    "how": "estimated"
+   },
+   "skylight": {
+    "half": 2.85,
+    "z": 12.4,
+    "top": 12.95,
+    "how": "estimated"
+   },
+   "guard_rail": {
+    "z": 9.98,
+    "post_pitch": 1.06,
+    "inset": 0.12,
+    "how": "measured"
+   },
+   "solar": {
+    "how": "estimated",
+    "note": "read from the satellite picture of 2026-06-30 with its lean taken out, 0.4 m; the third block in the south from the one of 2025-11-20; tilt as the roof",
+    "rows": [
+     {
+      "side": "W",
+      "x": [77.7, 80.0],
+      "y": [12.0, 32.7]
+     },
+     {
+      "side": "W",
+      "x": [80.9, 85.0],
+      "y": [9.9, 32.7]
+     },
+     {
+      "side": "N",
+      "x": [85.7, 89.7],
+      "y": [26.0, 32.7]
+     },
+     {
+      "side": "N",
+      "x": [90.4, 94.4],
+      "y": [26.0, 32.7]
+     },
+     {
+      "side": "N",
+      "x": [95.2, 99.4],
+      "y": [26.0, 32.7]
+     },
+     {
+      "side": "N",
+      "x": [100.6, 104.9],
+      "y": [26.0, 32.7]
+     },
+     {
+      "side": "E",
+      "x": [102.7, 105.2],
+      "y": [8.3, 25.8]
+     },
+     {
+      "side": "E",
+      "x": [105.6, 109.7],
+      "y": [0.6, 32.7]
+     },
+     {
+      "side": "S",
+      "x": [88.5, 93.0],
+      "y": [0.4, 7.4]
+     },
+     {
+      "side": "S",
+      "x": [93.6, 97.9],
+      "y": [0.4, 7.4]
+     },
+     {
+      "side": "S",
+      "x": [98.5, 102.6],
+      "y": [0.4, 7.4]
+     }
+    ],
+    "hall_roof": {
+     "half_length": 3.25,
+     "from_centre": [5.4, 7.1],
+     "how": "estimated",
+     "note": "dark strip on each side of the raised roof, taken as solar panels because no opening is seen from inside"
+    }
+   },
+   "colour": "light grey sheet",
+   "unit": {
+    "x": [86.0, 87.4],
+    "y": [1.0, 2.6],
+    "height": 1.0,
+    "how": "estimated",
+    "note": "white box beside the stair tower, use unknown"
+   }
+  },
+  "fins": {
+   "pitch": 1.0,
+   "width": 0.11,
+   "depth": 0.7,
+   "z": [5.62, 8.55],
+   "cross_bar": [7.55, 7.7],
+   "first_west": 31.97,
+   "how": {
+    "pitch, width, height": "measured",
+    "depth": "estimated",
+    "on the north and east side": "guess"
+   }
+  },
+  "upper_wall": {
+   "x": [77.2, 109.43],
+   "y": [0.03, 32.2],
+   "window": {
+    "z": [6.2, 7.1],
+    "width": 0.86,
+    "note": "one dark window between two fins, none beside the columns"
+   },
+   "how": "estimated"
+  },
+  "tower": {
+   "centre": [80.65, 3.45],
+   "radius": 2.6,
+   "z": [0, 13.0],
+   "cap": {
+    "outer": 3.05,
+    "inner": 2.4,
+    "height": 0.45,
+    "how": "estimated"
+   },
+   "how": {
+    "centre and radius": "measured",
+    "top": "estimated"
+   },
+   "err_m": {
+    "top": 0.5
+   },
+   "note": "round stair tower with the same small tiles, wall lamp on the south-west side at z 4.6. Height of the top and the broad white ring come from the lean of the tower in 8 satellite pictures"
+  },
+  "sign": {
+   "x": 77.86,
+   "y": [25.85, 33.0],
+   "z": [1.33, 4.85],
+   "slat": [0.05, 0.11],
+   "how": "measured",
+   "text": "FOOD CENTER",
+   "letters": {
+    "y": [26.75, 30.0],
+    "z": 3.12,
+    "height": 0.42
+   },
+   "logo": {
+    "y": 31.2,
+    "z": 3.35,
+    "height": 1.1
+   },
+   "note": "dark wooden slats, faculty logo in blue and orange, metal letters"
+  },
+  "west_steps": {
+   "x": 77.18,
+   "y": [16.4, 25.8],
+   "risers": 7,
+   "riser": 0.155,
+   "tread": 0.32,
+   "how": {
+    "risers, west edge": "measured",
+    "returns at both ends": "estimated"
+   }
+  },
+  "west_ramp": {
+   "x": [75.95, 77.6],
+   "y": [25.9, 33.4],
+   "z": [1.25, 0.2],
+   "how": "estimated"
+  },
+  "south_landing": {
+   "x": [87.95, 98.95],
+   "y": [-1.42, -0.04],
+   "z": 1.09,
+   "how": "measured"
+  },
+  "south_steps": {
+   "risers": 6,
+   "riser": 0.155,
+   "tread": 0.32,
+   "how": "measured",
+   "note": "steps also go down at both ends. Black edge strip 0.19 m on the hall floor"
+  },
+  "west_windows": {
+   "x": 78.33,
+   "bays": [
+    [6.41, 10.81],
+    [11.41, 15.81]
+   ],
+   "z": [1.25, 3.7],
+   "rail": 2.1,
+   "units": 2,
+   "how": "measured"
+  },
+  "west_opening": {
+   "y": [16.41, 25.81],
+   "soffit": 4.85,
+   "how": "measured"
+  },
+  "railing": {
+   "height": 0.89,
+   "rails": 5,
+   "lines": [
+    [
+     [77.28, 16.1],
+     [77.28, 0.07],
+     [87.98, 0.07],
+     [87.98, 0.78]
+    ],
+    [
+     [98.68, 0.78],
+     [98.68, 0.07],
+     [109.38, 0.07]
+    ]
+   ],
+   "how": {
+    "south": "measured",
+    "west": "measured",
+    "south-west corner": "estimated"
+   }
+  },
+  "north_wall": {
+   "y": 31.45,
+   "z": [0.4, 4.93],
+   "sill": 2.08,
+   "how": "estimated",
+   "note": "grey plain base up to 2.08, white framed kitchen windows above, seen between the trees from the north road"
+  },
+  "east_wall": {
+   "x": 108.68,
+   "how": "guess"
+  }
+ },
+ "floor1": {
+  "hall": {
+   "x": [83.33, 103.33],
+   "y": [6.11, 26.11],
+   "how": "measured"
+  },
+  "south_bay": {
+   "x": [83.33, 103.33],
+   "y": [1.11, 6.11],
+   "how": "measured"
+  },
+  "chequer": {
+   "centre": [93.33, 16.11],
+   "squares": 9,
+   "size": 0.885,
+   "centre_square": "black",
+   "how": "measured",
+   "note": "each square 3 x 3 terrazzo tiles of 0.295 m"
+  },
+  "ceiling": {
+   "z": 5.2,
+   "beam": [0.3, 4.75],
+   "how": "estimated",
+   "note": "white beams on the grid lines, slab soffit between them"
+  },
+  "north_wall": {
+   "y": 25.96,
+   "how": "measured",
+   "counter_front": 25.55
+  },
+  "east_wall": {
+   "x": 103.18,
+   "how": "measured",
+   "counter_front": 102.8
+  },
+  "stalls": [
+   {
+    "id": "N1",
+    "x": [98.55, 100.9],
+    "state": "open",
+    "header": "dark",
+    "number": "",
+    "goods": "drinks"
+   },
+   {
+    "id": "N2",
+    "x": [95.81, 97.9],
+    "state": "open",
+    "header": "dark",
+    "number": "2",
+    "goods": "food"
+   },
+   {
+    "id": "N3",
+    "x": [93.64, 95.63],
+    "state": "shutter",
+    "header": "dark",
+    "number": "3"
+   },
+   {
+    "id": "N4",
+    "x": [91.08, 93.16],
+    "state": "slotted",
+    "header": "dark",
+    "number": "4"
+   },
+   {
+    "id": "N5",
+    "x": [88.83, 90.87],
+    "state": "open",
+    "header": "dark",
+    "number": "5",
+    "goods": "food"
+   },
+   {
+    "id": "N6",
+    "x": [86.33, 88.25],
+    "state": "slotted",
+    "header": "orange",
+    "number": ""
+   },
+   {
+    "id": "N7",
+    "x": [84.1, 86.13],
+    "state": "open",
+    "header": "dark",
+    "number": "7",
+    "goods": "packs"
+   },
+   {
+    "id": "E1",
+    "y": [10.79, 8.67],
+    "state": "shutter",
+    "header": "dark",
+    "number": ""
+   },
+   {
+    "id": "E2",
+    "y": [8.54, 6.41],
+    "state": "shutter",
+    "header": "dark",
+    "number": "",
+    "papers": 6
+   },
+   {
+    "id": "E3",
+    "y": [5.69, 3.62],
+    "state": "shutter",
+    "header": "dark",
+    "number": ""
+   },
+   {
+    "id": "E4",
+    "y": [3.46, 1.41],
+    "state": "open",
+    "header": "dark",
+    "number": "",
+    "goods": "snacks"
+   }
+  ],
+  "stall_heights": {
+   "north": {
+    "counter": 2.02,
+    "band": [2.03, 2.23],
+    "opening": [2.23, 3.22],
+    "header": [3.22, 3.55]
+   },
+   "east": {
+    "counter": 2.09,
+    "ledge": [2.09, 2.24],
+    "opening": [2.24, 3.26],
+    "header": [3.26, 3.6]
+   },
+   "how": "measured"
+  },
+  "counter": {
+   "north": {
+    "colour": "red tiles",
+    "band": "two rows of 0.1 m black and white squares"
+   },
+   "east": {
+    "colour": "orange tiles",
+    "band": null
+   },
+   "brackets": "dark grey, about every 1.0 m",
+   "how": "measured"
+  },
+  "blue_door": {
+   "x": [101.42, 102.72],
+   "z": [1.25, 3.55],
+   "leaf": [101.87, 102.5],
+   "how": "measured"
+  },
+  "glass_east": {
+   "x": 103.18,
+   "units": [
+    [25.68, 23.62],
+    [23.47, 21.55],
+    [20.93, 18.77],
+    [18.59, 16.45],
+    [15.8, 13.74],
+    [13.54, 11.45]
+   ],
+   "z": [1.25, 3.58],
+   "rail": 2.0,
+   "how": "measured",
+   "room": {
+    "x": [103.33, 108.33],
+    "y": [11.11, 26.11]
+   }
+  },
+  "glass_west": {
+   "x": 83.33,
+   "units": [
+    [6.42, 8.4],
+    [8.62, 10.66],
+    [11.47, 13.55],
+    [13.72, 15.75]
+   ],
+   "z": [1.25, 3.6],
+   "rail": 2.0,
+   "how": "measured",
+   "room": {
+    "x": [78.33, 83.33],
+    "y": [6.11, 16.11]
+   }
+  },
+  "tower_door": {
+   "x": 83.33,
+   "y": [3.55, 5.7],
+   "z": [1.25, 3.5],
+   "panel": [3.5, 4.45],
+   "how": "measured",
+   "note": "dark opening with a mesh panel above, furniture stored behind"
+  },
+  "nw_wall": {
+   "y": 25.96,
+   "x": [78.33, 83.33],
+   "louvres": [
+    [79.75, 80.55, 1.35, 3.5],
+    [82.55, 83.3, 2.8, 3.65]
+   ],
+   "fire_pipe": [
+    [79.0, 4.35],
+    [81.0, 4.35],
+    [81.0, 2.4]
+   ],
+   "hose_cabinet": [81.05, 81.75, 1.75, 2.6],
+   "coolers": [
+    [81.75, 82.65, 3.35],
+    [82.6, 83.45, 2.75]
+   ],
+   "how": "estimated"
+  },
+  "fixtures": {
+   "wall_fans": [
+    {
+     "at": [103.03, 11.11],
+     "to": "W"
+    },
+    {
+     "at": [103.03, 21.11],
+     "to": "W"
+    },
+    {
+     "at": [83.63, 11.11],
+     "to": "E"
+    },
+    {
+     "at": [83.63, 21.11],
+     "to": "E"
+    },
+    {
+     "at": [98.33, 6.41],
+     "to": "N"
+    }
+   ],
+   "fan": {
+    "diameter": 0.68,
+    "z": 3.95
+   },
+   "tv": [
+    {
+     "at": [103.03, 16.17],
+     "to": "W",
+     "size": [0.93, 0.55],
+     "z": 3.86
+    },
+    {
+     "at": [83.63, 16.11],
+     "to": "E",
+     "size": [1.0, 0.6],
+     "z": 4.15
+    }
+   ],
+   "crt_tv": {
+    "at": [93.33, 6.41],
+    "to": "N",
+    "z": 4.05,
+    "size": 0.62
+   },
+   "speakers": [
+    [83.55, 25.7, 4.55, "S"],
+    [101.45, 25.75, 4.5, "S"],
+    [103.05, 18.75, 4.5, "W"],
+    [103.05, 13.8, 4.5, "W"]
+   ],
+   "water_cooler": {
+    "x": [102.35, 103.0],
+    "y": [10.62, 11.44],
+    "z": [1.25, 2.4]
+   },
+   "fridge_n1": {
+    "x": [100.95, 101.42],
+    "y": [25.35, 25.9],
+    "z": [1.25, 3.0]
+   },
+   "chest_freezer": {
+    "x": [101.75, 102.55],
+    "y": [1.75, 3.35],
+    "z": [1.25, 2.1]
+   },
+   "upright_cabinet": {
+    "x": [101.55, 102.2],
+    "y": [0.55, 1.2],
+    "z": [1.25, 3.15]
+   },
+   "vending_machine": {
+    "x": [79.5, 80.4],
+    "y": [16.6, 17.36],
+    "z": [1.25, 3.2]
+   },
+   "white_cabinet": {
+    "x": [79.0, 79.62],
+    "y": [24.8, 25.42],
+    "z": [1.25, 3.15]
+   },
+   "bin": [87.55, 0.62],
+   "cctv_sign": {
+    "at": [93.33, 0.8],
+    "z": 3.13,
+    "size": [0.29, 0.44],
+    "text": "CCTV 24 Hr."
+   },
+   "how": "measured",
+   "note": "vending machine, white cabinet and freezer position within 0.3 m"
+  }
+ },
+ "floor2": {
+  "void": {
+   "x": [83.45, 102.0],
+   "y": [7.5, 24.87],
+   "how": "measured",
+   "err_m": 0.08
+  },
+  "band": {
+   "z": [4.91, 6.18],
+   "colour": "slate blue",
+   "rail": 6.46,
+   "post_pitch": 1.05,
+   "how": "measured"
+  },
+  "gallery_walls": {
+   "north": 25.96,
+   "east": 103.1,
+   "south": 6.37,
+   "how": "measured",
+   "err_m": 0.15,
+   "west": "open deck, columns only"
+  },
+  "door": {
+   "width": 1.06,
+   "head": 7.89,
+   "colour": "dark blue, narrow glass strip beside the handle",
+   "how": "measured"
+  },
+  "window": {
+   "z": [6.55, 7.53],
+   "colour": "grey aluminium, frosted louvres",
+   "how": {
+    "head": "measured",
+    "sill": "guess"
+   }
+  },
+  "north": {
+   "doors": [82.62, 87.58, 92.55, 94.22, 99.18],
+   "windows": [
+    [85.35, 86.85],
+    [90.25, 91.8],
+    [95.0, 96.5],
+    [99.95, 101.45]
+   ],
+   "how": "measured"
+  },
+  "east": {
+   "doors": [22.06, 20.35, 11.95, 10.29],
+   "windows": [
+    [24.36, 22.84],
+    [19.61, 18.05],
+    [14.26, 12.73],
+    [9.53, 7.98]
+   ],
+   "corner_door": 27.1,
+   "how": "measured"
+  },
+  "south": {
+   "doors": [102.48, 94.2, 89.26, 87.59],
+   "windows": [
+    [100.23, 101.75],
+    [94.97, 96.48],
+    [90.02, 91.49],
+    [85.34, 86.84]
+   ],
+   "how": "measured"
+  },
+  "corridor_ne": {
+   "x": [101.87, 103.1],
+   "y": [25.96, 31.0],
+   "how": "estimated"
+  },
+  "deck": {
+   "x": [77.2, 83.33],
+   "y": [6.37, 25.96],
+   "how": {
+    "east edge": "measured",
+    "west edge": "estimated"
+   },
+   "items": "two dark cabinets, ceiling fans, tube lights on rods"
+  },
+  "stair_opening": {
+   "x": [81.35, 83.0],
+   "y": 6.37,
+   "z": [5.6, 7.65],
+   "how": "estimated"
+  },
+  "ceiling": {
+   "z": 9.05,
+   "beam": [0.3, 8.55],
+   "how": "estimated",
+   "note": "concrete beams on the grid lines, light grey paint"
+  }
+ },
+ "roof_inside": {
+  "opening": {
+   "x": [85.9, 100.97],
+   "y": [8.6, 23.88],
+   "z": [8.55, 9.2],
+   "how": "measured"
+  },
+  "ring": {
+   "z": [9.2, 10.2],
+   "colour": "slate blue",
+   "vents": "two brown louvre vents 0.8 x 0.55 m in the middle of each side",
+   "how": "measured"
+  },
+  "deck": "dark corrugated sheet on steel ribs, four purlins per side",
+  "fan": {
+   "at": [93.33, 16.11],
+   "z": 10.0,
+   "diameter": 7.3,
+   "blades": 5,
+   "how": "estimated"
+  },
+  "lamps": {
+   "offset": 3.55,
+   "z": 8.4,
+   "count": 4,
+   "how": "estimated"
+  }
+ },
+ "furniture": {
+  "table": {
+   "long": [0.75, 2.4],
+   "short": [0.75, 1.46],
+   "height": 0.74,
+   "bench": {
+    "offset": 0.575,
+    "width": 0.28,
+    "height": 0.45
+   },
+   "how": "measured",
+   "look": "white laminate, red-brown edge, brown wooden benches, black steel tube"
+  },
+  "columns": ["x", "y", "turn", "kind", "area", "how"],
+  "tables": [
+   [85.8, 19.25, 0, "long", "north", "measured"],
+   [85.8, 21.63, 0, "long", "north", "measured"],
+   [87.87, 19.25, 0, "long", "north", "measured"],
+   [87.87, 21.63, 0, "long", "north", "measured"],
+   [89.78, 19.25, 0, "long", "north", "measured"],
+   [89.78, 21.63, 0, "long", "north", "measured"],
+   [91.5, 19.25, 0, "long", "north", "measured"],
+   [91.5, 21.63, 0, "long", "north", "measured"],
+   [93.3, 19.25, 0, "long", "north", "measured"],
+   [93.3, 21.63, 0, "long", "north", "measured"],
+   [95.22, 19.25, 0, "long", "north", "measured"],
+   [95.22, 21.63, 0, "long", "north", "measured"],
+   [97.1, 19.25, 0, "long", "north", "measured"],
+   [97.1, 21.63, 0, "long", "north", "measured"],
+   [99.1, 19.25, 0, "long", "north", "measured"],
+   [99.1, 21.63, 0, "long", "north", "measured"],
+   [101.7, 19.25, 0, "long", "north", "measured"],
+   [85.8, 13.4, 0, "long", "middle", "measured"],
+   [85.8, 15.78, 0, "long", "middle", "measured"],
+   [87.87, 13.4, 0, "long", "middle", "measured"],
+   [87.87, 15.78, 0, "long", "middle", "measured"],
+   [89.78, 13.4, 0, "long", "middle", "measured"],
+   [89.78, 15.78, 0, "long", "middle", "measured"],
+   [91.5, 13.4, 0, "long", "middle", "measured"],
+   [91.5, 15.78, 0, "long", "middle", "measured"],
+   [93.3, 13.4, 0, "long", "middle", "measured"],
+   [93.3, 15.78, 0, "long", "middle", "measured"],
+   [95.22, 13.4, 0, "long", "middle", "measured"],
+   [95.22, 15.78, 0, "long", "middle", "measured"],
+   [97.1, 13.4, 0, "long", "middle", "measured"],
+   [97.1, 15.78, 0, "long", "middle", "measured"],
+   [99.1, 13.4, 0, "long", "middle", "measured"],
+   [99.1, 15.78, 0, "long", "middle", "measured"],
+   [101.7, 13.4, 0, "long", "middle", "measured"],
+   [101.7, 15.78, 0, "long", "middle", "measured"],
+   [85.8, 7.75, 0, "long", "south", "measured"],
+   [85.8, 10.2, 0, "long", "south", "measured"],
+   [87.87, 7.75, 0, "long", "south", "measured"],
+   [87.87, 10.2, 0, "long", "south", "measured"],
+   [89.78, 7.75, 0, "long", "south", "measured"],
+   [89.78, 10.2, 0, "long", "south", "measured"],
+   [91.5, 7.75, 0, "long", "south", "measured"],
+   [91.5, 10.2, 0, "long", "south", "measured"],
+   [93.3, 7.75, 0, "long", "south", "measured"],
+   [93.3, 10.2, 0, "long", "south", "measured"],
+   [95.22, 7.75, 0, "long", "south", "measured"],
+   [95.22, 10.2, 0, "long", "south", "measured"],
+   [97.1, 7.75, 0, "long", "south", "measured"],
+   [97.1, 10.2, 0, "long", "south", "measured"],
+   [99.1, 7.75, 0, "long", "south", "measured"],
+   [99.1, 10.2, 0, "long", "south", "measured"],
+   [86.2, 4.5, 0, "long", "south bay", "measured"],
+   [87.9, 4.5, 0, "long", "south bay", "measured"],
+   [89.7, 4.5, 0, "long", "south bay", "measured"],
+   [91.4, 4.5, 0, "long", "south bay", "measured"],
+   [93.3, 4.5, 0, "long", "south bay", "measured"],
+   [95.4, 4.5, 0, "long", "south bay", "measured"],
+   [97.2, 4.5, 0, "long", "south bay", "guess"],
+   [99.1, 4.5, 0, "long", "south bay", "guess"],
+   [101.0, 4.5, 0, "long", "south bay", "guess"],
+   [84.9, 1.45, 0, "short", "south edge", "guess"],
+   [86.6, 1.45, 0, "short", "south edge", "estimated"],
+   [90.4, 1.45, 0, "short", "south edge", "measured"],
+   [92.2, 1.45, 0, "short", "south edge", "measured"],
+   [94.4, 1.45, 0, "short", "south edge", "measured"],
+   [96.1, 1.45, 0, "short", "south edge", "measured"],
+   [79.9, 8.0, 0, "long", "west glass room", "guess"],
+   [79.9, 10.9, 0, "long", "west glass room", "guess"],
+   [79.9, 13.9, 0, "long", "west glass room", "guess"],
+   [81.8, 8.0, 0, "long", "west glass room", "guess"],
+   [81.8, 10.9, 0, "long", "west glass room", "guess"],
+   [81.8, 13.9, 0, "long", "west glass room", "guess"]
+  ],
+  "count": {
+   "hall": 51,
+   "south bay": 9,
+   "south edge": 6,
+   "west glass room": 6
+  }
+ },
+ "surroundings": {
+  "garden_tables": [
+   [79.3, -1.15, 0, "estimated"],
+   [81.0, -1.15, 0, "measured"],
+   [82.9, -1.2, 0, "measured"],
+   [84.7, -1.15, 0, "measured"],
+   [74.6, 9.6, 0, "measured"],
+   [74.6, 12.4, 0, "measured"]
+  ],
+  "trees_south": [
+   [75.6, -3.0, "measured"],
+   [81.2, -3.0, "measured"],
+   [101.9, -3.0, "measured"],
+   [107.3, -3.0, "measured"]
+  ],
+  "paving_south": {
+   "poly": [
+    [73.8, -4.3],
+    [111.5, -4.3],
+    [111.5, 0.1],
+    [77.0, 0.1],
+    [77.0, -2.0],
+    [73.8, -2.0]
+   ],
+   "look": "red-brown square tiles laid at 45 degrees",
+   "how": "measured"
+  },
+  "manhole": [89.4, -3.6, 0.85],
+  "car_park": {
+   "edge_y": -4.35,
+   "bays_x": [80.2, 83.3, 86.4, 89.4, 92.5, 95.6, 98.8, 102.0],
+   "bay_y": -7.2,
+   "how": "measured"
+  },
+  "fence_east": {
+   "x": 111.7,
+   "y": [-18, 0],
+   "height": 2.3,
+   "look": "grey corrugated sheet",
+   "how": "estimated"
+  },
+  "north": "grass strip along the wall, row of leaning trees, soil, kerb with traffic cones, then the north road"
+ },
+ "site_corrections": [
+  {
+   "key": "areas id 'east lawn north' poly",
+   "value": [
+    [73.8, -2.0],
+    [77.0, -2.0],
+    [77.0, 9.6],
+    [73.8, 9.6]
+   ],
+   "why": "the rest of that area is paving and the canteen itself"
+  },
+  {
+   "key": "areas new, after 'food centre front'",
+   "value": {
+    "id": "canteen south paving",
+    "mat": "herringbone",
+    "spin": 45,
+    "z": [0.17, 0, 0],
+    "poly": [
+     [73.8, -4.3],
+     [111.5, -4.3],
+     [111.5, 0.4],
+     [77.0, 0.4],
+     [77.0, -2.0],
+     [73.8, -2.0]
+    ]
+   },
+   "why": "red-brown tiles between the car park and the south steps"
+  },
+  {
+   "key": "areas id 'food centre front' poly",
+   "value": [
+    [72.0, 9.6],
+    [77.3, 9.6],
+    [77.3, 33.6],
+    [72.0, 33.6]
+   ],
+   "why": "ends at the west steps"
+  },
+  {
+   "key": "areas id 'side road and car park' poly",
+   "value": [
+    [70, -17.8],
+    [114, -17.8],
+    [114, -4.35],
+    [76.6, -4.35],
+    [74.6, -5.4],
+    [74.0, -7.2],
+    [74.0, -10.2],
+    [70, -10.2]
+   ],
+   "why": "the car park reaches the paving in front of the canteen"
+  },
+  {
+   "key": "kerbs 16 line",
+   "value": [
+    [114, -4.35],
+    [76.6, -4.35],
+    [74.6, -4.6],
+    [72.6, -3.4],
+    [71.7, -1.6],
+    [71.5, 37.4],
+    [72.2, 39.0],
+    [73.6, 39.6],
+    [118, 39.6]
+   ],
+   "why": "follows the new edge"
+  },
+  {
+   "key": "trees 11 at: remove",
+   "value": [
+    [76.4, -5.4, 0.9],
+    [83.4, 2.0, 0.95],
+    [92.0, -3.6, 0.9]
+   ],
+   "why": "one stands inside the canteen, one in the middle of the south steps"
+  },
+  {
+   "key": "trees 11 at: add",
+   "value": [
+    [75.6, -3.0, 0.95],
+    [81.2, -3.0, 0.95],
+    [101.9, -3.0, 1.0],
+    [107.3, -3.0, 1.0]
+   ],
+   "why": "trunks measured in pano 10"
+  },
+  {
+   "key": "cars parked: add",
+   "value": [
+    [80.2, -7.2, 90, "blue"],
+    [83.3, -7.2, 90, "black"],
+    [86.4, -7.2, 90, "silver"],
+    [89.4, -7.2, 90, "black"],
+    [92.5, -7.2, 90, "black"],
+    [95.6, -7.2, 90, "white"],
+    [98.8, -7.2, 90, "black"],
+    [102.0, -7.2, 90, "silver"]
+   ],
+   "why": "first row of the car park south of the canteen"
+  }
+ ],
+ "sources": [
+  {
+   "what": "positions and sizes",
+   "from": "it_kmitl/private/panoramas/pano_07 to pano_14, faculty tour, private reference"
+  },
+  {
+   "what": "roof, solar panels, trees",
+   "from": "Esri World Imagery Wayback, 8 dates, private reference"
+  },
+  {
+   "what": "stall look, fixtures, floor 2",
+   "from": "data/shops.json, data/facts.json"
+  }
+ ],
+ "site_corrections_state": "all of them are in it_kmitl/data/site.json since 2026-12-24, do not apply them again",
+ "site_suggestions_state": "all of them are in it_kmitl/data/site.json since 2026-12-24, do not apply them again",
+ "site_suggestions": [
+  {
+   "key": "trees 11: move [73.5,24.0,0.8] and [73.4,17.6,0.75] to kind young",
+   "how": "measured",
+   "why": "both trees in front of the entrance are young and slim in pano 8, broad crowns hide the sign"
+  },
+  {
+   "key": "trees kind broad, new row in the east",
+   "value": [
+    [113.6, 3.5, 0.9],
+    [114.2, 10.5, 1.0],
+    [113.4, 17.5, 0.95],
+    [114.0, 24.5, 1.0],
+    [113.6, 31.5, 0.95]
+   ],
+   "how": "estimated",
+   "why": "canopy at x 111 to 116 in the satellite pictures and behind the windows of the east room"
+  },
+  {
+   "key": "trees kind broad, north and west",
+   "value": [
+    [97.5, 37.2, 0.95],
+    [106.0, 37.0, 0.95],
+    [74.2, 31.5, 1.0],
+    [74.2, 9.0, 0.95]
+   ],
+   "how": "estimated",
+   "why": "canopy in the satellite pictures"
+  },
+  {
+   "key": "cars parked [69.0,22.2,90,red]: leave out or move",
+   "how": "guess",
+   "why": "stands right in front of the entrance in the view from the road"
+  }
+ ]
+}

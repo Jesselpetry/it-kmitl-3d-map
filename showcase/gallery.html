@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IT KMITL 3D Showcase Album (26 Views)</title>
+<style>
+  :root { --bg:#0e1117; --card:#171c26; --text:#eef2f8; --muted:#95a2b8; --accent:#2c6bed; --orange:#f97316; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Kanit",sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:28px 24px 16px; max-width:1440px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:clamp(22px,3vw,32px); letter-spacing:-0.01em; }
+  .sub { color:var(--muted); font-size:14px; margin:0 0 18px; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; }
+  .pill { border:1px solid #2b3446; background:#151a24; color:#cbd5e1; padding:7px 14px; border-radius:999px; cursor:pointer; font-size:13px; transition:.15s; }
+  .pill:hover { border-color:#4b5d7a; color:#fff; }
+  .pill.active { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  main { max-width:1440px; margin:0 auto; padding:8px 24px 48px; display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
+  .card { margin:0; background:var(--card); border:1px solid #232b3a; border-radius:12px; overflow:hidden; cursor:pointer; transition:transform .16s,border-color .16s; }
+  .card:hover { transform:translateY(-2px); border-color:#3d5278; }
+  .card.hidden { display:none; }
+  .thumb-wrap { position:relative; aspect-ratio:16/9; background:#090b0f; overflow:hidden; }
+  .thumb-wrap img { width:100%; height:100%; object-fit:cover; display:block; }
+  .badge { position:absolute; top:10px; right:10px; font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; letter-spacing:.04em; backdrop-filter:blur(6px); }
+  .badge.day { background:rgba(37,99,235,.82); color:#fff; }
+  .badge.gold { background:rgba(217,119,6,.88); color:#fff; }
+  .badge.sunset { background:rgba(225,29,72,.82); color:#fff; }
+  .badge.night { background:rgba(15,23,42,.88); color:#93c5fd; border:1px solid rgba(147,197,253,.35); }
+  figcaption { padding:11px 14px; font-size:14px; line-height:1.4; color:#e2e8f0; }
+  .num { color:var(--orange); font-weight:700; margin-right:4px; }
+  footer { max-width:1440px; margin:0 auto; padding:16px 24px 36px; border-top:1px solid #1e2636; color:var(--muted); font-size:12px; line-height:1.6; }
+  .lightbox { position:fixed; inset:0; background:rgba(5,7,11,.94); display:none; flex-direction:column; align-items:center; justify-content:center; z-index:99; padding:24px; }
+  .lightbox.open { display:flex; }
+  .lightbox img { max-width:94vw; max-height:82vh; border-radius:8px; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+  .lb-cap { margin-top:14px; font-size:15px; color:#f1f5f9; text-align:center; }
+  .lb-nav { position:fixed; top:50%; transform:translateY(-50%); background:rgba(255,255,255,.12); color:#fff; border:0; width:46px; height:46px; border-radius:999px; font-size:22px; cursor:pointer; }
+  .lb-prev { left:18px; } .lb-next { right:18px; }
+  .lb-close { position:fixed; top:16px; right:20px; background:rgba(255,255,255,.14); color:#fff; border:0; width:40px; height:40px; border-radius:999px; font-size:20px; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>IT KMITL &amp; iT FOOD CENTER — 3D Model Showcase</h1>
+  <p class="sub">อัลบั้มภาพเรนเดอร์โมเดล 3D คณะเทคโนโลยีสารสนเทศ สจล. ครบ 26 มุม (1920×1080, Blender 4.5 LTS EEVEE Next) · คลิกภาพเพื่อดูขนาดเต็ม หรือกดปุ่มลูกศรซ้าย/ขวา</p>
+  <div class="filters"><button class="pill active" data-cat="ALL">ทั้งหมด (26)</button><button class="pill" data-cat="มุมหลักหน้าอาคาร">มุมหลักหน้าอาคาร (5)</button><button class="pill" data-cat="วิวไซต์รอบอาคาร">วิวไซต์รอบอาคาร (8)</button><button class="pill" data-cat="มุมสูงและภาพรวมไซต์">มุมสูงและภาพรวมไซต์ (5)</button><button class="pill" data-cat="ภายในโถงทางเข้า">ภายในโถงทางเข้า (3)</button><button class="pill" data-cat="โรงอาหาร iT FOOD CENTER">โรงอาหาร iT FOOD CENTER (5)</button></div>
+</header>
+<main id="grid">
+      <figure class="card" data-cat="มุมหลักหน้าอาคาร" data-idx="0">
+        <div class="thumb-wrap"><img src="01_Hero_Front_Lawn_Day.jpg" alt="หน้าคณะไอที สจล. และสระน้ำพุ (กลางวัน)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">01</span> หน้าคณะไอที สจล. และสระน้ำพุ (กลางวัน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมหลักหน้าอาคาร" data-idx="1">
+        <div class="thumb-wrap"><img src="02_Hero_Front_Lawn_Gold.jpg" alt="หน้าคณะไอที สจล. แสงเย็นแดดทอง" loading="lazy"><span class="badge gold">GOLD</span></div>
+        <figcaption><span class="num">02</span> หน้าคณะไอที สจล. แสงเย็นแดดทอง</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมหลักหน้าอาคาร" data-idx="2">
+        <div class="thumb-wrap"><img src="03_Hero_Front_Lawn_Night.jpg" alt="หน้าคณะไอที สจล. และไฟโถงกลางคืน" loading="lazy"><span class="badge night">NIGHT</span></div>
+        <figcaption><span class="num">03</span> หน้าคณะไอที สจล. และไฟโถงกลางคืน</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมหลักหน้าอาคาร" data-idx="3">
+        <div class="thumb-wrap"><img src="04_Entrance_Portal_Day.jpg" alt="บันไดทางเข้าและโถงกระจกโค้ง (กลางวัน)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">04</span> บันไดทางเข้าและโถงกระจกโค้ง (กลางวัน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมหลักหน้าอาคาร" data-idx="4">
+        <div class="thumb-wrap"><img src="05_Entrance_Terrace_Night.jpg" alt="ระเบียงทางเข้ามองทะลุโถงและโลโก้ประตู (กลางคืน)" loading="lazy"><span class="badge night">NIGHT</span></div>
+        <figcaption><span class="num">05</span> ระเบียงทางเข้ามองทะลุโถงและโลโก้ประตู (กลางคืน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="5">
+        <div class="thumb-wrap"><img src="06_South_Facade_Full_Day.jpg" alt="ด้านหน้าอาคารฝั่งทิศใต้เต็มแนว (ถนนฉลองกรุง)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">06</span> ด้านหน้าอาคารฝั่งทิศใต้เต็มแนว (ถนนฉลองกรุง)</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="6">
+        <div class="thumb-wrap"><img src="07_East_Side_CarPark_Day.jpg" alt="ด้านข้างฝั่งตะวันออกจากลานจอดรถ" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">07</span> ด้านข้างฝั่งตะวันออกจากลานจอดรถ</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="7">
+        <div class="thumb-wrap"><img src="08_West_Gate_KMITL_Fight_Day.jpg" alt="ซุ้มประตู KMITL FIGHT ฝั่งตะวันตก (กลางวัน)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">08</span> ซุ้มประตู KMITL FIGHT ฝั่งตะวันตก (กลางวัน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="8">
+        <div class="thumb-wrap"><img src="09_West_Gate_Sunset.jpg" alt="ซุ้มประตู KMITL FIGHT ยามพระอาทิตย์ตก" loading="lazy"><span class="badge sunset">SUNSET</span></div>
+        <figcaption><span class="num">09</span> ซุ้มประตู KMITL FIGHT ยามพระอาทิตย์ตก</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="9">
+        <div class="thumb-wrap"><img src="10_West_Side_Logo_Tower_Day.jpg" alt="ด้านตะวันตกเฉียงใต้และผนังโลโก้ IT KMITL" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">10</span> ด้านตะวันตกเฉียงใต้และผนังโลโก้ IT KMITL</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="10">
+        <div class="thumb-wrap"><img src="11_North_Rear_Facade_Day.jpg" alt="ด้านหลังอาคารฝั่งทิศเหนือ" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">11</span> ด้านหลังอาคารฝั่งทิศเหนือ</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="11">
+        <div class="thumb-wrap"><img src="12_Chalong_Krung_Road_Sunset.jpg" alt="มุมจากถนนฉลองกรุงยามเย็น" loading="lazy"><span class="badge sunset">SUNSET</span></div>
+        <figcaption><span class="num">12</span> มุมจากถนนฉลองกรุงยามเย็น</figcaption>
+      </figure>
+      <figure class="card" data-cat="วิวไซต์รอบอาคาร" data-idx="12">
+        <div class="thumb-wrap"><img src="13_Undercroft_Hall_Day.jpg" alt="โถงใต้ถุนอาคารฝั่งตะวันตก" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">13</span> โถงใต้ถุนอาคารฝั่งตะวันตก</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมสูงและภาพรวมไซต์" data-idx="13">
+        <div class="thumb-wrap"><img src="14_Aerial_Campus_SE_Day.jpg" alt="มุมสูงทิศตะวันออกเฉียงใต้ (กลางวัน)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">14</span> มุมสูงทิศตะวันออกเฉียงใต้ (กลางวัน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมสูงและภาพรวมไซต์" data-idx="14">
+        <div class="thumb-wrap"><img src="15_Aerial_Campus_SE_Sunset.jpg" alt="มุมสูงทิศตะวันออกเฉียงใต้ (พระอาทิตย์ตก)" loading="lazy"><span class="badge sunset">SUNSET</span></div>
+        <figcaption><span class="num">15</span> มุมสูงทิศตะวันออกเฉียงใต้ (พระอาทิตย์ตก)</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมสูงและภาพรวมไซต์" data-idx="15">
+        <div class="thumb-wrap"><img src="16_Aerial_Campus_SE_Night.jpg" alt="มุมสูงทิศตะวันออกเฉียงใต้ (กลางคืน)" loading="lazy"><span class="badge night">NIGHT</span></div>
+        <figcaption><span class="num">16</span> มุมสูงทิศตะวันออกเฉียงใต้ (กลางคืน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมสูงและภาพรวมไซต์" data-idx="16">
+        <div class="thumb-wrap"><img src="17_Aerial_Back_NW_Gold.jpg" alt="มุมสูงด้านหลัง เห็นแผงโซลาร์และโรงอาหาร (แดดทอง)" loading="lazy"><span class="badge gold">GOLD</span></div>
+        <figcaption><span class="num">17</span> มุมสูงด้านหลัง เห็นแผงโซลาร์และโรงอาหาร (แดดทอง)</figcaption>
+      </figure>
+      <figure class="card" data-cat="มุมสูงและภาพรวมไซต์" data-idx="17">
+        <div class="thumb-wrap"><img src="18_Aerial_High_City_Gold.jpg" alt="มุมสูงไกล เห็นสถาบันและเมืองรอบข้าง 1.7 กม." loading="lazy"><span class="badge gold">GOLD</span></div>
+        <figcaption><span class="num">18</span> มุมสูงไกล เห็นสถาบันและเมืองรอบข้าง 1.7 กม.</figcaption>
+      </figure>
+      <figure class="card" data-cat="ภายในโถงทางเข้า" data-idx="18">
+        <div class="thumb-wrap"><img src="19_Lobby_Interior_Stairs_Day.jpg" alt="โถงทางเข้ามองไปทางบันไดและป้าย KMITL FIGHT (กลางวัน)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">19</span> โถงทางเข้ามองไปทางบันไดและป้าย KMITL FIGHT (กลางวัน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="ภายในโถงทางเข้า" data-idx="19">
+        <div class="thumb-wrap"><img src="20_Lobby_Interior_Stairs_Night.jpg" alt="โถงทางเข้าเปิดไฟ (กลางคืน)" loading="lazy"><span class="badge night">NIGHT</span></div>
+        <figcaption><span class="num">20</span> โถงทางเข้าเปิดไฟ (กลางคืน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="ภายในโถงทางเข้า" data-idx="20">
+        <div class="thumb-wrap"><img src="21_Lobby_Interior_Entrance_Day.jpg" alt="โถงทางเข้ามองย้อนไปทางประตูกระจกและป้าย IT KMITL" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">21</span> โถงทางเข้ามองย้อนไปทางประตูกระจกและป้าย IT KMITL</figcaption>
+      </figure>
+      <figure class="card" data-cat="โรงอาหาร iT FOOD CENTER" data-idx="21">
+        <div class="thumb-wrap"><img src="22_Canteen_Front_Day.jpg" alt="ด้านหน้าโรงอาหารและป้าย iT FOOD CENTER (กลางวัน)" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">22</span> ด้านหน้าโรงอาหารและป้าย iT FOOD CENTER (กลางวัน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="โรงอาหาร iT FOOD CENTER" data-idx="22">
+        <div class="thumb-wrap"><img src="23_Canteen_Front_Night.jpg" alt="ด้านหน้าโรงอาหารเปิดไฟ (กลางคืน)" loading="lazy"><span class="badge night">NIGHT</span></div>
+        <figcaption><span class="num">23</span> ด้านหน้าโรงอาหารเปิดไฟ (กลางคืน)</figcaption>
+      </figure>
+      <figure class="card" data-cat="โรงอาหาร iT FOOD CENTER" data-idx="23">
+        <div class="thumb-wrap"><img src="24_Canteen_Side_SW_Day.jpg" alt="มุมข้างโรงอาหารฝั่งตะวันตกเฉียงใต้" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">24</span> มุมข้างโรงอาหารฝั่งตะวันตกเฉียงใต้</figcaption>
+      </figure>
+      <figure class="card" data-cat="โรงอาหาร iT FOOD CENTER" data-idx="24">
+        <div class="thumb-wrap"><img src="25_Canteen_Interior_Hall_Day.jpg" alt="ภายในโถงโรงอาหาร โต๊ะ 72 ตัว และระเบียงชั้น 2" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">25</span> ภายในโถงโรงอาหาร โต๊ะ 72 ตัว และระเบียงชั้น 2</figcaption>
+      </figure>
+      <figure class="card" data-cat="โรงอาหาร iT FOOD CENTER" data-idx="25">
+        <div class="thumb-wrap"><img src="26_Canteen_Interior_Stalls_Day.jpg" alt="แถวร้านค้าและเคาน์เตอร์ในโรงอาหาร" loading="lazy"><span class="badge day">DAY</span></div>
+        <figcaption><span class="num">26</span> แถวร้านค้าและเคาน์เตอร์ในโรงอาหาร</figcaption>
+      </figure></main>
+<footer>
+  <strong>Credits:</strong> Map/roads/surroundings data © OpenStreetMap contributors (ODbL 1.0) · Building heights: Google Open Buildings 2.5D Temporal Dataset (CC BY 4.0) · Skies &amp; PBR textures: Poly Haven (CC0).
+</footer>
+<div class="lightbox" id="lb">
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+</div>
+<script>
+const items = [{"file": "01_Hero_Front_Lawn_Day.jpg", "mood": "day", "category": "มุมหลักหน้าอาคาร", "title": "หน้าคณะไอที สจล. และสระน้ำพุ (กลางวัน)"}, {"file": "02_Hero_Front_Lawn_Gold.jpg", "mood": "gold", "category": "มุมหลักหน้าอาคาร", "title": "หน้าคณะไอที สจล. แสงเย็นแดดทอง"}, {"file": "03_Hero_Front_Lawn_Night.jpg", "mood": "night", "category": "มุมหลักหน้าอาคาร", "title": "หน้าคณะไอที สจล. และไฟโถงกลางคืน"}, {"file": "04_Entrance_Portal_Day.jpg", "mood": "day", "category": "มุมหลักหน้าอาคาร", "title": "บันไดทางเข้าและโถงกระจกโค้ง (กลางวัน)"}, {"file": "05_Entrance_Terrace_Night.jpg", "mood": "night", "category": "มุมหลักหน้าอาคาร", "title": "ระเบียงทางเข้ามองทะลุโถงและโลโก้ประตู (กลางคืน)"}, {"file": "06_South_Facade_Full_Day.jpg", "mood": "day", "category": "วิวไซต์รอบอาคาร", "title": "ด้านหน้าอาคารฝั่งทิศใต้เต็มแนว (ถนนฉลองกรุง)"}, {"file": "07_East_Side_CarPark_Day.jpg", "mood": "day", "category": "วิวไซต์รอบอาคาร", "title": "ด้านข้างฝั่งตะวันออกจากลานจอดรถ"}, {"file": "08_West_Gate_KMITL_Fight_Day.jpg", "mood": "day", "category": "วิวไซต์รอบอาคาร", "title": "ซุ้มประตู KMITL FIGHT ฝั่งตะวันตก (กลางวัน)"}, {"file": "09_West_Gate_Sunset.jpg", "mood": "sunset", "category": "วิวไซต์รอบอาคาร", "title": "ซุ้มประตู KMITL FIGHT ยามพระอาทิตย์ตก"}, {"file": "10_West_Side_Logo_Tower_Day.jpg", "mood": "day", "category": "วิวไซต์รอบอาคาร", "title": "ด้านตะวันตกเฉียงใต้และผนังโลโก้ IT KMITL"}, {"file": "11_North_Rear_Facade_Day.jpg", "mood": "day", "category": "วิวไซต์รอบอาคาร", "title": "ด้านหลังอาคารฝั่งทิศเหนือ"}, {"file": "12_Chalong_Krung_Road_Sunset.jpg", "mood": "sunset", "category": "วิวไซต์รอบอาคาร", "title": "มุมจากถนนฉลองกรุงยามเย็น"}, {"file": "13_Undercroft_Hall_Day.jpg", "mood": "day", "category": "วิวไซต์รอบอาคาร", "title": "โถงใต้ถุนอาคารฝั่งตะวันตก"}, {"file": "14_Aerial_Campus_SE_Day.jpg", "mood": "day", "category": "มุมสูงและภาพรวมไซต์", "title": "มุมสูงทิศตะวันออกเฉียงใต้ (กลางวัน)"}, {"file": "15_Aerial_Campus_SE_Sunset.jpg", "mood": "sunset", "category": "มุมสูงและภาพรวมไซต์", "title": "มุมสูงทิศตะวันออกเฉียงใต้ (พระอาทิตย์ตก)"}, {"file": "16_Aerial_Campus_SE_Night.jpg", "mood": "night", "category": "มุมสูงและภาพรวมไซต์", "title": "มุมสูงทิศตะวันออกเฉียงใต้ (กลางคืน)"}, {"file": "17_Aerial_Back_NW_Gold.jpg", "mood": "gold", "category": "มุมสูงและภาพรวมไซต์", "title": "มุมสูงด้านหลัง เห็นแผงโซลาร์และโรงอาหาร (แดดทอง)"}, {"file": "18_Aerial_High_City_Gold.jpg", "mood": "gold", "category": "มุมสูงและภาพรวมไซต์", "title": "มุมสูงไกล เห็นสถาบันและเมืองรอบข้าง 1.7 กม."}, {"file": "19_Lobby_Interior_Stairs_Day.jpg", "mood": "day", "category": "ภายในโถงทางเข้า", "title": "โถงทางเข้ามองไปทางบันไดและป้าย KMITL FIGHT (กลางวัน)"}, {"file": "20_Lobby_Interior_Stairs_Night.jpg", "mood": "night", "category": "ภายในโถงทางเข้า", "title": "โถงทางเข้าเปิดไฟ (กลางคืน)"}, {"file": "21_Lobby_Interior_Entrance_Day.jpg", "mood": "day", "category": "ภายในโถงทางเข้า", "title": "โถงทางเข้ามองย้อนไปทางประตูกระจกและป้าย IT KMITL"}, {"file": "22_Canteen_Front_Day.jpg", "mood": "day", "category": "โรงอาหาร iT FOOD CENTER", "title": "ด้านหน้าโรงอาหารและป้าย iT FOOD CENTER (กลางวัน)"}, {"file": "23_Canteen_Front_Night.jpg", "mood": "night", "category": "โรงอาหาร iT FOOD CENTER", "title": "ด้านหน้าโรงอาหารเปิดไฟ (กลางคืน)"}, {"file": "24_Canteen_Side_SW_Day.jpg", "mood": "day", "category": "โรงอาหาร iT FOOD CENTER", "title": "มุมข้างโรงอาหารฝั่งตะวันตกเฉียงใต้"}, {"file": "25_Canteen_Interior_Hall_Day.jpg", "mood": "day", "category": "โรงอาหาร iT FOOD CENTER", "title": "ภายในโถงโรงอาหาร โต๊ะ 72 ตัว และระเบียงชั้น 2"}, {"file": "26_Canteen_Interior_Stalls_Day.jpg", "mood": "day", "category": "โรงอาหาร iT FOOD CENTER", "title": "แถวร้านค้าและเคาน์เตอร์ในโรงอาหาร"}];
+const cards = [...document.querySelectorAll('.card')];
+let cur = 0;
+function visibleIndices() { return cards.filter(c => !c.classList.contains('hidden')).map(c => +c.dataset.idx); }
+document.querySelectorAll('.pill').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const cat = btn.dataset.cat;
+  cards.forEach(c => c.classList.toggle('hidden', cat !== 'ALL' && c.dataset.cat !== cat));
+}));
+const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+function show(idx) {
+  cur = idx;
+  const it = items[idx];
+  lbImg.src = it.file;
+  lbCap.textContent = `${it.file.slice(0,2)}. ${it.title} (${it.mood.toUpperCase()})`;
+  lb.classList.add('open');
+}
+function step(d) {
+  const vis = visibleIndices();
+  const pos = vis.indexOf(cur);
+  show(vis[(pos + d + vis.length) % vis.length]);
+}
+cards.forEach(c => c.addEventListener('click', () => show(+c.dataset.idx)));
+document.getElementById('lbClose').onclick = () => lb.classList.remove('open');
+document.getElementById('lbPrev').onclick = () => step(-1);
+document.getElementById('lbNext').onclick = () => step(1);
+lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+window.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') lb.classList.remove('open');
+  if (e.key === 'ArrowRight') step(1);
+  if (e.key === 'ArrowLeft') step(-1);
+});
+</script>
+</body>
+</html>

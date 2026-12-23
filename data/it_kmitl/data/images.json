@@ -1,0 +1,1105 @@
+{
+ "schema": "it_kmitl_images/2",
+ "frame": "building.json frame",
+ "facade_map": "a = a0 + a_dir*px/px_per_m along a_axis (px from the left edge), z = z_top - py/px_per_m (py from the top edge). Only surfaces on the given plane are true to scale.",
+ "top_map": "x = x0 + px/px_per_m, y = y_top - py/px_per_m. For kind satellite also subtract shift_ground and lean_per_m*z. The builder places each image so that height align_z sits in place.",
+ "private_note": "Files under private/ are git-ignored and must not be published.",
+ "facades": [
+  {
+   "file": "private/elevations/tour_north_west_part.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 26,
+   "a_dir": -1,
+   "z_top": 33,
+   "px_per_m": 40,
+   "size": [
+    3040,
+    1320
+   ],
+   "width_m": 76.0,
+   "height_m": 33.0,
+   "plane": 15.03,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 5",
+   "note": "Shelter, auditorium, trees and lamp post stand in front and are stretched."
+  },
+  {
+   "file": "private/elevations/tour_north_west_part_2.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": -8,
+   "a_dir": -1,
+   "z_top": 33,
+   "px_per_m": 40,
+   "size": [
+    1680,
+    1320
+   ],
+   "width_m": 42.0,
+   "height_m": 33.0,
+   "plane": 15.03,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 4",
+   "note": "Clearest view of the open frame and the west bays."
+  },
+  {
+   "file": "private/elevations/tour_north_east_part.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 53,
+   "a_dir": -1,
+   "z_top": 33,
+   "px_per_m": 45,
+   "size": [
+    1305,
+    1485
+   ],
+   "width_m": 29.0,
+   "height_m": 33.0,
+   "plane": 15.03,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 7",
+   "note": "Clear above floor 4. The toilet block is 0.67 m in front of this plane."
+  },
+  {
+   "file": "private/elevations/tour_north_east_part_low.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 53,
+   "a_dir": -1,
+   "z_top": 33,
+   "px_per_m": 45,
+   "size": [
+    1035,
+    1485
+   ],
+   "width_m": 23.0,
+   "height_m": 33.0,
+   "plane": 15.03,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 8",
+   "note": "Lower floors of the corner bay. Trees on the right are stretched."
+  },
+  {
+   "file": "private/elevations/tour_east_end.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -0.5,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 50,
+   "size": [
+    875,
+    1700
+   ],
+   "width_m": 17.5,
+   "height_m": 34.0,
+   "plane": 50.76,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 8",
+   "note": "The fire stair box on the left is 1.2 m in front of this plane."
+  },
+  {
+   "file": "private/elevations/tour_east_stair_box.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -0.5,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 50,
+   "size": [
+    300,
+    1700
+   ],
+   "width_m": 6.0,
+   "height_m": 34.0,
+   "plane": 51.94,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 11",
+   "note": "Only the stair box is on this plane."
+  },
+  {
+   "file": "private/elevations/tour_courtyard.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": 25,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 50,
+   "size": [
+    1400,
+    1700
+   ],
+   "width_m": 28.0,
+   "height_m": 34.0,
+   "plane": 0.42,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 11",
+   "note": "No tree in front of the narrow window stack."
+  },
+  {
+   "file": "private/elevations/tour_courtyard_2.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": 25,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 50,
+   "size": [
+    1400,
+    1575
+   ],
+   "width_m": 28.0,
+   "height_m": 31.5,
+   "plane": 0.42,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 12",
+   "note": "Closest view, one tree in front."
+  },
+  {
+   "file": "private/elevations/tour_courtyard_3.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": 25,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 45,
+   "size": [
+    1260,
+    1530
+   ],
+   "width_m": 28.0,
+   "height_m": 34.0,
+   "plane": 0.42,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 14",
+   "note": "Clearest view of floors 4 to 6."
+  },
+  {
+   "file": "private/elevations/tour_south_west_part.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": -49,
+   "a_dir": 1,
+   "z_top": 27,
+   "px_per_m": 40,
+   "size": [
+    1880,
+    1080
+   ],
+   "width_m": 47.0,
+   "height_m": 27.0,
+   "plane": -26.28,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 18",
+   "note": "Trees in front. The glass bay is 1.07 m in front of this plane."
+  },
+  {
+   "file": "private/elevations/tour_south_bay.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": -24,
+   "a_dir": 1,
+   "z_top": 27,
+   "px_per_m": 50,
+   "size": [
+    975,
+    1175
+   ],
+   "width_m": 19.5,
+   "height_m": 23.5,
+   "plane": -27.35,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 18",
+   "note": "Glass bay on its own plane."
+  },
+  {
+   "file": "private/elevations/tour_south_east_part.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": 4,
+   "a_dir": 1,
+   "z_top": 27,
+   "px_per_m": 45,
+   "size": [
+    1102,
+    855
+   ],
+   "width_m": 24.49,
+   "height_m": 19.0,
+   "plane": -26.28,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 14",
+   "note": "Upper floors over the lobby, clear."
+  },
+  {
+   "file": "private/elevations/tour_south_entrance.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": -8,
+   "a_dir": 1,
+   "z_top": 24,
+   "px_per_m": 45,
+   "size": [
+    1665,
+    1080
+   ],
+   "width_m": 37.0,
+   "height_m": 24.0,
+   "plane": -26.28,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 15",
+   "note": "Entrance level. Columns and stairs are in front of this plane, the lobby glass behind it."
+  },
+  {
+   "file": "private/elevations/tour_east_over_lobby.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -29,
+   "a_dir": 1,
+   "z_top": 40,
+   "px_per_m": 45,
+   "size": [
+    1350,
+    1710
+   ],
+   "width_m": 30.0,
+   "height_m": 38.0,
+   "plane": 26.9,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 11",
+   "note": "Everything in front of the plane looks shifted: lobby, portal, columns."
+  },
+  {
+   "file": "private/elevations/tour_east_over_lobby_2.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -29,
+   "a_dir": 1,
+   "z_top": 23,
+   "px_per_m": 45,
+   "size": [
+    1350,
+    922
+   ],
+   "width_m": 30.0,
+   "height_m": 20.49,
+   "plane": 26.9,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 12",
+   "note": "Closer view, sharper joints."
+  },
+  {
+   "file": "private/elevations/tour_portal_east.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -15,
+   "a_dir": 1,
+   "z_top": 7.2,
+   "px_per_m": 110,
+   "size": [
+    990,
+    506
+   ],
+   "width_m": 9.0,
+   "height_m": 4.6,
+   "plane": 33.0,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 12",
+   "note": "Front plane of the black granite portal."
+  },
+  {
+   "file": "private/elevations/tour_portal_south.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": 10,
+   "a_dir": 1,
+   "z_top": 7.2,
+   "px_per_m": 110,
+   "size": [
+    803,
+    792
+   ],
+   "width_m": 7.3,
+   "height_m": 7.2,
+   "plane": -27.4,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 15",
+   "note": "Front plane of the black granite portal."
+  },
+  {
+   "file": "private/elevations/tour_sign_wall.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": 29,
+   "a_dir": 1,
+   "z_top": 3.7,
+   "px_per_m": 100,
+   "size": [
+    1550,
+    310
+   ],
+   "width_m": 15.5,
+   "height_m": 3.1,
+   "plane": -19.3,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 14",
+   "note": "Lettering at true scale."
+  },
+  {
+   "file": "private/elevations/tour_west_corner.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": -20.8,
+   "a_dir": -1,
+   "z_top": 27,
+   "px_per_m": 50,
+   "size": [
+    320,
+    1350
+   ],
+   "width_m": 6.4,
+   "height_m": 27.0,
+   "plane": -47.17,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 2",
+   "note": "South-west corner bay. The blank wall on the left stands 0.47 m in front."
+  },
+  {
+   "file": "private/elevations/tour_west_logo_wall.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": 16,
+   "a_dir": -1,
+   "z_top": 36,
+   "px_per_m": 40,
+   "size": [
+    760,
+    1440
+   ],
+   "width_m": 19.0,
+   "height_m": 36.0,
+   "plane": -49.72,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 3",
+   "note": "Free wall with the iT logo, seen at a flat angle from the north-west. Air conditioner balcony on the right, everything beside the wall is on another plane."
+  },
+  {
+   "file": "private/elevations/tour_west_toilet_wall.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": 3.2,
+   "a_dir": -1,
+   "z_top": 27,
+   "px_per_m": 30,
+   "size": [
+    726,
+    810
+   ],
+   "width_m": 24.2,
+   "height_m": 27.0,
+   "plane": -47.64,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 1",
+   "note": "Projecting walls with the ventilation slots, seen at a very flat angle from the south-west. Heights are reliable, horizontal positions are not."
+  },
+  {
+   "file": "private/elevations/tour_west_tower_north.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": -46,
+   "a_dir": -1,
+   "z_top": 34,
+   "px_per_m": 50,
+   "size": [
+    225,
+    1700
+   ],
+   "width_m": 4.5,
+   "height_m": 34.0,
+   "plane": 11.28,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 3",
+   "note": "North face of the west fire stair tower."
+  },
+  {
+   "file": "private/elevations/tour_parking_entrance.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": 6.5,
+   "a_dir": -1,
+   "z_top": 4.4,
+   "px_per_m": 90,
+   "size": [
+    1800,
+    369
+   ],
+   "width_m": 20.0,
+   "height_m": 4.1,
+   "plane": -6.7,
+   "best": true,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 17",
+   "note": "Glass entrance and sign inside the parking level."
+  },
+  {
+   "file": "private/elevations/tour_gate_canopy_south.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": -66.5,
+   "a_dir": 1,
+   "z_top": 9,
+   "px_per_m": 60,
+   "size": [
+    1050,
+    540
+   ],
+   "width_m": 17.5,
+   "height_m": 9.0,
+   "plane": -23.65,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 1",
+   "note": "South deck of the gate canopy."
+  },
+  {
+   "file": "private/elevations/tour_gate_canopy_north.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": -49,
+   "a_dir": -1,
+   "z_top": 9,
+   "px_per_m": 60,
+   "size": [
+    1050,
+    540
+   ],
+   "width_m": 17.5,
+   "height_m": 9.0,
+   "plane": -1.28,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 3",
+   "note": "North deck of the gate canopy."
+  },
+  {
+   "file": "private/elevations/tour_shelter_north.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": -5.5,
+   "a_dir": -1,
+   "z_top": 6,
+   "px_per_m": 70,
+   "size": [
+    770,
+    420
+   ],
+   "width_m": 11.0,
+   "height_m": 6.0,
+   "plane": 38.66,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 5",
+   "note": "End plate of the motorbike shelter."
+  },
+  {
+   "file": "private/elevations/tour_auditorium_north.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 18.5,
+   "a_dir": -1,
+   "z_top": 13,
+   "px_per_m": 50,
+   "size": [
+    1300,
+    650
+   ],
+   "width_m": 26.0,
+   "height_m": 13.0,
+   "plane": 37.4,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 5",
+   "note": "North wall of the auditorium."
+  },
+  {
+   "file": "private/elevations/tour_foyer_east.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": 15,
+   "a_dir": 1,
+   "z_top": 9.5,
+   "px_per_m": 55,
+   "size": [
+    1265,
+    522
+   ],
+   "width_m": 23.0,
+   "height_m": 9.49,
+   "plane": 26.3,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 7",
+   "note": "Glass front of the auditorium foyer, trees in front."
+  },
+  {
+   "file": "private/elevations/tour_lobby_unrolled_14.jpg",
+   "face": "lobby",
+   "a_axis": "distance along lobby_wall.path",
+   "a0": 0,
+   "a_dir": 1,
+   "z_top": 15.5,
+   "px_per_m": 45,
+   "size": [
+    1790,
+    607
+   ],
+   "width_m": 39.78,
+   "height_m": 13.49,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 14",
+   "note": "Curved lobby glass laid flat. Grey is the side this panorama cannot see. Columns and portals in front are stretched."
+  },
+  {
+   "file": "private/elevations/tour_lobby_unrolled_11.jpg",
+   "face": "lobby",
+   "a_axis": "distance along lobby_wall.path",
+   "a0": 0,
+   "a_dir": 1,
+   "z_top": 15.5,
+   "px_per_m": 45,
+   "size": [
+    1790,
+    607
+   ],
+   "width_m": 39.78,
+   "height_m": 13.49,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 11",
+   "note": "Curved lobby glass laid flat. Grey is the side this panorama cannot see. Columns and portals in front are stretched."
+  },
+  {
+   "file": "private/elevations/tour_lobby_unrolled_12.jpg",
+   "face": "lobby",
+   "a_axis": "distance along lobby_wall.path",
+   "a0": 0,
+   "a_dir": 1,
+   "z_top": 15.5,
+   "px_per_m": 45,
+   "size": [
+    1790,
+    607
+   ],
+   "width_m": 39.78,
+   "height_m": 13.49,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "source": "faculty tour, ภายนอก 12",
+   "note": "Curved lobby glass laid flat. Grey is the side this panorama cannot see. Columns and portals in front are stretched."
+  },
+  {
+   "file": "photos/elevations/north_kartaview_2573329417.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 52,
+   "a_dir": -1,
+   "z_top": 40,
+   "px_per_m": 18,
+   "size": [
+    1872,
+    576
+   ],
+   "width_m": 104.0,
+   "height_m": 32.0,
+   "plane": 15.08,
+   "best": false,
+   "licence": "CC BY-SA 4.0, KartaView contributors, perspective-corrected copy",
+   "note": "Shows the core tower and the upper floors, which the tour cannot see from the ground. Toilet block, core tower and west tower are each on their own wall plane, so there are cuts at their edges."
+  },
+  {
+   "file": "photos/elevations/north_kartaview_2627171228.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 52,
+   "a_dir": -1,
+   "z_top": 40,
+   "px_per_m": 18,
+   "size": [
+    1872,
+    576
+   ],
+   "width_m": 104.0,
+   "height_m": 32.0,
+   "plane": 15.08,
+   "best": false,
+   "licence": "CC BY-SA 4.0, KartaView contributors, perspective-corrected copy",
+   "note": "Shows the core tower and the upper floors, which the tour cannot see from the ground. Toilet block, core tower and west tower are each on their own wall plane, so there are cuts at their edges."
+  },
+  {
+   "file": "photos/elevations/east_kartaview_2464553289.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -28,
+   "a_dir": 1,
+   "z_top": 40,
+   "px_per_m": 24,
+   "size": [
+    1056,
+    960
+   ],
+   "width_m": 44.0,
+   "height_m": 40.0,
+   "plane": 27.26,
+   "best": false,
+   "licence": "CC BY-SA 4.0, KartaView contributors, perspective-corrected copy",
+   "note": "South block on plane x 26.9, north bar on x 50.8. Anything in front of these planes looks shifted and stretched."
+  },
+  {
+   "file": "photos/elevations/south_kartaview_2480886105.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": -50,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 18,
+   "size": [
+    1152,
+    468
+   ],
+   "width_m": 64.0,
+   "height_m": 26.0,
+   "plane": -26.77,
+   "best": false,
+   "licence": "CC BY-SA 4.0, KartaView contributors, perspective-corrected copy",
+   "note": "West part of the south side, on the front edge of the slabs."
+  },
+  {
+   "file": "photos/elevations/south_kartaview_2464553401.jpg",
+   "face": "south",
+   "a_axis": "x",
+   "a0": -50,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 18,
+   "size": [
+    1152,
+    468
+   ],
+   "width_m": 64.0,
+   "height_m": 26.0,
+   "plane": -26.77,
+   "best": false,
+   "licence": "CC BY-SA 4.0, KartaView contributors, perspective-corrected copy",
+   "note": "West part of the south side, on the front edge of the slabs."
+  },
+  {
+   "file": "private/elevations/east_tour_photo.jpg",
+   "face": "east",
+   "a_axis": "y",
+   "a0": -28,
+   "a_dir": 1,
+   "z_top": 34,
+   "px_per_m": 30,
+   "size": [
+    1320,
+    1020
+   ],
+   "width_m": 44.0,
+   "height_m": 34.0,
+   "plane": 27.26,
+   "best": false,
+   "licence": "KMITL copyright, private modelling reference only",
+   "note": "South block on plane x 26.9, north bar on x 50.8. Anything in front of these planes looks shifted and stretched."
+  },
+  {
+   "file": "private/elevations/west_satellite_2022-01-13.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": 18,
+   "a_dir": -1,
+   "z_top": 36,
+   "px_per_m": 20,
+   "size": [
+    960,
+    720
+   ],
+   "width_m": 48.0,
+   "height_m": 36.0,
+   "plane": -47.34,
+   "best": true,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "The stair tower is on its own plane. Satellite, about 0.5 m detail, the only view of the whole west side."
+  },
+  {
+   "file": "private/elevations/west_satellite_2023-02-21.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": 18,
+   "a_dir": -1,
+   "z_top": 36,
+   "px_per_m": 20,
+   "size": [
+    960,
+    720
+   ],
+   "width_m": 48.0,
+   "height_m": 36.0,
+   "plane": -47.34,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "The stair tower is on its own plane. Satellite, about 0.5 m detail, the only view of the whole west side."
+  },
+  {
+   "file": "private/elevations/west_satellite_2015-12-10.jpg",
+   "face": "west",
+   "a_axis": "y",
+   "a0": 18,
+   "a_dir": -1,
+   "z_top": 36,
+   "px_per_m": 20,
+   "size": [
+    960,
+    720
+   ],
+   "width_m": 48.0,
+   "height_m": 36.0,
+   "plane": -47.34,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "The stair tower is on its own plane. Satellite, about 0.5 m detail, the only view of the whole west side."
+  },
+  {
+   "file": "private/elevations/north_satellite_2017-11-03.jpg",
+   "face": "north",
+   "a_axis": "x",
+   "a0": 52,
+   "a_dir": -1,
+   "z_top": 40,
+   "px_per_m": 18,
+   "size": [
+    1872,
+    720
+   ],
+   "width_m": 104.0,
+   "height_m": 40.0,
+   "plane": 15.08,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "In shade and blurry, but it is the only view of floor 2 behind the trees."
+  }
+ ],
+ "top": [
+  {
+   "file": "private/top/true_ortho_2026-01-24.jpg",
+   "kind": "true_ortho",
+   "captured": "2026-01-24",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    0,
+    0
+   ],
+   "lean_per_m": [
+    0,
+    0
+   ],
+   "align_z": 30.7,
+   "best": true,
+   "filled_from": [
+    "2022-01-13",
+    "2017-11-03",
+    "2016-12-21",
+    "2015-12-10"
+   ],
+   "filled_mask": "private/top/true_ortho_2026-01-24_filled_area.png",
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Current state with solar panels and gate canopy. Every roof is moved to its true plan position with the heights in building.json. In the mask, grey came from other captures and white was seen by none and is painted in."
+  },
+  {
+   "file": "private/top/true_ortho_2017-11-03.jpg",
+   "kind": "true_ortho",
+   "captured": "2017-11-03",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    0,
+    0
+   ],
+   "lean_per_m": [
+    0,
+    0
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "filled_from": [
+    "2016-12-21",
+    "2020-11-09",
+    "2022-01-13",
+    "2015-12-10"
+   ],
+   "filled_mask": "private/top/true_ortho_2017-11-03_filled_area.png",
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Before the solar panels and the gate canopy. Every roof is moved to its true plan position with the heights in building.json. In the mask, grey came from other captures and white was seen by none and is painted in."
+  },
+  {
+   "file": "private/top/satellite_2026-01-24.jpg",
+   "kind": "satellite",
+   "captured": "2026-01-24",
+   "sensor": "WorldView-02",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    0.88,
+    0.98
+   ],
+   "lean_per_m": [
+    -0.3876,
+    -0.0828
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2025-03-22.jpg",
+   "kind": "satellite",
+   "captured": "2025-03-22",
+   "sensor": "Legion-04",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    0.36,
+    0.58
+   ],
+   "lean_per_m": [
+    -0.2183,
+    -0.1452
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2023-02-21.jpg",
+   "kind": "satellite",
+   "captured": "2023-02-21",
+   "sensor": "WorldView-03",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    3.34,
+    -4.62
+   ],
+   "lean_per_m": [
+    0.3017,
+    0.0387
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2022-01-13.jpg",
+   "kind": "satellite",
+   "captured": "2022-01-13",
+   "sensor": "WorldView-03",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    -2.17,
+    -0.22
+   ],
+   "lean_per_m": [
+    0.6037,
+    -0.0566
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2020-11-09.jpg",
+   "kind": "satellite",
+   "captured": "2020-11-09",
+   "sensor": "GeoEye-1",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    0.8,
+    0.42
+   ],
+   "lean_per_m": [
+    -0.4912,
+    -0.1911
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2017-11-03.jpg",
+   "kind": "satellite",
+   "captured": "2017-11-03",
+   "sensor": "WorldView-02",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    -0.17,
+    1.52
+   ],
+   "lean_per_m": [
+    0.0906,
+    -0.3326
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2016-12-21.jpg",
+   "kind": "satellite",
+   "captured": "2016-12-21",
+   "sensor": "WorldView-02",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    -0.99,
+    -0.68
+   ],
+   "lean_per_m": [
+    0.0964,
+    0.1798
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/satellite_2015-12-10.jpg",
+   "kind": "satellite",
+   "captured": "2015-12-10",
+   "sensor": "GeoEye-1",
+   "x0": -90,
+   "y_top": 65,
+   "px_per_m": 10,
+   "size": [
+    1700,
+    1400
+   ],
+   "shift_ground": [
+    -2.06,
+    2.01
+   ],
+   "lean_per_m": [
+    0.6255,
+    0.0605
+   ],
+   "align_z": 30.7,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Walls lean. A point at height z is drawn at (x+ax*z+tx, y+ay*z+ty)."
+  },
+  {
+   "file": "private/top/site_700m_2026-01-24.jpg",
+   "kind": "satellite",
+   "captured": "2026-01-24",
+   "sensor": "WorldView-02",
+   "x0": -350,
+   "y_top": 350,
+   "px_per_m": 2,
+   "size": [
+    1400,
+    1400
+   ],
+   "shift_ground": [
+    0.88,
+    0.98
+   ],
+   "lean_per_m": [
+    -0.3876,
+    -0.0828
+   ],
+   "align_z": 0,
+   "best": false,
+   "licence": "Esri World Imagery, internal reference only",
+   "note": "Campus around the building, 700 m square. Use it for roads, neighbours and planting. The shift and lean were solved on this building only, so far corners can be a little worse."
+  }
+ ]
+}

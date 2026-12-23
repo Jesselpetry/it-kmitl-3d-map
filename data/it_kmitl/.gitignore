@@ -1,0 +1,6 @@
+# Esri and KMITL images: private reference only, see SOURCES.md
+private/
+
+# Rebuilt by blender/build_reference.py
+*.blend
+*.blend1

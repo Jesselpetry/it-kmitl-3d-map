@@ -1,0 +1,133 @@
+<div align="center">
+  <img src="assets/branding/IT-KMITL-Logo.png" alt="IT KMITL Logo" width="420"/>
+</div>
+
+---
+
+# IT KMITL 3D Map (`it-kmitl-3d-map`)
+
+**โมเดล 3D คณะเทคโนโลยีสารสนเทศ สจล. และโรงอาหาร (`iT FOOD CENTER`) แบบ Code-Driven สำหรับ Blender 4.5 LTS**
+
+คลังแมพ 3D ส่วนกลางสำหรับแชร์ใช้งานร่วมกันในโปรเจกต์ละคร AI (`ai-video-generator`), แอนิเมชัน, เกม และการนำเสนอ 3 มิติ — สร้างทั้งหมดจากข้อมูลที่วัดจริง (`data/`) และโค้ด Python (`src/`) พร้อมท้องฟ้า 4 ช่วงเวลา, โถงทางเข้าจริง, โรงอาหารทั้งภายนอกและภายใน, พื้นที่รอบอาคาร และเมืองรอบข้างรัศมี 1.7 กม.
+
+<div align="center">
+  <img src="showcase/01_Hero_Front_Lawn_Day.jpg" alt="IT KMITL 3D Model Hero View" width="880"/>
+  <br/>
+  <sub>หน้าอาคารคณะไอที สจล., สระน้ำพุ, ป้ายชื่อคณะ และโถงทางเข้าจริงผ่านกระจกใส (Blender 4.5.3 LTS · EEVEE Next)</sub>
+</div>
+
+---
+
+## จุดเด่นของแมพชุดนี้
+
+- **อาคารคณะไอที สจล.:** วัดขนาดจากภาพถ่าย พาโนรามา และภาพดาวเทียม (จุดสำคัญคลาดเคลื่อนไม่เกิน ~0.3 ม.) หน้าต่างเป็นช่องจริง ทุกห้องทุกชั้นมีไฟเปิดตอนกลางคืน
+- **โถงทางเข้าจริง (Real Interior):** ชั้น 1, ชั้นลอย (M), ระเบียงชั้น 2, บันได, เคาน์เตอร์, ป้าย `IT KMITL` / `KMITL FIGHT` และเก้าอี้ มองทะลุผ่านกระจกใสได้ทั้งกลางวันและกลางคืน
+- **โรงอาหารคณะ (`iT FOOD CENTER`):** ภายนอก, หลังคาโซลาร์, โถง, โต๊ะ 72 ตัว, ร้านค้า 11 ช่อง และชั้น 2 รวมอยู่ในไฟล์ `.blend` เดียวกัน
+- **โลโก้คณะ IT-KMITL 3 จุด + แพ็ก Asset แยก:** ผนังหอฝั่งตะวันตก, กระจกประตูตะวันออก และป้ายโรงอาหาร พร้อม Asset Library `.blend`/`.glb`/SVG/PNG ใน [`assets/logos/it_kmitl/`](assets/logos/it_kmitl/README.md)
+- **สภาพแวดล้อม & เมือง 1.7 กม.:** ถนนฉลองกรุง, ซุ้มประตู `KMITL FIGHT`, ตึกเอนฝั่งตรงข้าม, สะพานลอย, ต้นไม้ (ทั้งแบบสมจริงและแบบง่ายสำหรับ Toon/Freestyle) และเมืองรอบข้างจาก OpenStreetMap
+- **ท้องฟ้า 4 ช่วงเวลาในไฟล์เดียว:** `KMITL 1 Day`, `KMITL 2 Gold`, `KMITL 3 Sunset`, `KMITL 4 Night` — แพ็ก texture และ EXR ครบในไฟล์เดียว
+
+---
+
+## อัลบั้มภาพตัวอย่าง (26 มุม Full HD)
+
+ดูภาพทั้งหมด 26 มุม (กลางวัน, แดดทอง, พระอาทิตย์ตก, กลางคืน, รอบอาคาร 4 ด้าน, มุมสูง, โถงทางเข้า และโรงอาหาร) ได้ที่ [`showcase/`](showcase/README.md) หรือเปิดดูแบบแกลเลอรีออฟไลน์ที่ [`showcase/gallery.html`](showcase/gallery.html)
+
+[![Contact Sheet 26 Views](showcase/00_Album_Contact_Sheet.jpg)](showcase/00_Album_Contact_Sheet.jpg)
+
+---
+
+## โครงสร้างโฟลเดอร์
+
+```text
+it-kmitl-3d-map/
+├── map                         # CLI กลางตัวเดียว (./map build | check | preview | album | logo | sync)
+├── models/
+│   ├── kmitl_exterior.blend    # ⭐ ไฟล์โมเดล 3D พร้อมใช้งาน (161 MB, Git LFS, 4 ท้องฟ้า)
+│   ├── cameras.json            # ตารางมุมกล้องมาตรฐาน 16 มุม (สำหรับเชื่อมเอนจินภายนอก)
+│   └── archive/                # โมเดลรุ่นเก่า v1 (Git LFS) + ข้อมูลสำรอง
+├── src/
+│   ├── kmitl_exterior/         # โค้ด Python (Blender 4.5) สร้างอาคาร โถง โรงอาหาร สภาพแวดล้อม ท้องฟ้า
+│   └── it_kmitl_logo.py        # สคริปต์สร้าง/โหลดโลโก้คณะ IT-KMITL 3D
+├── data/
+│   ├── it_kmitl/               # ข้อมูลวัดขนาดอาคารและพื้นที่รอบ (JSON, GeoJSON, แบบ 9 แผ่น, ภาพ CC BY-SA)
+│   └── it_canteen/             # ข้อมูลวัดขนาดโรงอาหาร ร้านค้า และแบบ 8 แผ่น
+├── assets/
+│   ├── branding/               # แบนเนอร์โลโก้คณะและสถาบัน (IT-KMITL-Logo.png)
+│   ├── logos/it_kmitl/         # แพ็ก Asset โลโก้ IT-KMITL (.blend, .glb, SVG, PNG 2048px)
+│   ├── fonts/Kanit/            # ฟอนต์ Kanit (SIL OFL) สำหรับป้ายภาษาไทยในโมเดล
+│   └── cc0/                    # (gitignored) Poly Haven CC0 textures & skies โหลดอัตโนมัติตอน build
+├── showcase/                   # อัลบั้มภาพ 26 มุม (1920×1080) + Contact Sheet + gallery.html
+├── docs/
+│   ├── HANDOFF_AND_TODO.md     # ⭐ คู่มือส่งมอบและรายการงานที่ยังไม่เสร็จ
+│   ├── BUILD_PLAN.md           # แผนงาน กับดักที่เจอ และบันทึกความคืบหน้า
+│   └── IT_KMITL_LOGO_ASSET_GUIDE.md
+├── CONTRIBUTING.md             # แนวทางสำหรับผู้ร่วมพัฒนา (Contributor Guide)
+└── AGENTS.md                   # คู่มือปฏิบัติการสำหรับ AI Agent
+```
+
+---
+
+## เริ่มต้นใช้งาน (Quickstart)
+
+### 1. Clone พร้อมดึงไฟล์ `.blend` ผ่าน Git LFS
+ไฟล์ `.blend` เก็บผ่าน **Git LFS** หลัง clone ต้องดึงไฟล์จริงก่อนเปิดใน Blender:
+
+```bash
+git clone https://github.com/Jesselpetry/it-kmitl-3d-map.git
+cd it-kmitl-3d-map
+git lfs install
+git lfs pull
+```
+
+### 2. เปิดดูใน Blender 4.5.3 LTS
+1. เปิด [`models/kmitl_exterior.blend`](models/kmitl_exterior.blend)
+2. เลือกช่วงเวลาจากช่อง **Scene** มุมขวาบน: `KMITL 1 Day` / `KMITL 2 Gold` / `KMITL 3 Sunset` / `KMITL 4 Night`
+3. กด **`Z` → Rendered** (ครั้งแรกรอ compile shader ราว 1 นาที)
+4. เปลี่ยนมุมกล้องจากคอลเลกชัน `Cameras` หรือกด **`Shift + ~`** เพื่อเดินสำรวจด้วย `W A S D`
+
+### 3. แก้โค้ด/ข้อมูล แล้ว Build ใหม่ใน ~10 วินาที
+
+```bash
+./map build                     # สร้าง models/kmitl_exterior.blend + models/cameras.json ใหม่ (โหลด CC0 อัตโนมัติ)
+./map check                     # ตรวจคุณภาพไฟล์อัตโนมัติ (ต้องจบด้วย RESULT 0 problems)
+./map preview "--sky day --w 1280" frontLawn canteenPlaza   # เรนเดอร์ทดสอบเร็วโดยไม่ทับไฟล์จริง
+./map album                     # เรนเดอร์อัลบั้มภาพ 26 มุมเข้า showcase/
+```
+
+---
+
+## การเชื่อมต่อเข้ากับ `ai-video-generator` (และโปรเจกต์ละคร AI อื่นๆ)
+
+โมเดลใน `models/kmitl_exterior.blend` ออกแบบให้มีคอลเลกชันบนสุดชื่อ `kmitl_exterior` และ World ที่มี custom property `mood` (`day`, `gold`, `sunset`, `night`) เพื่อให้เอนจินภายนอก append ไปใช้ได้ทันที
+
+```bash
+# ซิงก์โมเดล + มุมกล้องไปยัง repo ai-video-generator ที่อยู่โฟลเดอร์ข้างๆ
+./map sync ../ai-video-generator
+```
+
+หรือจากฝั่ง `ai-video-generator` สามารถรัน `./studio sync-kmitl` (หรือ `./studio build-kmitl`) ได้เช่นกัน
+
+---
+
+## งานที่ยังทำไม่เสร็จ & แผนพัฒนาต่อ
+
+โมเดลรุ่นปัจจุบันใช้งานได้เต็มรูปแบบแล้ว แต่ยังมีงานเก็บรายละเอียดภาพและข้อมูลบางส่วนที่ยังไม่มีภาพถ่ายจริง (เช่น ชื่อร้านในโรงอาหาร, ฟ้ากลางวัน, พุ่มไม้/ต้นไม้บางจุด, เพดานโถง 0.16 ม., ผิวห่าง < 3 ซม. และตรวจ Cycles รอบสุดท้าย)
+
+- รายการงานที่เหลือทั้งหมดพร้อมพิกัดและเลขบรรทัด: **[docs/HANDOFF_AND_TODO.md](docs/HANDOFF_AND_TODO.md#ยังไม่เสร็จ)**
+- แนวทางการร่วมพัฒนา (PR, การแก้ข้อมูล, กติกาสิทธิ์ภาพ): **[CONTRIBUTING.md](CONTRIBUTING.md)**
+
+---
+
+## เครดิตและสิทธิ์ใช้งาน (Credits & Licenses)
+
+เมื่อนำภาพหรือวิดีโอที่เห็นเมืองรอบข้างไปเผยแพร่สาธารณะ **ต้องใส่เครดิตนี้:**
+
+- `© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright`
+- `Building heights: Google Open Buildings 2.5D Temporal Dataset, CC BY 4.0`
+
+**ทรัพยากรอื่นที่ใช้ในโปรเจกต์:**
+- **Textures & Skies:** Poly Haven (CC0 1.0)
+- **Thai Font:** Kanit (SIL Open Font License 1.1)
+- **Reference Photos (`data/it_kmitl/photos/`):** KartaView (CC BY-SA 4.0) — ดูรายละเอียดที่ [`data/it_kmitl/SOURCES.md`](data/it_kmitl/SOURCES.md)
+- **Private References:** ภาพทัวร์ 360 ของคณะและภาพดาวเทียม Esri ถูกกันออกจาก git ด้วย `.gitignore` (`private/`) ห้ามอัปโหลดขึ้น repository

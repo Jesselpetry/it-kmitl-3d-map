@@ -1,0 +1,2 @@
+# Blender 3D models are large binaries kept in Git LFS
+*.blend filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,1475 @@
+{
+ "schema": "it_kmitl_cameras/2",
+ "frame": "building.json frame",
+ "photo_model": "F=(sin yaw cos pitch, cos yaw cos pitch, sin pitch); R=(cos yaw, -sin yaw, 0); U=RxF; roll c: R=R cos c+U sin c, U=U cos c-R sin c; u=d.R/d.F, v=d.U/d.F, k=1+k1(u^2+v^2); px=W/2+f*u*k, py=H/2-f*v*k. Yaw is clockwise from building north.",
+ "blender_note": "matrix_world and lens_mm fit the images named in file. Those are free of lens distortion.",
+ "photos": [
+  {
+   "id": "N1",
+   "file": "photos/matched/kartaview_2573329417_undistorted.jpg",
+   "kind": "photo",
+   "image": "kartaview_2573329417",
+   "date": "2025-06-02",
+   "shows": "north facade, core tower, open frame",
+   "size": [
+    3840,
+    2160
+   ],
+   "position": [
+    187.19,
+    127.04,
+    1.38
+   ],
+   "yaw": 265.09,
+   "pitch": 0.44,
+   "roll": -0.36,
+   "focal_px": 2852.1,
+   "k1": 0.0031,
+   "blender": {
+    "lens_mm": 26.738,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.085574,
+      0.007199,
+      0.996306,
+      187.185372
+     ],
+     [
+      0.996312,
+      0.006941,
+      0.085524,
+      127.041336
+     ],
+     [
+      -0.006299,
+      0.99995,
+      -0.007766,
+      1.376638
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N2",
+   "file": "photos/matched/kartaview_2627171228_undistorted.jpg",
+   "kind": "photo",
+   "image": "kartaview_2627171228",
+   "date": "2025-11-11",
+   "shows": "north facade east half, east end",
+   "size": [
+    4096,
+    2304
+   ],
+   "position": [
+    176.31,
+    126.28,
+    1.41
+   ],
+   "yaw": 261.75,
+   "pitch": 7.35,
+   "roll": 0.82,
+   "focal_px": 3012.0,
+   "k1": 0.0051,
+   "blender": {
+    "lens_mm": 26.473,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.14169,
+      0.128702,
+      0.981509,
+      176.31201
+     ],
+     [
+      0.98981,
+      0.004239,
+      0.142332,
+      126.280269
+     ],
+     [
+      0.014158,
+      0.991674,
+      -0.127991,
+      1.407268
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "SE",
+   "file": "photos/matched/kartaview_2464553289_undistorted.jpg",
+   "kind": "photo",
+   "image": "kartaview_2464553289",
+   "date": "2024-10-16",
+   "shows": "east facade, penthouse glass, east end",
+   "size": [
+    3840,
+    2160
+   ],
+   "position": [
+    196.88,
+    -67.37,
+    1.7
+   ],
+   "yaw": 266.03,
+   "pitch": 4.24,
+   "roll": -0.32,
+   "focal_px": 2883.8,
+   "k1": 0.0346,
+   "blender": {
+    "lens_mm": 27.036,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.069684,
+      0.073283,
+      0.994874,
+      196.880291
+     ],
+     [
+      0.997553,
+      0.010735,
+      0.069081,
+      -67.371665
+     ],
+     [
+      -0.005618,
+      0.997253,
+      -0.073851,
+      1.697055
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "S1",
+   "file": "photos/matched/kartaview_2480886105_undistorted.jpg",
+   "kind": "photo",
+   "image": "kartaview_2480886105",
+   "date": "2024-10-21",
+   "shows": "south facade over the trees",
+   "size": [
+    3840,
+    2160
+   ],
+   "position": [
+    67.02,
+    -66.39,
+    1.05
+   ],
+   "yaw": 268.54,
+   "pitch": 2.67,
+   "roll": 0.16,
+   "focal_px": 2789.4,
+   "k1": 0.0052,
+   "blender": {
+    "lens_mm": 26.151,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.025403,
+      0.046677,
+      0.998587,
+      67.021279
+     ],
+     [
+      0.999673,
+      -0.00164,
+      0.025507,
+      -66.388685
+     ],
+     [
+      0.002828,
+      0.998909,
+      -0.04662,
+      1.053798
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "file": "photos/matched/kartaview_2464553401_undistorted.jpg",
+   "kind": "photo",
+   "image": "kartaview_2464553401",
+   "date": "2024-10-16",
+   "shows": "south facade, south bay, penthouse",
+   "size": [
+    3840,
+    2160
+   ],
+   "position": [
+    52.05,
+    -65.68,
+    1.37
+   ],
+   "yaw": 265.28,
+   "pitch": 4.79,
+   "roll": 0.62,
+   "focal_px": 2723.2,
+   "k1": -0.0563,
+   "blender": {
+    "lens_mm": 25.53,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.081367,
+      0.084146,
+      0.993126,
+      52.051466
+     ],
+     [
+      0.996626,
+      -0.003886,
+      0.081983,
+      -65.684257
+     ],
+     [
+      0.010758,
+      0.996446,
+      -0.083546,
+      1.366589
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "H",
+   "file": "private/matched/tour_start_page_undistorted.jpg",
+   "kind": "photo",
+   "image": "tour_start_page",
+   "date": "unknown",
+   "shows": "main view from the south-east lawn",
+   "size": [
+    4000,
+    2250
+   ],
+   "position": [
+    44.68,
+    -36.33,
+    1.77
+   ],
+   "yaw": 318.79,
+   "pitch": 17.29,
+   "roll": 0.67,
+   "focal_px": 1522.2,
+   "k1": -0.056,
+   "note": "Lines near the lower right corner lean up to 16 px (about 0.15 m) against the camera model. Trust building.json there, not a trace of the photo. At the far left (south stair, palms) heights read about 0.2 m too high.",
+   "blender": {
+    "lens_mm": 13.7,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.75452,
+      0.187049,
+      0.629057,
+      44.675713
+     ],
+     [
+      0.656182,
+      -0.231333,
+      -0.718269,
+      -36.328559
+     ],
+     [
+      0.01117,
+      0.954724,
+      -0.297283,
+      1.769607
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CON",
+   "file": "private/matched/construction_photo_undistorted.jpg",
+   "kind": "photo",
+   "image": "construction_photo",
+   "date": "unknown",
+   "shows": "raw structure from the south-east, south wall without trees",
+   "size": [
+    481,
+    320
+   ],
+   "position": [
+    55.09,
+    -35.56,
+    1.78
+   ],
+   "yaw": 299.47,
+   "pitch": 13.76,
+   "roll": -4.01,
+   "focal_px": 488.6,
+   "k1": 0.0,
+   "note": "The photo has strong barrel distortion (ideal offset = offset * (1 + 0.195 r^2), r = offset / focal) and looks sharpened by software. The undistorted copy is 3 times larger, no added detail.",
+   "undistorted_size": [
+    1443,
+    960
+   ],
+   "blender": {
+    "lens_mm": 36.568,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.476223,
+      0.240917,
+      0.845677,
+      55.091023
+     ],
+     [
+      0.876697,
+      -0.055789,
+      -0.477798,
+      -35.563785
+     ],
+     [
+      -0.06793,
+      0.968941,
+      -0.237779,
+      1.781875
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T01",
+   "file": "private/matched/tour_01.jpg",
+   "kind": "tour crop",
+   "panorama": 1,
+   "date": "2026-08 to 2026-09",
+   "shows": "south-west corner, west end of the south block, gate canopy from the south",
+   "size": [
+    2048,
+    1500
+   ],
+   "position": [
+    -55.9,
+    -44.91,
+    1.37
+   ],
+   "yaw": 23.37,
+   "pitch": 20.09,
+   "focal_px": 1024.0,
+   "blender": {
+    "lens_mm": 18.0,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.918495,
+      -0.132806,
+      -0.372464,
+      -55.896363
+     ],
+     [
+      -0.395416,
+      -0.316851,
+      -0.86212,
+      -44.906546
+     ],
+     [
+      -0.003521,
+      0.939131,
+      -0.34354,
+      1.372134
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T02",
+   "file": "private/matched/tour_02.jpg",
+   "kind": "tour crop",
+   "panorama": 2,
+   "date": "2026-08 to 2026-09",
+   "shows": "gate canopy close up, pylons, cut metal soffit, west wall behind",
+   "size": [
+    2400,
+    1500
+   ],
+   "position": [
+    -55.99,
+    -26.9,
+    1.39
+   ],
+   "yaw": 28.92,
+   "pitch": 11.25,
+   "focal_px": 1006.9,
+   "blender": {
+    "lens_mm": 15.104,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.87628,
+      -0.084861,
+      -0.47427,
+      -55.986044
+     ],
+     [
+      -0.481685,
+      -0.175979,
+      -0.858493,
+      -26.903956
+     ],
+     [
+      -0.010609,
+      0.980729,
+      -0.195083,
+      1.386004
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T03",
+   "file": "private/matched/tour_03.jpg",
+   "kind": "tour crop",
+   "panorama": 3,
+   "date": "2026-08 to 2026-09",
+   "shows": "north-west corner, west tower with iT logo, gate canopy from the north",
+   "size": [
+    1900,
+    1500
+   ],
+   "position": [
+    -55.89,
+    33.76,
+    1.47
+   ],
+   "yaw": 162.0,
+   "pitch": 22.28,
+   "focal_px": 1055.1,
+   "blender": {
+    "lens_mm": 19.991,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.951231,
+      -0.115924,
+      -0.285868,
+      -55.892972
+     ],
+     [
+      -0.308476,
+      0.36101,
+      0.880065,
+      33.761943
+     ],
+     [
+      0.00118,
+      0.925329,
+      -0.379164,
+      1.469975
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T04",
+   "file": "private/matched/tour_04.jpg",
+   "kind": "tour crop",
+   "panorama": 4,
+   "date": "2026-08 to 2026-09",
+   "shows": "north facade, west half, open concrete frame, parking openings",
+   "size": [
+    2000,
+    1600
+   ],
+   "position": [
+    -34.58,
+    43.36,
+    1.52
+   ],
+   "yaw": 180.85,
+   "pitch": 24.58,
+   "focal_px": 1035.5,
+   "blender": {
+    "lens_mm": 18.64,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.999904,
+      0.003474,
+      0.013414,
+      -34.581604
+     ],
+     [
+      0.013643,
+      0.415986,
+      0.909269,
+      43.36159
+     ],
+     [
+      -0.002421,
+      0.909364,
+      -0.415994,
+      1.524468
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T05",
+   "file": "private/matched/tour_05.jpg",
+   "kind": "tour crop",
+   "panorama": 5,
+   "date": "2026-08 to 2026-09",
+   "shows": "north facade middle, motorbike shelter, auditorium west wall",
+   "size": [
+    2400,
+    1500
+   ],
+   "position": [
+    -19.15,
+    43.18,
+    1.49
+   ],
+   "yaw": 154.99,
+   "pitch": 17.01,
+   "focal_px": 1006.9,
+   "blender": {
+    "lens_mm": 15.104,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.903937,
+      -0.139366,
+      -0.40432,
+      -19.147239
+     ],
+     [
+      -0.427343,
+      0.257678,
+      0.866591,
+      43.1789
+     ],
+     [
+      -0.016589,
+      0.956127,
+      -0.292482,
+      1.489393
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T07",
+   "file": "private/matched/tour_07.jpg",
+   "kind": "tour crop",
+   "panorama": 7,
+   "date": "2026-08 to 2026-09",
+   "shows": "north facade east half, toilet block, auditorium foyer",
+   "size": [
+    1800,
+    1500
+   ],
+   "position": [
+    64.24,
+    43.21,
+    1.56
+   ],
+   "yaw": 222.93,
+   "pitch": 17.89,
+   "focal_px": 1072.6,
+   "blender": {
+    "lens_mm": 21.452,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.732756,
+      0.20744,
+      0.648103,
+      64.239036
+     ],
+     [
+      0.680488,
+      0.226641,
+      0.696829,
+      43.211751
+     ],
+     [
+      -0.002336,
+      0.951632,
+      -0.307233,
+      1.561407
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T08",
+   "file": "private/matched/tour_08.jpg",
+   "kind": "tour crop",
+   "panorama": 8,
+   "date": "2026-08 to 2026-09",
+   "shows": "east end of the north bar, fire stair box",
+   "size": [
+    2100,
+    1700
+   ],
+   "position": [
+    65.43,
+    23.68,
+    1.48
+   ],
+   "yaw": 221.26,
+   "pitch": 29.44,
+   "focal_px": 1014.0,
+   "blender": {
+    "lens_mm": 17.382,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.751637,
+      0.324413,
+      0.57428,
+      65.432103
+     ],
+     [
+      0.659577,
+      0.369245,
+      0.654688,
+      23.680823
+     ],
+     [
+      0.000339,
+      0.87087,
+      -0.491514,
+      1.476705
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T11",
+   "file": "private/matched/tour_11.jpg",
+   "kind": "tour crop",
+   "panorama": 11,
+   "date": "2026-08 to 2026-09",
+   "shows": "east stairs, courtyard wall, lobby, east portal",
+   "size": [
+    2100,
+    1400
+   ],
+   "position": [
+    65.06,
+    -15.06,
+    1.5
+   ],
+   "yaw": 288.51,
+   "pitch": 13.79,
+   "focal_px": 1014.0,
+   "blender": {
+    "lens_mm": 17.382,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.319513,
+      0.223181,
+      0.920924,
+      65.058766
+     ],
+     [
+      0.947542,
+      -0.084188,
+      -0.308345,
+      -15.059856
+     ],
+     [
+      0.008714,
+      0.971135,
+      -0.238373,
+      1.496093
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T12",
+   "file": "private/matched/tour_12.jpg",
+   "kind": "tour crop",
+   "panorama": 12,
+   "date": "2026-08 to 2026-09",
+   "shows": "east portal and lobby glass from the terrace",
+   "size": [
+    2500,
+    1600
+   ],
+   "position": [
+    38.72,
+    -10.41,
+    4.19
+   ],
+   "yaw": 281.52,
+   "pitch": 17.52,
+   "focal_px": 976.6,
+   "blender": {
+    "lens_mm": 14.063,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.203242,
+      0.292537,
+      0.934406,
+      38.722765
+     ],
+     [
+      0.97906,
+      -0.07198,
+      -0.19042,
+      -10.409328
+     ],
+     [
+      0.011553,
+      0.953541,
+      -0.30104,
+      4.191027
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T13",
+   "file": "private/matched/tour_13.jpg",
+   "kind": "tour crop",
+   "panorama": 13,
+   "date": "2026-08 to 2026-09",
+   "shows": "south-east corner from the road",
+   "size": [
+    1900,
+    1500
+   ],
+   "position": [
+    63.57,
+    -35.06,
+    1.36
+   ],
+   "yaw": 318.94,
+   "pitch": 15.04,
+   "focal_px": 1055.1,
+   "blender": {
+    "lens_mm": 19.991,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.755111,
+      0.165418,
+      0.634385,
+      63.572925
+     ],
+     [
+      0.655566,
+      -0.20003,
+      -0.728163,
+      -35.057591
+     ],
+     [
+      0.006445,
+      0.965725,
+      -0.259487,
+      1.357788
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T14",
+   "file": "private/matched/tour_14.jpg",
+   "kind": "tour crop",
+   "panorama": 14,
+   "date": "2026-08 to 2026-09",
+   "shows": "pool, lobby, round columns, upper floors, south stair",
+   "size": [
+    2400,
+    1500
+   ],
+   "position": [
+    42.21,
+    -36.34,
+    1.56
+   ],
+   "yaw": 308.96,
+   "pitch": 15.97,
+   "focal_px": 1006.9,
+   "blender": {
+    "lens_mm": 15.104,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.629361,
+      0.212078,
+      0.747614,
+      42.209283
+     ],
+     [
+      0.777107,
+      -0.175336,
+      -0.604452,
+      -36.339353
+     ],
+     [
+      0.002892,
+      0.961395,
+      -0.275157,
+      1.562037
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T15",
+   "file": "private/matched/tour_15.jpg",
+   "kind": "tour crop",
+   "panorama": 15,
+   "date": "2026-08 to 2026-09",
+   "shows": "south stair, south portal, end of the lower wall",
+   "size": [
+    2500,
+    1500
+   ],
+   "position": [
+    13.35,
+    -38.25,
+    1.66
+   ],
+   "yaw": 344.73,
+   "pitch": 26.53,
+   "focal_px": 976.6,
+   "blender": {
+    "lens_mm": 14.063,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.963128,
+      0.129797,
+      0.235664,
+      13.34566
+     ],
+     [
+      0.268809,
+      -0.427557,
+      -0.863097,
+      -38.253144
+     ],
+     [
+      -0.011268,
+      0.894621,
+      -0.446683,
+      1.658568
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T17",
+   "file": "private/matched/tour_17.jpg",
+   "kind": "tour crop",
+   "panorama": 17,
+   "date": "2026-08 to 2026-09",
+   "shows": "parking level under the building, looking west",
+   "size": [
+    2500,
+    1300
+   ],
+   "position": [
+    -15.54,
+    -2.37,
+    2.05
+   ],
+   "yaw": 268.05,
+   "pitch": 1.09,
+   "focal_px": 976.6,
+   "blender": {
+    "lens_mm": 14.063,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.034224,
+      0.018565,
+      0.999242,
+      -15.535019
+     ],
+     [
+      0.999357,
+      0.011324,
+      0.034018,
+      -2.371381
+     ],
+     [
+      -0.010684,
+      0.999764,
+      -0.01894,
+      2.05
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T17E",
+   "file": "private/matched/tour_17e.jpg",
+   "kind": "tour crop",
+   "panorama": 17,
+   "date": "2026-08 to 2026-09",
+   "shows": "parking level, entrance glass and sign",
+   "size": [
+    2400,
+    1300
+   ],
+   "position": [
+    -15.54,
+    -2.37,
+    2.05
+   ],
+   "yaw": 90.83,
+   "pitch": 1.62,
+   "focal_px": 1006.9,
+   "blender": {
+    "lens_mm": 15.104,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      -0.014861,
+      -0.02812,
+      -0.999494,
+      -15.535019
+     ],
+     [
+      -0.999831,
+      0.011224,
+      0.01455,
+      -2.371381
+     ],
+     [
+      0.010809,
+      0.999542,
+      -0.028282,
+      2.05
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T18",
+   "file": "private/matched/tour_18.jpg",
+   "kind": "tour crop",
+   "panorama": 18,
+   "date": "2026-08 to 2026-09",
+   "shows": "south facade west half, glass bay",
+   "size": [
+    2500,
+    1600
+   ],
+   "position": [
+    -30.55,
+    -38.33,
+    1.48
+   ],
+   "yaw": 28.56,
+   "pitch": 30.34,
+   "focal_px": 976.6,
+   "blender": {
+    "lens_mm": 14.063,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [
+      0.879595,
+      -0.236832,
+      -0.412582,
+      -30.549833
+     ],
+     [
+      -0.475703,
+      -0.446112,
+      -0.758084,
+      -38.334757
+     ],
+     [
+      -0.004519,
+      0.863073,
+      -0.50506,
+      1.482059
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  }
+ ],
+ "panorama_model": "Equirectangular, 360 x 180 degrees. Column px looks at yaw = (px/width - 0.5) * 360 degrees clockwise from the image centre. Building azimuth (clockwise from +y) = yaw + heading. tilt is the small lean of the camera in degrees: q = Ry(tilt[1]) Rx(tilt[0]) Rz(heading) (X - position), q = (right, forward, up).",
+ "panoramas": [
+  {
+   "id": 1,
+   "file": "private/panoramas/pano_01.jpg",
+   "tour_label": "ภายนอก 1",
+   "where": "west road, south-west corner",
+   "position": [
+    -55.9,
+    -44.91,
+    1.37
+   ],
+   "heading": 356.34,
+   "tilt": [
+    0.06,
+    -0.25
+   ]
+  },
+  {
+   "id": 2,
+   "file": "private/panoramas/pano_02.jpg",
+   "tour_label": "ภายนอก 2",
+   "where": "under the gate canopy",
+   "position": [
+    -55.99,
+    -26.9,
+    1.39
+   ],
+   "heading": 357.08,
+   "tilt": [
+    -0.29,
+    -0.54
+   ]
+  },
+  {
+   "id": 3,
+   "file": "private/panoramas/pano_03.jpg",
+   "tour_label": "ภายนอก 3",
+   "where": "west road, north-west corner",
+   "position": [
+    -55.89,
+    33.76,
+    1.47
+   ],
+   "heading": 351.92,
+   "tilt": [
+    -0.35,
+    -0.13
+   ]
+  },
+  {
+   "id": 4,
+   "file": "private/panoramas/pano_04.jpg",
+   "tour_label": "ภายนอก 4",
+   "where": "north service road, west",
+   "position": [
+    -34.58,
+    43.36,
+    1.52
+   ],
+   "heading": 94.71,
+   "tilt": [
+    -0.12,
+    -0.35
+   ]
+  },
+  {
+   "id": 5,
+   "file": "private/panoramas/pano_05.jpg",
+   "tour_label": "ภายนอก 5",
+   "where": "north service road, beside the shelter",
+   "position": [
+    -19.15,
+    43.18,
+    1.49
+   ],
+   "heading": 89.44,
+   "tilt": [
+    -1.0,
+    -0.09
+   ]
+  },
+  {
+   "id": 6,
+   "file": "private/panoramas/pano_06.jpg",
+   "tour_label": "ภายนอก 6",
+   "where": "north-east yard beside the auditorium",
+   "note": "pose not solved, use for look only"
+  },
+  {
+   "id": 7,
+   "file": "private/panoramas/pano_07.jpg",
+   "tour_label": "ภายนอก 7",
+   "where": "north-east corner, road",
+   "position": [
+    64.24,
+    43.21,
+    1.56
+   ],
+   "heading": 105.86,
+   "tilt": [
+    -0.28,
+    -0.25
+   ]
+  },
+  {
+   "id": 8,
+   "file": "private/panoramas/pano_08.jpg",
+   "tour_label": "ภายนอก 8",
+   "where": "east road",
+   "position": [
+    65.43,
+    23.68,
+    1.48
+   ],
+   "heading": 96.47,
+   "tilt": [
+    -0.13,
+    -0.22
+   ]
+  },
+  {
+   "id": 9,
+   "file": "private/panoramas/pano_09.jpg",
+   "tour_label": "ภายนอก 9",
+   "where": "canteen hall on the other side of the east road, not this building",
+   "note": "pose not solved, use for look only"
+  },
+  {
+   "id": 10,
+   "file": "private/panoramas/pano_10.jpg",
+   "tour_label": "ภายนอก 10",
+   "where": "canteen entrance, not this building",
+   "note": "pose not solved, use for look only"
+  },
+  {
+   "id": 11,
+   "file": "private/panoramas/pano_11.jpg",
+   "check": "the canteen survey of 2026-12-23 got heading 272.04 from straight lines of both buildings, 0.8 degree less than below; photo T11 was solved on its own and is not affected",
+   "tour_label": "ภายนอก 11",
+   "where": "foot of the east stairs",
+   "position": [
+    65.06,
+    -15.06,
+    1.5
+   ],
+   "heading": 272.84,
+   "tilt": [
+    -0.0,
+    0.52
+   ]
+  },
+  {
+   "id": 12,
+   "file": "private/panoramas/pano_12.jpg",
+   "tour_label": "ภายนอก 12",
+   "where": "east terrace",
+   "position": [
+    38.72,
+    -10.41,
+    4.19
+   ],
+   "heading": 273.22,
+   "tilt": [
+    0.25,
+    0.63
+   ]
+  },
+  {
+   "id": 13,
+   "file": "private/panoramas/pano_13.jpg",
+   "tour_label": "ภายนอก 13",
+   "where": "south-east corner, road",
+   "position": [
+    63.57,
+    -35.06,
+    1.36
+   ],
+   "heading": 19.4,
+   "tilt": [
+    -0.18,
+    0.43
+   ]
+  },
+  {
+   "id": 14,
+   "file": "private/panoramas/pano_14.jpg",
+   "tour_label": "ภายนอก 14",
+   "where": "lawn beside the pool",
+   "position": [
+    42.21,
+    -36.34,
+    1.56
+   ],
+   "heading": 2.87,
+   "tilt": [
+    0.15,
+    0.48
+   ]
+  },
+  {
+   "id": 15,
+   "file": "private/panoramas/pano_15.jpg",
+   "tour_label": "ภายนอก 15",
+   "where": "foot of the south stair",
+   "position": [
+    13.35,
+    -38.25,
+    1.66
+   ],
+   "heading": 98.36,
+   "tilt": [
+    0.35,
+    0.8
+   ]
+  },
+  {
+   "id": 16,
+   "file": "private/panoramas/pano_16.jpg",
+   "tour_label": "ภายนอก 16",
+   "where": "south footpath behind palms",
+   "note": "pose not solved, use for look only"
+  },
+  {
+   "id": 17,
+   "file": "private/panoramas/pano_17.jpg",
+   "tour_label": "ภายนอก 17",
+   "where": "parking level",
+   "position": [
+    -15.54,
+    -2.37,
+    2.05
+   ],
+   "heading": 88.73,
+   "tilt": [
+    0.15,
+    0.61
+   ]
+  },
+  {
+   "id": 18,
+   "file": "private/panoramas/pano_18.jpg",
+   "tour_label": "ภายนอก 18",
+   "where": "south footpath, west",
+   "position": [
+    -30.55,
+    -38.33,
+    1.48
+   ],
+   "heading": 262.48,
+   "tilt": [
+    0.01,
+    0.45
+   ]
+  }
+ ],
+ "satellite_model": "map point of a roof at height z appears at (x+ax*z+tx, y+ay*z+ty) in the local frame",
+ "satellites": [
+  {
+   "wayback_release": "2026-06-30",
+   "captured": "2026-01-24",
+   "sensor": "WorldView-02",
+   "ax": -0.3876,
+   "ay": -0.0828,
+   "tx": 0.88,
+   "ty": 0.98,
+   "sees": "east sides",
+   "local_time_utc7": 10.58
+  },
+  {
+   "wayback_release": "2025-11-20",
+   "captured": "2025-03-22",
+   "sensor": "Legion-04",
+   "ax": -0.2183,
+   "ay": -0.1452,
+   "tx": 0.36,
+   "ty": 0.58,
+   "sees": "east and north sides",
+   "local_time_utc7": 14.0
+  },
+  {
+   "wayback_release": "2023-08-10",
+   "captured": "2023-02-21",
+   "sensor": "WorldView-03",
+   "ax": 0.3017,
+   "ay": 0.0387,
+   "tx": 3.34,
+   "ty": -4.62,
+   "sees": "west sides",
+   "local_time_utc7": 10.78
+  },
+  {
+   "wayback_release": "2022-11-02",
+   "captured": "2022-01-13",
+   "sensor": "WorldView-03",
+   "ax": 0.6037,
+   "ay": -0.0566,
+   "tx": -2.17,
+   "ty": -0.22,
+   "sees": "west sides",
+   "local_time_utc7": 10.8
+  },
+  {
+   "wayback_release": "2021-07-21",
+   "captured": "2020-11-09",
+   "sensor": "GeoEye-1",
+   "ax": -0.4912,
+   "ay": -0.1911,
+   "tx": 0.8,
+   "ty": 0.42,
+   "sees": "east and north sides",
+   "local_time_utc7": 10.64
+  },
+  {
+   "wayback_release": "2018-10-17",
+   "captured": "2017-11-03",
+   "sensor": "WorldView-02",
+   "ax": 0.0906,
+   "ay": -0.3326,
+   "tx": -0.17,
+   "ty": 1.52,
+   "sees": "top and north sides",
+   "local_time_utc7": 10.9
+  },
+  {
+   "wayback_release": "2017-11-16",
+   "captured": "2016-12-21",
+   "sensor": "WorldView-02",
+   "ax": 0.0964,
+   "ay": 0.1798,
+   "tx": -0.99,
+   "ty": -0.68,
+   "sees": "top and south sides",
+   "local_time_utc7": 10.95
+  },
+  {
+   "wayback_release": "2017-03-15",
+   "captured": "2015-12-10",
+   "sensor": "GeoEye-1",
+   "ax": 0.6255,
+   "ay": 0.0605,
+   "tx": -2.06,
+   "ty": 2.01,
+   "sees": "west sides",
+   "local_time_utc7": 10.89
+  }
+ ]
+}

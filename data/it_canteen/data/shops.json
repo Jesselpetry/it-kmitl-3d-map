@@ -1,0 +1,400 @@
+{
+ "schema": "it_canteen.shops/1",
+ "state": "FINAL for this research round, 2026-12-23",
+ "updated": "2026-12-23",
+ "status_note": "\"confirmed\" for a stall means: the stall, its position, look and visible goods are clear in the official faculty tour. It does not mean that the shop name is known. name_th is null where no name could be read. Do not invent names for the model.",
+ "view_note": "view_yaw_scene9 = yaw range in degrees in tour scene \"ภายนอก 9\" (north -98, east -8, south +82, west +172), for finding the stall in the panorama.",
+ "shops": [
+  {
+   "id": "N1",
+   "name_th": null,
+   "name_en": null,
+   "sells": "drinks and packed snacks: syrup bottles, stacks of cups, wire baskets with snack packs, upright drinks fridge",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 1, east end, next to the blue door in the north-east corner",
+   "sign_look": "dark grey header, white line drawing at its right end, no readable text; four LED tubes; thin black brick pattern drawn on the back wall; black menu poster with one red line on the side of the fridge",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "1 (not visible, follows from the row 7 to 2)",
+   "state_in_picture": "open",
+   "view_yaw_scene9": [
+    -68,
+    -59.6
+   ]
+  },
+  {
+   "id": "N2",
+   "name_th": null,
+   "name_en": null,
+   "sells": "cooked food, kind not readable: lit glass cabinet with steam, sauce bottles, stack of foam boxes or bowls",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 2",
+   "sign_look": "dark grey header with white stencil number 2 at the left; two papers with a QR-like code on the glass cabinet; black poster inside; yellow sticker on the chequered band",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "2",
+   "state_in_picture": "open",
+   "view_yaw_scene9": [
+    -80,
+    -70.8
+   ]
+  },
+  {
+   "id": "N3",
+   "name_th": null,
+   "name_en": null,
+   "sells": "unknown",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 3",
+   "sign_look": "dark grey header with white stencil number 3; plain dark roller shutter",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "3",
+   "state_in_picture": "shutter closed",
+   "view_yaw_scene9": [
+    -90.8,
+    -80.9
+   ]
+  },
+  {
+   "id": "N4",
+   "name_th": null,
+   "name_en": null,
+   "sells": "unknown",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 4",
+   "sign_look": "dark grey header with white stencil number 4; dark roller shutter with rows of slots; one picture sticker on the band",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "4",
+   "state_in_picture": "shutter closed",
+   "view_yaw_scene9": [
+    -104,
+    -93.3
+   ]
+  },
+  {
+   "id": "N5",
+   "name_th": null,
+   "name_en": null,
+   "sells": "food, kind not readable: sauce bottles, white upright fridge with food pictures",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 5",
+   "sign_look": "dark grey header with white stencil number 5; yellow sticker and one white A4 paper on the band; vertical strip of papers on the pillar to its left",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "5",
+   "state_in_picture": "open",
+   "view_yaw_scene9": [
+    -115,
+    -105
+   ]
+  },
+  {
+   "id": "N6",
+   "name_th": null,
+   "name_en": null,
+   "sells": "unknown",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 6",
+   "sign_look": "light orange header with a small dark red logo, not readable; dark roller shutter with rows of slots",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "6 (not visible, follows from the row)",
+   "state_in_picture": "shutter closed",
+   "view_yaw_scene9": [
+    -125.8,
+    -117.7
+   ]
+  },
+  {
+   "id": "N7",
+   "name_th": null,
+   "name_en": null,
+   "sells": "packed goods or food, kind not readable: shelves, rows of packs on the counter, white glass cabinet",
+   "price": null,
+   "floor": 1,
+   "position": "north wall, red tile counter with a black and white chequered band of two rows, stall 7, west end",
+   "sign_look": "dark grey header with white stencil number 7; red and green pictures on the pillar to its left",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "7",
+   "state_in_picture": "open",
+   "view_yaw_scene9": [
+    -134,
+    -126.7
+   ]
+  },
+  {
+   "id": "E1",
+   "name_th": null,
+   "name_en": null,
+   "sells": "unknown",
+   "price": null,
+   "floor": 1,
+   "position": "east wall, southern half, orange tile counter without chequered band, first opening from the north, next to the water cooler",
+   "sign_look": "dark grey header with fixing marks of a removed sign; small folding table with patterned cloth in front",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "stall_number": "none visible",
+   "state_in_picture": "shutter closed",
+   "view_yaw_scene9": [
+    13.2,
+    22.5
+   ]
+  },
+  {
+   "id": "E2",
+   "name_th": null,
+   "name_en": null,
+   "sells": "cooked food, probably soup and rice dishes (papers read ต้มยำ and ข้าว)",
+   "price": null,
+   "floor": 1,
+   "position": "east wall, southern half, orange tile counter without chequered band, second opening",
+   "sign_look": "six white papers with one handwritten word each on the dark grey header: 1 ต้มยำ, 4 ข้าว, 5 begins probably with ไข่, the rest not readable; food picture sheet on the counter front",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")",
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 10\")"
+   ],
+   "stall_number": "none visible",
+   "state_in_picture": "shutter closed",
+   "view_yaw_scene9": [
+    23,
+    31
+   ]
+  },
+  {
+   "id": "E3",
+   "name_th": null,
+   "name_en": null,
+   "sells": "unknown",
+   "price": null,
+   "floor": 1,
+   "position": "east wall, southern half, orange tile counter without chequered band, third opening",
+   "sign_look": "dark grey header without sign; five white papers with two lines each on the orange counter front, not readable",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")",
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 10\")"
+   ],
+   "stall_number": "none visible",
+   "state_in_picture": "shutter closed",
+   "view_yaw_scene9": [
+    33,
+    39
+   ]
+  },
+  {
+   "id": "E4",
+   "name_th": null,
+   "name_en": null,
+   "sells": "trays with small packs, cup rack, a machine that looks like a coffee grinder; ice cream freezer in front. Probably drinks, snacks and ice cream",
+   "price": null,
+   "floor": 1,
+   "position": "east wall, southern half, orange tile counter without chequered band, south end, beside the open south bay",
+   "sign_look": "large white papers and one yellow item on the dark grey header, no readable name; red and white chest freezer with the Wall's heart logo in front; tall upright fridge at the right",
+   "last_seen": "2026-08 to 2026-09 (tour picture, month estimated from event signs)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")",
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 10\")"
+   ],
+   "stall_number": "none visible",
+   "state_in_picture": "open",
+   "view_yaw_scene9": [
+    39.5,
+    44
+   ],
+   "guess": "kind of shop is a guess from the equipment"
+  },
+  {
+   "id": "X1",
+   "name_th": null,
+   "name_en": null,
+   "sells": "บะหมี่ไก่แซ่บ: egg noodles with spicy chicken and wonton, in a light blue plastic bowl",
+   "price": null,
+   "floor": 1,
+   "position": "stall not known",
+   "sign_look": null,
+   "last_seen": "2024-11-21",
+   "status": "single source",
+   "sources": [
+    "https://www.lemon8-app.com/@user/7439554060069421586"
+   ],
+   "note": "The post names the IT building canteen and the dish. No shop name, stall or price."
+  },
+  {
+   "id": "X2",
+   "name_th": "รสชาติของไอที",
+   "name_en": null,
+   "sells": "อาหารตามสั่ง and ก๋วยเตี๋ยว, menu of 32 items",
+   "price": "under 100 THB per person",
+   "floor": 0,
+   "position": "white tent on the car park in front of (south of) the canteen; not inside the building",
+   "sign_look": null,
+   "last_seen": "2026-10-18 (menu update on the shop page), photos from 2022-11-30",
+   "status": "single source",
+   "sources": [
+    "https://www.wongnai.com/restaurants/2027000nM"
+   ],
+   "opening_hours": "Monday to Saturday 07:00 to 16:00",
+   "state_now": "page says temporarily closed from 2026-05-16 to 2026-12-31",
+   "note": "Listed point 13.730969, 100.782160, not verified by the site. The tent shows on satellite pictures of 2025-03-22 and 2026-01-24, not on 2023-02-21, and is gone in the tour picture of 2026-08 to 2026-09. The listing photos of 2022 are older than the tent; where the shop was at that time is not stated."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "V1",
+   "what": "vending machine, white, tall, dark screen on the front, dark emblem and lettering on the side",
+   "position": "floor 1, right (south) side of the west entrance, on top of the steps",
+   "brand": "TAO BIN (เต่าบิน), robot coffee machine",
+   "status": "guess",
+   "basis": "lettering is blurred, shape of letters and emblem fit",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 8\")"
+   ]
+  },
+  {
+   "id": "V2",
+   "what": "white tall cabinet or fridge and a red object, probably a fire extinguisher",
+   "position": "floor 1, left (north) side of the west entrance",
+   "brand": null,
+   "status": "single source",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 8\")"
+   ]
+  },
+  {
+   "id": "D1",
+   "what": "water dispenser: stainless steel box, two shiny filter cylinders on the column above",
+   "position": "east side, column between the glass room and stall E1",
+   "brand": null,
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "view_yaw_scene9": [
+    10,
+    14.3
+   ]
+  },
+  {
+   "id": "D2",
+   "what": "two red drink coolers with glass doors",
+   "position": "north-west corner, left of stall 7",
+   "brand": "red like Coca-Cola, name not readable",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "view_yaw_scene9": [
+    -141,
+    -135.3
+   ]
+  },
+  {
+   "id": "D3",
+   "what": "upright drinks fridge with blue top",
+   "position": "right of stall 1",
+   "brand": null,
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")"
+   ],
+   "view_yaw_scene9": [
+    -59.8,
+    -56.5
+   ]
+  },
+  {
+   "id": "D4",
+   "what": "chest freezer, red front with heart logo",
+   "position": "in front of stall E4",
+   "brand": "Wall's (heart logo)",
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 9\")",
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 10\")"
+   ],
+   "view_yaw_scene9": [
+    40,
+    44.6
+   ]
+  },
+  {
+   "id": "D5",
+   "what": "white upright cabinet or fridge",
+   "position": "south-east corner, beside stall E4",
+   "brand": null,
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 10\")"
+   ]
+  },
+  {
+   "id": "B1",
+   "what": "clear plastic bin with dome lid, blue letters that look like MTR or NTR",
+   "position": "south bay, west side, beside a column",
+   "brand": null,
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 10\")"
+   ]
+  },
+  {
+   "id": "B2",
+   "what": "row of green wheelie bins",
+   "position": "outside, north-west corner under the trees",
+   "brand": null,
+   "status": "confirmed",
+   "sources": [
+    "https://vtour.it.kmitl.ac.th/v6.0.2/ (scene \"ภายนอก 8\")"
+   ]
+  }
+ ],
+ "not_found": [
+  "No shop name of any stall inside the canteen could be read or found on the web.",
+  "Card or coupon counter: none seen, none mentioned on the web.",
+  "Dish and cutlery return point: none seen, none mentioned on the web.",
+  "Convenience shop: none seen, none found.",
+  "Shops on floor 2: none seen. Nothing on the web mentions one.",
+  "Prices of single dishes: not found."
+ ],
+ "do_not_confuse": [
+  "Wongnai lists other shops with \"โรงอาหารวิศวะ\", the Business faculty canteen, the Architecture canteen and others. None of them is this canteen.",
+  "A Lemon8 post of 2025-10-17 about a \"โรงอาหาร ชั้น 2\" study place is about the Architecture faculty canteen."
+ ]
+}

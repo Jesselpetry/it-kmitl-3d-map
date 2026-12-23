@@ -1,0 +1,216 @@
+{
+  "kmitl_exterior": {
+    "title": "KMITL School of IT with campus and town (built by it-kmitl-3d-map)",
+    "source": "src/kmitl_exterior/build.py",
+    "views": {
+      "wide": {
+        "loc": [
+          104,
+          -116,
+          42
+        ],
+        "target": [
+          22,
+          2,
+          13
+        ],
+        "fov": 40
+      },
+      "aerialOut": {
+        "loc": [
+          104,
+          -116,
+          42
+        ],
+        "target": [
+          22,
+          2,
+          13
+        ],
+        "fov": 40
+      },
+      "aerialGold": {
+        "loc": [
+          370,
+          -460,
+          235
+        ],
+        "target": [
+          10,
+          28,
+          0
+        ],
+        "fov": 42
+      },
+      "frontLawn": {
+        "loc": [
+          52,
+          -22,
+          1.75
+        ],
+        "target": [
+          30,
+          -3,
+          10
+        ],
+        "fov": 60
+      },
+      "eastLotLow": {
+        "loc": [
+          97,
+          -6.3,
+          0.75
+        ],
+        "target": [
+          50,
+          -2.2,
+          10.2
+        ],
+        "fov": 50
+      },
+      "entrancePortal": {
+        "loc": [
+          65.5,
+          -4.2,
+          1.75
+        ],
+        "target": [
+          38,
+          -3.5,
+          4.8
+        ],
+        "fov": 52
+      },
+      "undercroft": {
+        "loc": [
+          -26.7,
+          -7.3,
+          2.3
+        ],
+        "target": [
+          -0.7,
+          14.7,
+          2.2
+        ],
+        "fov": 56
+      },
+      "westGate": {
+        "loc": [
+          -47.7,
+          -32.3,
+          1.6
+        ],
+        "target": [
+          -46.7,
+          24.7,
+          6
+        ],
+        "fov": 54
+      },
+      "canteenPlaza": {
+        "loc": [
+          72.8,
+          39.2,
+          1.7
+        ],
+        "target": [
+          91.3,
+          35.2,
+          4.3
+        ],
+        "fov": 58
+      },
+      "chalongKrung": {
+        "loc": [
+          62,
+          -39.2,
+          1.6
+        ],
+        "target": [
+          -60,
+          -36,
+          6.2
+        ],
+        "fov": 50
+      },
+      "canteenEntrance": {
+        "loc": [
+          80.3,
+          35.6,
+          1.7
+        ],
+        "target": [
+          93.3,
+          35.6,
+          3.6
+        ],
+        "fov": 66
+      },
+      "canteenSide": {
+        "loc": [
+          69.3,
+          5.7,
+          1.7
+        ],
+        "target": [
+          95.3,
+          32.7,
+          5
+        ],
+        "fov": 44
+      },
+      "canteenHall": {
+        "loc": [
+          95.5,
+          23.3,
+          2.9
+        ],
+        "target": [
+          106.8,
+          37.2,
+          3.6
+        ],
+        "fov": 78
+      },
+      "canteenStalls": {
+        "loc": [
+          102.7,
+          35.3,
+          2.75
+        ],
+        "target": [
+          102.9,
+          40.7,
+          2.6
+        ],
+        "fov": 74
+      },
+      "lobby": {
+        "loc": [
+          31.35,
+          4.13,
+          4.286
+        ],
+        "target": [
+          11.35,
+          4.13,
+          5.886
+        ],
+        "fov": 74
+      },
+      "lobbyEast": {
+        "loc": [
+          18.3,
+          5.7,
+          4.45
+        ],
+        "target": [
+          35.3,
+          4.7,
+          4.9
+        ],
+        "fov": 68
+      }
+    }
+  }
+}

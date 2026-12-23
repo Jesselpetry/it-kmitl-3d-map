@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+BL="$ROOT/src/kmitl_exterior/bl.sh"
+SRC="$ROOT/src/kmitl_exterior"
+MODEL="$ROOT/models/kmitl_exterior.blend"
+
+usage() {
+  cat <<'EOF'
+IT KMITL 3D Map CLI (Blender 4.5 LTS)
+
+Usage:
+  ./map build [--out file.blend] [--no-pack]   Build models/kmitl_exterior.blend & models/cameras.json from code
+  ./map check [file.blend]                     Run automated QA checks (packed images, relative paths, Z-fighting)
+  ./map preview "<opts>" <cams...>             Fast partial preview render (wraps src/kmitl_exterior/preview.sh)
+  ./map album [--width 1920] [--samples 24]    Render the 26-shot showcase photo album into showcase/
+  ./map logo                                   Rebuild IT-KMITL 3D logo assets (assets/logos/it_kmitl/)
+  ./map sync <target-ai-video-generator-dir>   Copy models/kmitl_exterior.blend & cameras into an engine repo
+  ./map help                                   Show this help message
+
+Environment:
+  BLENDER=/path/to/blender   Override Blender executable (default: /Applications/Blender.app/Contents/MacOS/Blender)
+EOF
+}
+
+cmd="${1:-help}"
+shift || true
+
+case "$cmd" in
+  build)
+    exec bash "$BL" -b --factory-startup --python-exit-code 1 -P "$SRC/build.py" -- "$@"
+    ;;
+  check)
+    target="${1:-$MODEL}"
+    exec bash "$BL" -b "$target" --python-exit-code 1 -P "$SRC/check.py"
+    ;;
+  preview)
+    if [ "$#" -lt 2 ]; then
+      echo 'Usage: ./map preview "--sky day --w 1280" frontLawn,T14 canteenPlaza' >&2
+      exit 1
+    fi
+    exec bash "$SRC/preview.sh" "$@"
+    ;;
+  album)
+    exec bash "$BL" -b "$MODEL" --python-exit-code 1 -P "$SRC/render_album.py" -- "$@"
+    ;;
+  logo)
+    exec bash "$BL" -b --python-exit-code 1 -P "$ROOT/src/it_kmitl_logo.py" -- --build-all "$@"
+    ;;
+  sync)
+    target="${1:-$ROOT/../ai-video-generator}"
+    if [ ! -d "$target" ]; then
+      echo "Target directory not found: $target" >&2
+      exit 1
+    fi
+    mkdir -p "$target/shared/blender/models"
+    cp "$MODEL" "$target/shared/blender/models/kmitl_exterior.blend"
+    python3 - "$ROOT/models/cameras.json" "$target/shared/blender/models/v1_cameras.json" <<'PY'
+import json, os, sys
+src_p, dst_p = sys.argv[1], sys.argv[2]
+src = json.load(open(src_p, encoding='utf-8'))
+dst = json.load(open(dst_p, encoding='utf-8')) if os.path.exists(dst_p) else {}
+dst['kmitl_exterior'] = src['kmitl_exterior']
+with open(dst_p, 'w', encoding='utf-8') as f:
+    json.dump(dst, f, indent=2, ensure_ascii=False)
+print('Synced kmitl_exterior.blend + cameras ->', dst_p)
+PY
+    ;;
+  help|-h|--help)
+    usage
+    ;;
+  *)
+    echo "Unknown command: $cmd" >&2
+    usage
+    exit 1
+    ;;
+esac

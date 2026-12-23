@@ -1,0 +1,553 @@
+{
+ "schema": "it_kmitl_cameras/2",
+ "frame": "building.json frame",
+ "photo_model": "F=(sin yaw cos pitch, cos yaw cos pitch, sin pitch); R=(cos yaw, -sin yaw, 0); U=RxF; roll c: R=R cos c+U sin c, U=U cos c-R sin c; u=d.R/d.F, v=d.U/d.F, k=1+k1(u^2+v^2); px=W/2+f*u*k, py=H/2-f*v*k. Yaw is clockwise from building north.",
+ "blender_note": "matrix_world and lens_mm fit the images named in file. Those are free of lens distortion. Files under private/ are not in git.",
+ "photos": [
+  {
+   "id": "H_N",
+   "file": "private/crops/H_N.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall, north wall with stalls 7 to 1 and the gallery",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 4.47,
+   "pitch": 10.22,
+   "roll": 0,
+   "focal_px": 772.6,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 17.382,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.997025, -0.008314, -0.076625, 92.43],
+     [-0.076884, -0.177271, -0.981154, 14.76],
+     [-0.005426, 0.984127, -0.177383, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_NE",
+   "file": "private/crops/H_NE.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall, stall 1, blue door, east glass room",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 43.77,
+   "pitch": 6.71,
+   "roll": 0,
+   "focal_px": 953.4,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 21.452,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.721884, -0.083362, -0.686974, 92.43],
+     [-0.692005, -0.081877, -0.717235, 14.76],
+     [0.003543, 0.99315, -0.116792, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_E",
+   "file": "private/crops/H_E.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall, east glass room and stalls E1, E2",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 101.85,
+   "pitch": 9.36,
+   "roll": 0,
+   "focal_px": 772.6,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 17.382,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [-0.207417, -0.156501, -0.965653, 92.43],
+     [-0.978169, 0.046098, 0.202635, 14.76],
+     [0.012802, 0.986601, -0.162646, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_SE",
+   "file": "private/crops/H_SE.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "stalls E1 to E4, south bay",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 133.61,
+   "pitch": 3.9,
+   "roll": 0,
+   "focal_px": 953.4,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 21.452,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [-0.690334, -0.040337, -0.722366, 92.43],
+     [-0.723376, 0.056251, 0.688159, 14.76],
+     [0.012876, 0.997601, -0.068011, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_S",
+   "file": "private/crops/H_S.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall, south side, view to the car park",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 174.13,
+   "pitch": 10.75,
+   "roll": 0,
+   "focal_px": 720.3,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 16.207,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [-0.99487, -0.011479, -0.100504, 92.43],
+     [-0.100879, 0.186249, 0.97731, 14.76],
+     [0.0075, 0.982436, -0.186451, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_W",
+   "file": "private/crops/H_W.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall, west glass room, entrance, deck of floor 2",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 274.68,
+   "pitch": 12.53,
+   "roll": 0,
+   "focal_px": 772.6,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 17.382,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.078965, 0.217272, 0.972912, 92.43],
+     [0.996803, -0.00526, -0.079729, 14.76],
+     [-0.012205, 0.976097, -0.216993, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_NW",
+   "file": "private/crops/H_NW.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall, north-west corner, coolers, stall 7",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 320.72,
+   "pitch": 7.25,
+   "roll": 0,
+   "focal_px": 888.5,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 19.991,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.772996, 0.089514, 0.628064, 92.43],
+     [0.63429, -0.089769, -0.767865, 14.76],
+     [-0.012354, 0.991932, -0.126169, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "H_UP",
+   "file": "private/crops/H_UP.jpg",
+   "kind": "panorama crop",
+   "image": "pano_09",
+   "date": "2026",
+   "shows": "hall roof",
+   "size": [1600, 1000],
+   "position": [92.43, 14.76, 2.586],
+   "yaw": 33.69,
+   "pitch": 80.22,
+   "roll": 0,
+   "focal_px": 560.2,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 12.604,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.827731, -0.55316, -0.094213, 92.43],
+     [-0.561124, -0.815579, -0.14132, 14.76],
+     [0.001334, 0.16984, -0.985471, 2.586],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "S_N",
+   "file": "private/crops/S_N.jpg",
+   "kind": "panorama crop",
+   "image": "pano_10",
+   "date": "2026",
+   "shows": "from the south landing into the hall",
+   "size": [1600, 1000],
+   "position": [91.47, -0.824, 2.58],
+   "yaw": 2.37,
+   "pitch": -0.8,
+   "roll": 0,
+   "focal_px": 720.3,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 16.207,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.999104, -0.009326, -0.041289, 91.47],
+     [-0.041153, 0.01442, -0.999049, -0.824],
+     [0.009913, 0.999853, 0.014023, 2.58],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "S_NW",
+   "file": "private/crops/S_NW.jpg",
+   "kind": "panorama crop",
+   "image": "pano_10",
+   "date": "2026",
+   "shows": "south bay to the north-west",
+   "size": [1600, 1000],
+   "position": [91.47, -0.824, 2.58],
+   "yaw": 304.51,
+   "pitch": -1.0,
+   "roll": 0,
+   "focal_px": 800.0,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 18.0,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.566542, -0.016083, 0.823876, 91.47],
+     [0.824028, 0.007512, -0.5665, -0.824],
+     [0.002922, 0.999842, 0.017509, 2.58],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "S_NE",
+   "file": "private/crops/S_NE.jpg",
+   "kind": "panorama crop",
+   "image": "pano_10",
+   "date": "2026",
+   "shows": "south bay to the north-east",
+   "size": [1600, 1000],
+   "position": [91.47, -0.824, 2.58],
+   "yaw": 61.05,
+   "pitch": -0.86,
+   "roll": 0,
+   "focal_px": 800.0,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 18.0,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.484076, 0.009445, -0.874975, 91.47],
+     [-0.874994, 0.013825, -0.483937, -0.824],
+     [0.007526, 0.99986, 0.014957, 2.58],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "S_S",
+   "file": "private/crops/S_S.jpg",
+   "kind": "panorama crop",
+   "image": "pano_10",
+   "date": "2026",
+   "shows": "car park, seen from the south landing",
+   "size": [1600, 1000],
+   "position": [91.47, -0.824, 2.58],
+   "yaw": 179.85,
+   "pitch": -10.05,
+   "roll": 0,
+   "focal_px": 671.3,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 15.104,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [-0.999952, -0.009471, -0.002643, 91.47],
+     [-0.00095, -0.174466, 0.984663, -0.824],
+     [-0.009787, 0.984618, 0.174448, 2.58],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "O_W",
+   "file": "private/crops/O_W.jpg",
+   "kind": "panorama crop",
+   "image": "pano_08",
+   "date": "2026",
+   "shows": "west front from the road",
+   "size": [1600, 1000],
+   "position": [65.432, 23.681, 1.477],
+   "yaw": 98.27,
+   "pitch": 15.87,
+   "roll": 0,
+   "focal_px": 625.0,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 14.063,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [-0.142711, -0.271193, -0.951887, 65.432103],
+     [-0.989757, 0.035377, 0.13831, 23.680823],
+     [-0.003833, 0.961875, -0.273464, 1.476705],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "O_SW",
+   "file": "private/crops/O_SW.jpg",
+   "kind": "panorama crop",
+   "image": "pano_11",
+   "date": "2026",
+   "shows": "south-west corner with the stair tower",
+   "size": [1600, 1000],
+   "position": [65.321, -14.398, 1.549],
+   "yaw": 41.83,
+   "pitch": 8.91,
+   "roll": 0,
+   "focal_px": 1385.6,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 31.177,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.745498, -0.100268, -0.658923, 65.321],
+     [-0.666496, -0.118154, -0.736087, -14.398],
+     [-0.004048, 0.98792, -0.154911, 1.549],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  },
+  {
+   "id": "O_S",
+   "file": "private/crops/O_S.jpg",
+   "kind": "panorama crop",
+   "image": "pano_13",
+   "date": "2026",
+   "shows": "south front from the car park (pose of pano 13 is weak)",
+   "size": [1600, 1000],
+   "position": [63.573, -35.058, 1.358],
+   "yaw": 37.01,
+   "pitch": 4.74,
+   "roll": 0,
+   "focal_px": 2198.0,
+   "k1": 0,
+   "blender": {
+    "lens_mm": 49.455,
+    "sensor_width_mm": 36,
+    "matrix_world": [
+     [0.798208, -0.054753, -0.599889, 63.572925],
+     [-0.60235, -0.062261, -0.7958, -35.057591],
+     [0.006223, 0.996557, -0.082677, 1.357788],
+     [0.0, 0.0, 0.0, 1.0]
+    ]
+   }
+  }
+ ],
+ "panorama_model": "Equirectangular, 360 x 180 degrees. Column px looks at yaw = (px/width - 0.5) * 360 degrees clockwise from the image centre. Building azimuth (clockwise from +y) = yaw + heading. tilt is the small lean of the camera in degrees: q = Ry(tilt[1]) Rx(tilt[0]) Rz(heading) (X - position), q = (right, forward, up).",
+ "panoramas": [
+  {
+   "id": 7,
+   "file": "../it_kmitl/private/panoramas/pano_07.jpg",
+   "tour_label": "ภายนอก 7",
+   "where": "north road, north of the canteen",
+   "position": [64.239, 43.212, 1.561],
+   "heading": 105.863,
+   "tilt": [-0.28, -0.254]
+  },
+  {
+   "id": 8,
+   "file": "../it_kmitl/private/panoramas/pano_08.jpg",
+   "tour_label": "ภายนอก 8",
+   "where": "east road, in front of the west side",
+   "position": [65.432, 23.681, 1.477],
+   "heading": 96.466,
+   "tilt": [-0.126, -0.216]
+  },
+  {
+   "id": 9,
+   "file": "../it_kmitl/private/panoramas/pano_09.jpg",
+   "tour_label": "ภายนอก 9",
+   "where": "canteen hall, floor 1",
+   "position": [92.43, 14.76, 2.586],
+   "heading": 97.0,
+   "tilt": [0.279, 0.712],
+   "fit": "42 column edges of the canteen and 6 points of the faculty building: median 0.06 degree"
+  },
+  {
+   "id": 10,
+   "file": "../it_kmitl/private/panoramas/pano_10.jpg",
+   "tour_label": "ภายนอก 10",
+   "where": "south landing of the canteen",
+   "position": [91.47, -0.824, 2.58],
+   "heading": 0.66,
+   "tilt": [0.176, 0.563],
+   "fit": "35 points of the faculty building: median 1.7 px (0.09 degree)"
+  },
+  {
+   "id": 11,
+   "file": "../it_kmitl/private/panoramas/pano_11.jpg",
+   "tour_label": "ภายนอก 11",
+   "where": "east road, south-west of the canteen",
+   "position": [65.321, -14.398, 1.549],
+   "heading": 272.041,
+   "tilt": [0.155, 0.549],
+   "fit": "heading corrected by -0.79 degree against it_kmitl/data/cameras.json (lines of the canteen and of the faculty building)"
+  },
+  {
+   "id": 12,
+   "file": "../it_kmitl/private/panoramas/pano_12.jpg",
+   "tour_label": "ภายนอก 12",
+   "where": "terrace of the faculty building",
+   "position": [38.723, -10.409, 4.191],
+   "heading": 273.218,
+   "tilt": [0.252, 0.632]
+  },
+  {
+   "id": 13,
+   "file": "../it_kmitl/private/panoramas/pano_13.jpg",
+   "tour_label": "ภายนอก 13",
+   "where": "entrance of the car park",
+   "position": [63.573, -35.058, 1.358],
+   "heading": 19.402,
+   "tilt": [-0.18, 0.431],
+   "fit": "heading not sure within 1.7 degree, do not measure from it"
+  },
+  {
+   "id": 14,
+   "file": "../it_kmitl/private/panoramas/pano_14.jpg",
+   "tour_label": "ภายนอก 14",
+   "where": "lawn in front of the faculty building",
+   "position": [42.209, -36.339, 1.562],
+   "heading": 2.872,
+   "tilt": [0.148, 0.483]
+  }
+ ],
+ "satellite_model": "map point of a roof at height z appears at (x+ax*z+tx, y+ay*z+ty) in the local frame",
+ "satellites": [
+  {
+   "wayback_release": "2026-06-30",
+   "captured": "2026-01-24",
+   "sensor": "WorldView-02",
+   "ax": -0.3876,
+   "ay": -0.0828,
+   "tx": 0.88,
+   "ty": 0.98,
+   "sees": "east sides",
+   "local_time_utc7": 10.58
+  },
+  {
+   "wayback_release": "2025-11-20",
+   "captured": "2025-03-22",
+   "sensor": "Legion-04",
+   "ax": -0.2183,
+   "ay": -0.1452,
+   "tx": 0.36,
+   "ty": 0.58,
+   "sees": "east and north sides",
+   "local_time_utc7": 14.0
+  },
+  {
+   "wayback_release": "2023-08-10",
+   "captured": "2023-02-21",
+   "sensor": "WorldView-03",
+   "ax": 0.3017,
+   "ay": 0.0387,
+   "tx": 3.34,
+   "ty": -4.62,
+   "sees": "west sides",
+   "local_time_utc7": 10.78
+  },
+  {
+   "wayback_release": "2022-11-02",
+   "captured": "2022-01-13",
+   "sensor": "WorldView-03",
+   "ax": 0.6037,
+   "ay": -0.0566,
+   "tx": -2.17,
+   "ty": -0.22,
+   "sees": "west sides",
+   "local_time_utc7": 10.8
+  },
+  {
+   "wayback_release": "2021-07-21",
+   "captured": "2020-11-09",
+   "sensor": "GeoEye-1",
+   "ax": -0.4912,
+   "ay": -0.1911,
+   "tx": 0.8,
+   "ty": 0.42,
+   "sees": "east and north sides",
+   "local_time_utc7": 10.64
+  },
+  {
+   "wayback_release": "2018-10-17",
+   "captured": "2017-11-03",
+   "sensor": "WorldView-02",
+   "ax": 0.0906,
+   "ay": -0.3326,
+   "tx": -0.17,
+   "ty": 1.52,
+   "sees": "top and north sides",
+   "local_time_utc7": 10.9
+  },
+  {
+   "wayback_release": "2017-11-16",
+   "captured": "2016-12-21",
+   "sensor": "WorldView-02",
+   "ax": 0.0964,
+   "ay": 0.1798,
+   "tx": -0.99,
+   "ty": -0.68,
+   "sees": "top and south sides",
+   "local_time_utc7": 10.95
+  },
+  {
+   "wayback_release": "2017-03-15",
+   "captured": "2015-12-10",
+   "sensor": "GeoEye-1",
+   "ax": 0.6255,
+   "ay": 0.0605,
+   "tx": -2.06,
+   "ty": 2.01,
+   "sees": "west sides",
+   "local_time_utc7": 10.89
+  }
+ ]
+}
