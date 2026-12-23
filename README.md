@@ -1,12 +1,19 @@
 <div align="center">
   <img src="assets/branding/IT-KMITL-Logo.png" alt="IT KMITL Logo" width="420"/>
+  <br/><br/>
+  <a href="https://it3d.chatan.in.th"><img src="https://img.shields.io/badge/Live%203D%20Map-it3d.chatan.in.th-2255A4?style=flat-square" alt="Live 3D Map"/></a>
+  <a href="VERSION.md"><img src="https://img.shields.io/badge/version-v0.2.0%20(WIP)-0F172A?style=flat-square" alt="Version v0.2.0"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-16A34A?style=flat-square" alt="MIT License"/></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-2255A4?style=flat-square" alt="PRs Welcome"/></a>
 </div>
 
 ---
 
 # IT KMITL 3D Map (`it-kmitl-3d-map`)
 
-**โมเดล 3D คณะเทคโนโลยีสารสนเทศ สจล. และโรงอาหาร (`iT FOOD CENTER`) แบบ Code-Driven สำหรับ Blender 4.5 LTS**
+**โมเดล 3D คณะเทคโนโลยีสารสนเทศ สจล. และโรงอาหาร (`iT FOOD CENTER`) แบบ Code-Driven สำหรับ Blender 4.5 LTS พร้อมเว็บสำรวจ 3 มิติแบบอินเทอร์แอกทีฟ ([it3d.chatan.in.th](https://it3d.chatan.in.th))**
+
+> **Open Source · Work in Progress (`v0.2.0`):** โปรเจกต์นี้เปิดเป็น Open Source ภายใต้ [MIT License](LICENSE) และยังอยู่ระหว่างพัฒนาต่อเนื่อง ยินดีต้อนรับ Pull Request ทั้งฝั่ง 3D Blender และเว็บ Next.js — อ่านคู่มือร่วมพัฒนาที่ [CONTRIBUTING.md](CONTRIBUTING.md) และมาตรฐานเวอร์ชันที่ [VERSION.md](VERSION.md)
 
 คลังแมพ 3D ส่วนกลางสำหรับแชร์ใช้งานร่วมกันในโปรเจกต์ละคร AI (`ai-video-generator`), แอนิเมชัน, เกม และการนำเสนอ 3 มิติ — สร้างทั้งหมดจากข้อมูลที่วัดจริง (`data/`) และโค้ด Python (`src/`) พร้อมท้องฟ้า 4 ช่วงเวลา, โถงทางเข้าจริง, โรงอาหารทั้งภายนอกและภายใน, พื้นที่รอบอาคาร และเมืองรอบข้างรัศมี 1.7 กม.
 
@@ -63,7 +70,12 @@ it-kmitl-3d-map/
 │   ├── HANDOFF_AND_TODO.md     # ⭐ คู่มือส่งมอบและรายการงานที่ยังไม่เสร็จ
 │   ├── BUILD_PLAN.md           # แผนงาน กับดักที่เจอ และบันทึกความคืบหน้า
 │   └── IT_KMITL_LOGO_ASSET_GUIDE.md
-├── CONTRIBUTING.md             # แนวทางสำหรับผู้ร่วมพัฒนา (Contributor Guide)
+├── VERSION                     # เลขเวอร์ชันปัจจุบัน (SemVer: 0.2.0)
+├── VERSION.md                  # มาตรฐานการควบคุมเวอร์ชันและขั้นตอนออกรุ่น Release
+├── CHANGELOG.md                # บันทึกการเปลี่ยนแปลงแต่ละรุ่น
+├── LICENSE                     # MIT License
+├── THIRD_PARTY_NOTICES.md      # เครดิตและสิทธิ์ข้อมูลแผนที่/ฟอนต์/เทกซ์เจอร์ภายนอก
+├── CONTRIBUTING.md             # แนวทางสำหรับผู้ร่วมพัฒนา (3D Blender & Web PR Guide)
 └── AGENTS.md                   # คู่มือปฏิบัติการสำหรับ AI Agent
 ```
 
@@ -138,9 +150,12 @@ pnpm dev                        # เปิดดูที่ http://localhost:3
 
 ---
 
-## เครดิตและสิทธิ์ใช้งาน (Credits & Licenses)
+## เครดิตและสิทธิ์ใช้งาน (License & Attributions)
 
-เมื่อนำภาพหรือวิดีโอที่เห็นเมืองรอบข้างไปเผยแพร่สาธารณะ **ต้องใส่เครดิตนี้:**
+- **โค้ดและสคริปต์ในโปรเจกต์นี้ (`src/`, `web/`, `map`):** เปิดเป็น Open Source ภายใต้ **[MIT License](LICENSE)**
+- **รายละเอียดสิทธิ์ข้อมูลภายนอกและข้อจำกัดเครื่องหมายการค้า:** ดูฉบับเต็มที่ **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**
+
+เมื่อนำภาพ วิดีโอ หรือเว็บที่เห็นเมืองรอบข้างไปเผยแพร่สาธารณะ **ต้องใส่เครดิตนี้:**
 
 - `© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright`
 - `Building heights: Google Open Buildings 2.5D Temporal Dataset, CC BY 4.0`
