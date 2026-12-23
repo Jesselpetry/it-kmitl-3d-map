@@ -1,6 +1,8 @@
 <div align="center">
   <img src="assets/branding/IT-KMITL-Logo.png" alt="IT KMITL Logo" width="420"/>
   <br/><br/>
+  <strong>English</strong> · <a href="README.th.md">ภาษาไทย</a>
+  <br/><br/>
   <a href="https://it3d.chatan.in.th"><img src="https://img.shields.io/badge/Live%203D%20Map-it3d.chatan.in.th-2255A4?style=flat-square" alt="Live 3D Map"/></a>
   <a href="VERSION.md"><img src="https://img.shields.io/badge/version-v0.2.0%20(WIP)-0F172A?style=flat-square" alt="Version v0.2.0"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-16A34A?style=flat-square" alt="MIT License"/></a>
@@ -11,97 +13,101 @@
 
 # IT KMITL 3D Map (`it-kmitl-3d-map`)
 
-**โมเดล 3D คณะเทคโนโลยีสารสนเทศ สจล. และโรงอาหาร (`iT FOOD CENTER`) แบบ Code-Driven สำหรับ Blender 4.5 LTS พร้อมเว็บสำรวจ 3 มิติแบบอินเทอร์แอกทีฟ ([it3d.chatan.in.th](https://it3d.chatan.in.th))**
+**Open-source, code-driven 3D campus map of the School of Information Technology, KMITL (Bangkok, Thailand) and `iT FOOD CENTER` — built for Blender 4.5 LTS with an interactive WebGL explorer at [it3d.chatan.in.th](https://it3d.chatan.in.th).**
 
-> **Open Source · Work in Progress (`v0.2.0`):** โปรเจกต์นี้เปิดเป็น Open Source ภายใต้ [MIT License](LICENSE) และยังอยู่ระหว่างพัฒนาต่อเนื่อง ยินดีต้อนรับ Pull Request ทั้งฝั่ง 3D Blender และเว็บ Next.js — อ่านคู่มือร่วมพัฒนาที่ [CONTRIBUTING.md](CONTRIBUTING.md) และมาตรฐานเวอร์ชันที่ [VERSION.md](VERSION.md)
+> **Open Source · Work in Progress (`v0.2.0`):** Released under the [MIT License](LICENSE). The 3D model and interactive web explorer are actively evolving — pull requests are welcome for both the Blender 3D map (`src/`, `data/`) and the Next.js web app (`web/`). See [CONTRIBUTING.md](CONTRIBUTING.md) and [VERSION.md](VERSION.md).
 
-คลังแมพ 3D Open Source สำหรับแอนิเมชัน, เกม, เว็บ 3 มิติ และการนำเสนอสถาปัตยกรรม — สร้างทั้งหมดจากข้อมูลที่วัดจริง (`data/`) และโค้ด Python (`src/`) พร้อมท้องฟ้า 4 ช่วงเวลา, โถงทางเข้าจริง, โรงอาหารทั้งภายนอกและภายใน, พื้นที่รอบอาคาร และเมืองรอบข้างรัศมี 1.7 กม.
+Built procedurally from measured architectural data (`data/`) and Python scripts (`src/`) for animation, games, architectural visualization, and browser-based 3D exploration — featuring 4 packed lighting moods, a real see-through entrance lobby, the complete two-story canteen, campus grounds, and 1.7 km of surrounding Ladkrabang town context.
 
 <div align="center">
   <img src="showcase/01_Hero_Front_Lawn_Day.jpg" alt="IT KMITL 3D Model Hero View" width="880"/>
   <br/>
-  <sub>หน้าอาคารคณะไอที สจล., สระน้ำพุ, ป้ายชื่อคณะ และโถงทางเข้าจริงผ่านกระจกใส (Blender 4.5.3 LTS · EEVEE Next)</sub>
+  <sub>IT KMITL front lawn, fountain pool, signage wall, and real entrance lobby visible through glass (Blender 4.5.3 LTS · EEVEE Next)</sub>
 </div>
 
 ---
 
-## จุดเด่นของแมพชุดนี้
+## Highlights
 
-- **อาคารคณะไอที สจล.:** วัดขนาดจากภาพถ่าย พาโนรามา และภาพดาวเทียม (จุดสำคัญคลาดเคลื่อนไม่เกิน ~0.3 ม.) หน้าต่างเป็นช่องจริง ทุกห้องทุกชั้นมีไฟเปิดตอนกลางคืน
-- **โถงทางเข้าจริง (Real Interior):** ชั้น 1, ชั้นลอย (M), ระเบียงชั้น 2, บันได, เคาน์เตอร์, ป้าย `IT KMITL` / `KMITL FIGHT` และเก้าอี้ มองทะลุผ่านกระจกใสได้ทั้งกลางวันและกลางคืน
-- **โรงอาหารคณะ (`iT FOOD CENTER`):** ภายนอก, หลังคาโซลาร์, โถง, โต๊ะ 72 ตัว, ร้านค้า 11 ช่อง และชั้น 2 รวมอยู่ในไฟล์ `.blend` เดียวกัน
-- **โลโก้คณะ IT-KMITL 3 จุด + แพ็ก Asset แยก:** ผนังหอฝั่งตะวันตก, กระจกประตูตะวันออก และป้ายโรงอาหาร พร้อม Asset Library `.blend`/`.glb`/SVG/PNG ใน [`assets/logos/it_kmitl/`](assets/logos/it_kmitl/README.md)
-- **สภาพแวดล้อม & เมือง 1.7 กม.:** ถนนฉลองกรุง, ซุ้มประตู `KMITL FIGHT`, ตึกเอนฝั่งตรงข้าม, สะพานลอย, ต้นไม้ (ทั้งแบบสมจริงและแบบง่ายสำหรับ Toon/Freestyle) และเมืองรอบข้างจาก OpenStreetMap
-- **ท้องฟ้า 4 ช่วงเวลาในไฟล์เดียว:** `KMITL 1 Day`, `KMITL 2 Gold`, `KMITL 3 Sunset`, `KMITL 4 Night` — แพ็ก texture และ EXR ครบในไฟล์เดียว
+- **IT KMITL Main Building:** Built from real-world measurements (photos, panoramas, and satellite imagery; major landmarks accurate within ~0.3 m) with recessed window bays and night-lit rooms across all floors.
+- **Real Entrance Lobby Interior:** Ground floor (1F), mezzanine (M), 2F gallery, stairs, reception counter, seating, and `IT KMITL` / `KMITL FIGHT` signage — visible through transparent glass in both day and night scenes.
+- **Canteen (`iT FOOD CENTER`):** Exterior, solar roof, open central hall, 72 dining tables, 11 food stalls, and 2F gallery included in the same `.blend` file.
+- **IT-KMITL 3D Logo Asset Pack:** Placed in 3 campus locations (west tower wall, east glass doors, and canteen sign) plus standalone `.blend`, `.glb`, `.svg`, and 2048px PNG assets in [`assets/logos/it_kmitl/`](assets/logos/it_kmitl/README.md).
+- **Campus & 1.7 km Town Context:** Chalong Krung Road, `KMITL FIGHT` vehicle gate canopy, footbridge, surrounding campus buildings, lightweight toon-style and realistic foliage, and OpenStreetMap city context.
+- **4 Lighting Moods in One File:** `KMITL 1 Day`, `KMITL 2 Gold`, `KMITL 3 Sunset`, and `KMITL 4 Night` with packed PBR textures and skies.
+- **Interactive 3D Web Explorer ([it3d.chatan.in.th](https://it3d.chatan.in.th)):** Next.js 16 + Tailwind CSS v4 + shadcn/ui + React Three Fiber viewer with 16 camera presets, 4 lighting moods, First-Person Walk Mode (`WASD` + stairs/floor collision), game-style Graphics Settings (`Low` to `Ultra 2K`), and a live FPS monitor.
 
 ---
 
-## แบบสถาปัตยกรรมที่วัดขนาดจริง & ภาพอ้างอิง (Architectural Drawings · 18 แผ่น)
+## Architectural Drawings & Reference Atlas (18 Sheets)
 
-โมเดลทั้งหมดสร้างจากค่าวัดจริงและจัดทำเป็นแบบสถาปัตยกรรมบอกขนาดละเอียด (ผังพื้น, รูปด้าน 4 ทิศ, รูปตัด และจังหวะหน้าต่าง) พร้อมภาพถ่ายอ้างอิงสาธารณะ (`KartaView CC BY-SA 4.0`) — **เปิดดูครบทั้ง 18 แผ่นและภาพอ้างอิงทั้งหมดได้ที่ [`docs/DRAWINGS_AND_REFERENCES.md`](docs/DRAWINGS_AND_REFERENCES.md)**
+Every major building dimension is documented as measured architectural drawings (floor plans, 4-side elevations, cross-sections, and facade module details) alongside open-licensed **KartaView (`CC BY-SA 4.0`)** reference photos.
 
-| อาคารคณะไอที สจล. — รูปด้านทิศใต้ (`data/it_kmitl/`) | อาคารคณะไอที สจล. — ผังทางเข้าและล็อบบี้ |
+👉 **Browse all 18 drawings and public reference photos in [`docs/DRAWINGS_AND_REFERENCES.md`](docs/DRAWINGS_AND_REFERENCES.md)**
+
+| IT KMITL Building — South Elevation (`data/it_kmitl/`) | IT KMITL Building — Entrance & Lobby Plan |
 | :---: | :---: |
 | [![IT KMITL South Elevation](data/it_kmitl/drawings/02_elevation_south.png)](data/it_kmitl/drawings/02_elevation_south.png) | [![IT KMITL Entrance Plan](data/it_kmitl/drawings/06_entrance_plan.png)](data/it_kmitl/drawings/06_entrance_plan.png) |
 
-| โรงอาหาร `iT FOOD CENTER` — ผังชั้น 1 (72 โต๊ะ, 11 ร้าน) | โรงอาหาร `iT FOOD CENTER` — รูปตัด A–A ผ่านโถงกลาง |
+| `iT FOOD CENTER` — Floor 1 Plan (72 tables, 11 stalls) | `iT FOOD CENTER` — Section A–A through Main Hall |
 | :---: | :---: |
 | [![Canteen Floor 1 Plan](data/it_canteen/drawings/01_plan_floor1.png)](data/it_canteen/drawings/01_plan_floor1.png) | [![Canteen Section A-A](data/it_canteen/drawings/04_section_AA.png)](data/it_canteen/drawings/04_section_AA.png) |
 
-- เอกสารรายสถานที่พร้อมแบบและภาพอ้างอิง: **[อาคารคณะไอที (`data/it_kmitl/README.md`)](data/it_kmitl/README.md)** · **[โรงอาหาร (`data/it_canteen/README.md`)](data/it_canteen/README.md)** · **[โลโก้คณะ 3D (`assets/logos/it_kmitl/README.md`)](assets/logos/it_kmitl/README.md)** · **[สมุดรวมแบบ 18 แผ่น (`docs/DRAWINGS_AND_REFERENCES.md`)](docs/DRAWINGS_AND_REFERENCES.md)**
+- Per-location documentation & drawings: **[IT Building (`data/it_kmitl/README.md`)](data/it_kmitl/README.md)** · **[Canteen (`data/it_canteen/README.md`)](data/it_canteen/README.md)** · **[3D Logo Pack (`assets/logos/it_kmitl/README.md`)](assets/logos/it_kmitl/README.md)** · **[Full 18-Sheet Atlas (`docs/DRAWINGS_AND_REFERENCES.md`)](docs/DRAWINGS_AND_REFERENCES.md)**
 
 ---
 
-## อัลบั้มภาพตัวอย่าง (26 มุม Full HD)
+## 26-View Full HD Showcase
 
-ดูภาพทั้งหมด 26 มุม (กลางวัน, แดดทอง, พระอาทิตย์ตก, กลางคืน, รอบอาคาร 4 ด้าน, มุมสูง, โถงทางเข้า และโรงอาหาร) ได้ที่ [`showcase/`](showcase/README.md) หรือเปิดดูแบบแกลเลอรีออฟไลน์ที่ [`showcase/gallery.html`](showcase/gallery.html)
+Browse all 26 rendered views (day, golden hour, sunset, night, all 4 facades, aerials, lobby interior, and canteen) in [`showcase/`](showcase/README.md) or open the offline gallery at [`showcase/gallery.html`](showcase/gallery.html).
 
 [![Contact Sheet 26 Views](showcase/00_Album_Contact_Sheet.jpg)](showcase/00_Album_Contact_Sheet.jpg)
 
 ---
 
-## โครงสร้างโฟลเดอร์
+## Repository Structure
 
 ```text
 it-kmitl-3d-map/
-├── map                         # CLI กลางตัวเดียว (./map build | check | preview | album | logo | export-web | sync)
-├── web/                        # 🌐 เว็บ Interactive 3D Map Explorer (Next.js + shadcn/ui + React Three Fiber)
+├── map                         # Unified CLI (./map build | check | preview | album | logo | export-web | sync)
+├── web/                        # Interactive 3D Web Explorer (Next.js 16 + shadcn/ui + React Three Fiber)
 ├── models/
-│   ├── kmitl_exterior.blend    # ⭐ ไฟล์โมเดล 3D พร้อมใช้งาน (154 MB, Git LFS, 4 ท้องฟ้า)
-│   ├── cameras.json            # ตารางมุมกล้องมาตรฐาน 16 มุม (สำหรับเชื่อมเอนจินภายนอก)
-│   └── archive/                # โมเดลรุ่นเก่า v1 (Git LFS) + ข้อมูลสำรอง
+│   ├── kmitl_exterior.blend    # Ready-to-use Blender 4.5 scene (154 MB, Git LFS, 4 skies)
+│   ├── cameras.json            # 16 standardized camera presets (Z-up)
+│   └── archive/                # Legacy v1 model (Git LFS)
 ├── src/
-│   ├── kmitl_exterior/         # โค้ด Python (Blender 4.5) สร้างอาคาร โถง โรงอาหาร สภาพแวดล้อม ท้องฟ้า + export_web.py
-│   └── it_kmitl_logo.py        # สคริปต์สร้าง/โหลดโลโก้คณะ IT-KMITL 3D
+│   ├── kmitl_exterior/         # Code-driven Blender Python modules + export_web.py (Draco + WebP GLB)
+│   └── it_kmitl_logo.py        # IT-KMITL 3D logo builder
 ├── data/
-│   ├── it_kmitl/               # ข้อมูลวัดขนาดอาคารและพื้นที่รอบ (JSON, GeoJSON, แบบ 9 แผ่น, ภาพ CC BY-SA)
-│   └── it_canteen/             # ข้อมูลวัดขนาดโรงอาหาร ร้านค้า และแบบ 8 แผ่น
+│   ├── it_kmitl/               # Building & site measurements (JSON, GeoJSON, 9 drawings, CC BY-SA photos)
+│   └── it_canteen/             # Canteen measurements, stall catalog, and 9 drawings
 ├── assets/
-│   ├── branding/               # แบนเนอร์โลโก้คณะและสถาบัน (IT-KMITL-Logo.png)
-│   ├── logos/it_kmitl/         # แพ็ก Asset โลโก้ IT-KMITL (.blend, .glb, SVG, PNG 2048px)
-│   ├── fonts/Kanit/            # ฟอนต์ Kanit (SIL OFL) สำหรับป้ายภาษาไทยในโมเดล
-│   └── cc0/                    # (gitignored) Poly Haven CC0 textures & skies โหลดอัตโนมัติตอน build
-├── showcase/                   # อัลบั้มภาพ 26 มุม (1920×1080) + Contact Sheet + gallery.html
+│   ├── branding/               # Faculty & institute banner (IT-KMITL-Logo.png)
+│   ├── logos/it_kmitl/         # Standalone logo assets (.blend, .glb, SVG, 2048px PNG)
+│   ├── fonts/Kanit/            # Kanit Thai/Latin font (SIL OFL 1.1)
+│   └── cc0/                    # (gitignored) Poly Haven CC0 textures & skies fetched on build
+├── showcase/                   # 26 Full HD renders + Contact Sheet + gallery.html
 ├── docs/
-│   ├── DRAWINGS_AND_REFERENCES.md  # 📐 สมุดรวมแบบสถาปัตยกรรม 18 แผ่นและภาพอ้างอิงสาธารณะ
-│   ├── HANDOFF_AND_TODO.md         # ⭐ คู่มือส่งมอบและรายการงานที่ยังไม่เสร็จ
-│   ├── BUILD_PLAN.md               # แผนงาน กับดักที่เจอ และบันทึกความคืบหน้า
+│   ├── DRAWINGS_AND_REFERENCES.md  # Full 18-sheet architectural drawing & reference photo atlas
+│   ├── HANDOFF_AND_TODO.md         # Remaining accuracy checklist & coordinates
+│   ├── BUILD_PLAN.md               # Architecture, coordinate frame & engineering notes
 │   └── IT_KMITL_LOGO_ASSET_GUIDE.md
-├── VERSION                     # เลขเวอร์ชันปัจจุบัน (SemVer: 0.2.0)
-├── VERSION.md                  # มาตรฐานการควบคุมเวอร์ชันและขั้นตอนออกรุ่น Release
-├── CHANGELOG.md                # บันทึกการเปลี่ยนแปลงแต่ละรุ่น
+├── VERSION                     # Current SemVer release (0.2.0)
+├── VERSION.md                  # Versioning & release workflow specification
+├── CHANGELOG.md                # Release history & Unreleased PR log
 ├── LICENSE                     # MIT License
-├── THIRD_PARTY_NOTICES.md      # เครดิตและสิทธิ์ข้อมูลแผนที่/ฟอนต์/เทกซ์เจอร์ภายนอก
-├── CONTRIBUTING.md             # แนวทางสำหรับผู้ร่วมพัฒนา (3D Blender & Web PR Guide)
-└── AGENTS.md                   # คู่มือปฏิบัติการสำหรับ AI Agent
+├── THIRD_PARTY_NOTICES.md      # OpenStreetMap, Open Buildings, Poly Haven, Kanit & KartaView notices
+├── CONTRIBUTING.md             # Contributor guide (Blender 3D & Next.js Web PR workflow)
+├── README.th.md                # Thai README (ภาษาไทย)
+└── AGENTS.md                   # Operating rules for AI coding agents
 ```
 
 ---
 
-## เริ่มต้นใช้งาน (Quickstart)
+## Quickstart
 
-### 1. Clone พร้อมดึงไฟล์ `.blend` ผ่าน Git LFS
-ไฟล์ `.blend` เก็บผ่าน **Git LFS** หลัง clone ต้องดึงไฟล์จริงก่อนเปิดใน Blender:
+### 1. Clone & Pull `.blend` Files via Git LFS
+Large `.blend` binaries are tracked with **Git LFS**. Pull them before opening in Blender:
 
 ```bash
 git clone https://github.com/Jesselpetry/it-kmitl-3d-map.git
@@ -110,73 +116,67 @@ git lfs install
 git lfs pull
 ```
 
-### 2. เปิดดูใน Blender 4.5.3 LTS
-1. เปิด [`models/kmitl_exterior.blend`](models/kmitl_exterior.blend)
-2. เลือกช่วงเวลาจากช่อง **Scene** มุมขวาบน: `KMITL 1 Day` / `KMITL 2 Gold` / `KMITL 3 Sunset` / `KMITL 4 Night`
-3. กด **`Z` → Rendered** (ครั้งแรกรอ compile shader ราว 1 นาที)
-4. เปลี่ยนมุมกล้องจากคอลเลกชัน `Cameras` หรือกด **`Shift + ~`** เพื่อเดินสำรวจด้วย `W A S D`
+### 2. Open in Blender 4.5.3 LTS
+1. Open [`models/kmitl_exterior.blend`](models/kmitl_exterior.blend)
+2. Switch lighting moods from the top-right **Scene** selector: `KMITL 1 Day` / `KMITL 2 Gold` / `KMITL 3 Sunset` / `KMITL 4 Night`
+3. Press **`Z` → Rendered** (initial shader compilation takes ~1 minute)
+4. Switch viewpoints from the `Cameras` collection or press **`Shift + ~`** to fly/walk with `W A S D`
 
-### 3. แก้โค้ด/ข้อมูล แล้ว Build ใหม่ใน ~10 วินาที
+### 3. Rebuild & Export from Code (~10s)
 
 ```bash
-./map build                     # สร้าง models/kmitl_exterior.blend + models/cameras.json ใหม่ (โหลด CC0 อัตโนมัติ)
-./map check                     # ตรวจคุณภาพไฟล์อัตโนมัติ (ต้องจบด้วย RESULT 0 problems)
-./map preview "--sky day --w 1280" frontLawn canteenPlaza   # เรนเดอร์ทดสอบเร็วโดยไม่ทับไฟล์จริง
-./map album                     # เรนเดอร์อัลบั้มภาพ 26 มุมเข้า showcase/
-./map export-web                # แปลงโมเดลเป็น Web GLB (~8.3 MB, Draco + WebP) เข้า web/public/models/
+./map build                     # Rebuild models/kmitl_exterior.blend & models/cameras.json (auto-fetches CC0 assets)
+./map check                     # Automated QA check (must finish with RESULT 0 problems)
+./map preview "--sky day --w 1280" frontLawn canteenPlaza   # Fast preview render without overwriting the main file
+./map album                     # Render the 26-shot showcase album into showcase/
+./map export-web                # Export Draco + WebP web GLB (~8.3 MB) & Y-up cameras into web/
 ```
 
-### 4. เปิดเล่นบนเว็บ (Interactive 3D Web Explorer ใน `web/`)
+### 4. Run the Interactive 3D Web Explorer (`web/`)
 
 - **Live Demo:** **[https://it3d.chatan.in.th](https://it3d.chatan.in.th)**
 
-> **หมายเหตุ (Work in Progress):** เว็บสำรวจ 3 มิติและโมเดลชุดนี้เป็นเวอร์ชันทดสอบที่ยังอยู่ระหว่างพัฒนา รายละเอียดบางจุดอาจยังไม่สมบูรณ์หรืออาจแตกต่างจากสถานที่จริง
-
-เว็บแอป **Next.js + Tailwind CSS + shadcn/ui + React Three Fiber** สำหรับเปิดสำรวจคณะไอทีแบบ Interactive บนเบราว์เซอร์ (หมุนดูแผนที่, กดบินไปยัง 16 จุดจาก Sidebar, สลับเวลา 4 ช่วง `Day / Gold / Sunset / Night`, ตั้งค่ากราฟิกได้ตั้งแต่ `Low` ถึง `Ultra 2K` พร้อมแถบวัด FPS สด และกด **"ลงไปเดินเล่น"** ด้วย `WASD` + ลากเมาส์)
+> **Work in Progress:** Both the 3D campus model and web explorer are under active development; some interior details, canteen shop names, and surfaces are still being refined.
 
 ```bash
-./map export-web                # สร้าง web/public/models/kmitl_web.glb (ถ้ายังไม่มีหรือหลังแก้โมเดล)
 cd web
 pnpm install
-pnpm dev                        # เปิดดูที่ http://localhost:3000
+pnpm dev                        # Open http://localhost:3000
 ```
 
-> **Deploy Open Source (Vercel):** ชี้ **Root Directory** ไปที่ `web` ก็สามารถ Deploy เป็นลิงก์สาธารณะเพื่อแปะไว้ที่คำอธิบายของ Repo ได้ทันที
+> **Deploy on Vercel:** Import this repository and set **Root Directory** to `web`.
 
----
-
-## การนำไปใช้งานในโปรเจกต์ Blender / เอนจิน 3D ภายนอก
-
-โมเดลใน `models/kmitl_exterior.blend` ออกแบบให้มีคอลเลกชันบนสุดชื่อ `kmitl_exterior`, ตารางมุมกล้องมาตรฐาน 16 มุมใน `models/cameras.json` และ World ที่มี custom property `mood` (`day`, `gold`, `sunset`, `night`) เพื่อให้โปรเจกต์ Blender, เกม หรือเอนจินภายนอก append ไปใช้งานต่อได้ทันที
+### 5. Append into External Blender / 3D Projects
+`models/kmitl_exterior.blend` exposes a single top-level collection named `kmitl_exterior`, 16 standardized presets in `models/cameras.json`, and World custom properties (`mood`: `day` | `gold` | `sunset` | `night`) for clean appending into external Blender, animation, or game pipelines:
 
 ```bash
-# ซิงก์ไฟล์ .blend + มุมกล้องไปยังโฟลเดอร์โปรเจกต์ภายนอกที่ต้องการ
 ./map sync <target-project-dir>
 ```
 
 ---
 
-## งานที่ยังทำไม่เสร็จ & แผนพัฒนาต่อ
+## Contributing & Versioning
 
-โมเดลรุ่นปัจจุบันใช้งานได้เต็มรูปแบบแล้ว แต่ยังมีงานเก็บรายละเอียดภาพและข้อมูลบางส่วนที่ยังไม่มีภาพถ่ายจริง (เช่น ชื่อร้านในโรงอาหาร, ฟ้ากลางวัน, พุ่มไม้/ต้นไม้บางจุด, เพดานโถง 0.16 ม., ผิวห่าง < 3 ซม. และตรวจ Cycles รอบสุดท้าย)
+Pull requests, bug reports, and on-site campus measurements/photos are welcome!
 
-- รายการงานที่เหลือทั้งหมดพร้อมพิกัดและเลขบรรทัด: **[docs/HANDOFF_AND_TODO.md](docs/HANDOFF_AND_TODO.md#ยังไม่เสร็จ)**
-- แนวทางการร่วมพัฒนา (PR, การแก้ข้อมูล, กติกาสิทธิ์ภาพ): **[CONTRIBUTING.md](CONTRIBUTING.md)**
+- **Contributor Guide (3D & Web):** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Versioning & Release Control:** [VERSION.md](VERSION.md) · [CHANGELOG.md](CHANGELOG.md)
+- **Open Accuracy & Modelling TODOs:** [docs/HANDOFF_AND_TODO.md](docs/HANDOFF_AND_TODO.md)
 
 ---
 
-## เครดิตและสิทธิ์ใช้งาน (License & Attributions)
+## License & Attributions
 
-- **โค้ดและสคริปต์ในโปรเจกต์นี้ (`src/`, `web/`, `map`):** เปิดเป็น Open Source ภายใต้ **[MIT License](LICENSE)**
-- **รายละเอียดสิทธิ์ข้อมูลภายนอกและข้อจำกัดเครื่องหมายการค้า:** ดูฉบับเต็มที่ **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**
+- **Original code, scripts, web app & architectural drawings (`src/`, `web/`, `map`, `drawings/01–08`):** Licensed under the **[MIT License](LICENSE)**.
+- **Full third-party licenses & institutional trademark notice:** See **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**.
 
-เมื่อนำภาพ วิดีโอ หรือเว็บที่เห็นเมืองรอบข้างไปเผยแพร่สาธารณะ **ต้องใส่เครดิตนี้:**
+When publishing renders, videos, or web deployments showing the surrounding campus/city context, **include these required attributions:**
 
 - `© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright`
 - `Building heights: Google Open Buildings 2.5D Temporal Dataset, CC BY 4.0`
 
-**ทรัพยากรอื่นที่ใช้ในโปรเจกต์:**
+**Additional open resources used:**
 - **Textures & Skies:** Poly Haven (CC0 1.0)
-- **Thai Font:** Kanit (SIL Open Font License 1.1)
-- **Reference Photos (`data/it_kmitl/photos/`):** KartaView (CC BY-SA 4.0) — ดูรายละเอียดที่ [`data/it_kmitl/SOURCES.md`](data/it_kmitl/SOURCES.md)
-- **Private References:** ภาพทัวร์ 360 ของคณะและภาพดาวเทียม Esri ถูกกันออกจาก git ด้วย `.gitignore` (`private/`) ห้ามอัปโหลดขึ้น repository
+- **Thai/Latin Font:** Kanit (SIL Open Font License 1.1)
+- **Public Reference Photos (`data/it_kmitl/photos/`):** KartaView (`CC BY-SA 4.0`) — see [`data/it_kmitl/SOURCES.md`](data/it_kmitl/SOURCES.md)
+- **Private References:** Copyrighted 360° tour imagery and Esri satellite captures are excluded via `.gitignore` (`private/`) and never uploaded to this repository.
