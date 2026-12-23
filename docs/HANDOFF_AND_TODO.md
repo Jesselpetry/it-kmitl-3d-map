@@ -87,6 +87,7 @@ git lfs pull
 - **รอบอาคาร:** ถนน รั้ว ป้าย รถ ต้นไม้ น้ำพุ อาคารในสถาบัน และเมืองรัศมี 1.7 กม.
 - **ท้องฟ้า 4 แบบ:** แต่ละแบบมีดวงอาทิตย์ หมอก และ exposure ของตัวเอง
 - **เอนจิน:** ใช้ได้ทั้งแบบ vivid และ toon ผ่าน `./studio bg` ชื่อมุมกล้องเดิมใช้ได้ครบ
+- **เว็บ 3D Explorer (`web/`):** เพิ่มสคริปต์ [`src/kmitl_exterior/export_web.py`](../src/kmitl_exterior/export_web.py) (`./map export-web`) แปลง `.blend` → `web/public/models/kmitl_web.glb` (~8.3 MB, Draco + WebP, 247 materials ครบทุกสี) พร้อมเว็บ Next.js + shadcn/ui + React Three Fiber (ธีมขาวคลีน, Padded Left Sidebar 16 จุด, สลับ 4 ช่วงเวลา และโหมดเดินเล่น `WASD` + BVH collision)
 
 ตัวตรวจไฟล์รุ่นนี้ได้ 0 ปัญหา: 1,260 object, 806,801 face, 252 วัสดุ, ไฟ 78 ดวง ภาพ 26 ไฟล์ pack ครบ และไม่มีผิวซ้อนระนาบเดียวกัน
 

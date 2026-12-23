@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ============================================================================
+ * IT KMITL 3D Map — Design Tokens (Layered Primitive -> Semantic Architecture)
+ * Follows design-guides: guide-01, guide-02, guide-04, guide-16, Tailwind v4
+ * ============================================================================ */
+
+:root {
+  /* Layer 1: Primitives (oklch) — NEVER referenced directly in JSX */
+  --neutral-0: oklch(1 0 0);
+  --neutral-50: oklch(0.985 0.002 250);
+  --neutral-100: oklch(0.962 0.004 250);
+  --neutral-200: oklch(0.908 0.007 250);
+  --neutral-300: oklch(0.842 0.01 250);
+  --neutral-500: oklch(0.515 0.014 250);
+  --neutral-600: oklch(0.415 0.016 250);
+  --neutral-900: oklch(0.205 0.018 255);
+
+  /* Brand Blue matched to official IT KMITL logo (#2255A4) */
+  --brand-50: oklch(0.962 0.018 255);
+  --brand-100: oklch(0.918 0.038 255);
+  --brand-200: oklch(0.838 0.068 255);
+  --brand-600: oklch(0.455 0.135 256);
+  --brand-700: oklch(0.395 0.135 256);
+
+  /* Semantic Status Primitives */
+  --success-50: oklch(0.965 0.025 155);
+  --success-700: oklch(0.43 0.115 155);
+  --danger-600: oklch(0.54 0.195 27);
+
+  /* Layer 2: Semantic Tokens — used by all UI components */
+  --background: var(--neutral-50);
+  --foreground: var(--neutral-900);
+  --foreground-secondary: var(--neutral-600);
+  --surface: var(--neutral-0);
+  --surface-subtle: var(--neutral-50);
+  --surface-hover: var(--neutral-100);
+
+  --card: var(--neutral-0);
+  --card-foreground: var(--neutral-900);
+  --popover: var(--neutral-0);
+  --popover-foreground: var(--neutral-900);
+
+  --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
+  --primary-foreground: var(--neutral-0);
+
+  --secondary: var(--neutral-100);
+  --secondary-foreground: var(--neutral-900);
+  --muted: var(--neutral-50);
+  --muted-foreground: var(--neutral-500);
+
+  --accent: var(--brand-50);
+  --accent-border: var(--brand-200);
+  --accent-foreground: var(--brand-700);
+
+  --success: var(--success-50);
+  --success-foreground: var(--success-700);
+  --destructive: var(--danger-600);
+  --destructive-foreground: var(--neutral-0);
+
+  --border: var(--neutral-200);
+  --border-subtle: var(--neutral-100);
+  --border-strong: var(--neutral-300);
+  --input: var(--neutral-200);
+  --ring: var(--brand-600);
+
+  /* Unified Radius & Minimal Semi-Flat Elevation (no heavy drop shadows) */
+  --radius: 0.75rem;
+  --shadow-panel: 0 1px 2px oklch(0.2 0.02 255 / 0.06);
+  --shadow-overlay: 0 8px 24px oklch(0.2 0.02 255 / 0.1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-hover: var(--surface-hover);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-border: var(--accent-border);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+
+  --shadow-panel: var(--shadow-panel);
+  --shadow-overlay: var(--shadow-overlay);
+
+  /* Pair Latin first, Thai second (guide-04) */
+  --font-sans: var(--font-plus-jakarta), var(--font-kanit), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

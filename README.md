@@ -41,13 +41,14 @@
 
 ```text
 it-kmitl-3d-map/
-├── map                         # CLI กลางตัวเดียว (./map build | check | preview | album | logo | sync)
+├── map                         # CLI กลางตัวเดียว (./map build | check | preview | album | logo | export-web | sync)
+├── web/                        # 🌐 เว็บ Interactive 3D Map Explorer (Next.js + shadcn/ui + React Three Fiber)
 ├── models/
-│   ├── kmitl_exterior.blend    # ⭐ ไฟล์โมเดล 3D พร้อมใช้งาน (161 MB, Git LFS, 4 ท้องฟ้า)
+│   ├── kmitl_exterior.blend    # ⭐ ไฟล์โมเดล 3D พร้อมใช้งาน (154 MB, Git LFS, 4 ท้องฟ้า)
 │   ├── cameras.json            # ตารางมุมกล้องมาตรฐาน 16 มุม (สำหรับเชื่อมเอนจินภายนอก)
 │   └── archive/                # โมเดลรุ่นเก่า v1 (Git LFS) + ข้อมูลสำรอง
 ├── src/
-│   ├── kmitl_exterior/         # โค้ด Python (Blender 4.5) สร้างอาคาร โถง โรงอาหาร สภาพแวดล้อม ท้องฟ้า
+│   ├── kmitl_exterior/         # โค้ด Python (Blender 4.5) สร้างอาคาร โถง โรงอาหาร สภาพแวดล้อม ท้องฟ้า + export_web.py
 │   └── it_kmitl_logo.py        # สคริปต์สร้าง/โหลดโลโก้คณะ IT-KMITL 3D
 ├── data/
 │   ├── it_kmitl/               # ข้อมูลวัดขนาดอาคารและพื้นที่รอบ (JSON, GeoJSON, แบบ 9 แผ่น, ภาพ CC BY-SA)
@@ -93,7 +94,23 @@ git lfs pull
 ./map check                     # ตรวจคุณภาพไฟล์อัตโนมัติ (ต้องจบด้วย RESULT 0 problems)
 ./map preview "--sky day --w 1280" frontLawn canteenPlaza   # เรนเดอร์ทดสอบเร็วโดยไม่ทับไฟล์จริง
 ./map album                     # เรนเดอร์อัลบั้มภาพ 26 มุมเข้า showcase/
+./map export-web                # แปลงโมเดลเป็น Web GLB (~8.3 MB, Draco + WebP) เข้า web/public/models/
 ```
+
+### 4. เปิดเล่นบนเว็บ (Interactive 3D Web Explorer ใน `web/`)
+
+> **หมายเหตุ (Work in Progress):** เว็บสำรวจ 3 มิติและโมเดลชุดนี้เป็นเวอร์ชันทดสอบที่ยังอยู่ระหว่างพัฒนา รายละเอียดบางจุดอาจยังไม่สมบูรณ์หรืออาจแตกต่างจากสถานที่จริง
+
+เว็บแอป **Next.js + Tailwind CSS + shadcn/ui + React Three Fiber** สำหรับเปิดสำรวจคณะไอทีแบบ Interactive บนเบราว์เซอร์ (หมุนดูแผนที่, กดบินไปยัง 16 จุดจาก Sidebar, สลับเวลา 4 ช่วง `Day / Gold / Sunset / Night`, ตั้งค่ากราฟิกได้ตั้งแต่ `Low` ถึง `Ultra 2K` พร้อมแถบวัด FPS สด และกด **"ลงไปเดินเล่น"** ด้วย `WASD` + ลากเมาส์)
+
+```bash
+./map export-web                # สร้าง web/public/models/kmitl_web.glb (ถ้ายังไม่มีหรือหลังแก้โมเดล)
+cd web
+pnpm install
+pnpm dev                        # เปิดดูที่ http://localhost:3000
+```
+
+> **Deploy Open Source (Vercel):** ชี้ **Root Directory** ไปที่ `web` ก็สามารถ Deploy เป็นลิงก์สาธารณะเพื่อแปะไว้ที่คำอธิบายของ Repo ได้ทันที
 
 ---
 

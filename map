@@ -16,6 +16,7 @@ Usage:
   ./map preview "<opts>" <cams...>             Fast partial preview render (wraps src/kmitl_exterior/preview.sh)
   ./map album [--width 1920] [--samples 24]    Render the 26-shot showcase photo album into showcase/
   ./map logo                                   Rebuild IT-KMITL 3D logo assets (assets/logos/it_kmitl/)
+  ./map export-web [opts]                      Export lightweight web GLB (Draco + WebP) & Y-up cameras to web/
   ./map sync <target-ai-video-generator-dir>   Copy models/kmitl_exterior.blend & cameras into an engine repo
   ./map help                                   Show this help message
 
@@ -47,6 +48,9 @@ case "$cmd" in
     ;;
   logo)
     exec bash "$BL" -b --python-exit-code 1 -P "$ROOT/src/it_kmitl_logo.py" -- --build-all "$@"
+    ;;
+  export-web)
+    exec bash "$BL" -b "$MODEL" --python-exit-code 1 -P "$SRC/export_web.py" -- "$@"
     ;;
   sync)
     if [ -n "${1:-}" ]; then
