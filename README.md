@@ -97,16 +97,16 @@ git lfs pull
 
 ---
 
-## การเชื่อมต่อเข้ากับ `ai-video-generator` (และโปรเจกต์ละคร AI อื่นๆ)
+## การเชื่อมต่อเข้ากับ `Chatan Video Engine` (และโปรเจกต์ละคร AI อื่นๆ)
 
 โมเดลใน `models/kmitl_exterior.blend` ออกแบบให้มีคอลเลกชันบนสุดชื่อ `kmitl_exterior` และ World ที่มี custom property `mood` (`day`, `gold`, `sunset`, `night`) เพื่อให้เอนจินภายนอก append ไปใช้ได้ทันที
 
 ```bash
-# ซิงก์โมเดล + มุมกล้องไปยัง repo ai-video-generator ที่อยู่โฟลเดอร์ข้างๆ
-./map sync ../ai-video-generator
+# ซิงก์โมเดล + มุมกล้องไปยัง repo Chatan Video Engine ที่อยู่โฟลเดอร์ข้างๆ
+./map sync ../chatan-video-engine
 ```
 
-หรือจากฝั่ง `ai-video-generator` สามารถรัน `./studio sync-kmitl` (หรือ `./studio build-kmitl`) ได้เช่นกัน
+หรือจากฝั่ง `Chatan Video Engine` (`chatan-video-engine`) สามารถรัน `./studio sync-kmitl` (หรือ `./studio build-kmitl`) ได้เช่นกัน และเปิดทั้ง 2 repo พร้อมกันได้ผ่าน `chatan-studio.code-workspace`
 
 ---
 

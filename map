@@ -49,14 +49,25 @@ case "$cmd" in
     exec bash "$BL" -b --python-exit-code 1 -P "$ROOT/src/it_kmitl_logo.py" -- --build-all "$@"
     ;;
   sync)
-    target="${1:-$ROOT/../ai-video-generator}"
+    if [ -n "${1:-}" ]; then
+      target="$1"
+    elif [ -d "$ROOT/../chatan-video-engine" ]; then
+      target="$ROOT/../chatan-video-engine"
+    else
+      target="$ROOT/../ai-video-generator"
+    fi
     if [ ! -d "$target" ]; then
       echo "Target directory not found: $target" >&2
       exit 1
     fi
-    mkdir -p "$target/shared/blender/models"
-    cp "$MODEL" "$target/shared/blender/models/kmitl_exterior.blend"
-    python3 - "$ROOT/models/cameras.json" "$target/shared/blender/models/v1_cameras.json" <<'PY'
+    if [ -d "$target/engine/shared" ]; then
+      models_dir="$target/engine/shared/blender/models"
+    else
+      models_dir="$target/shared/blender/models"
+    fi
+    mkdir -p "$models_dir"
+    cp "$MODEL" "$models_dir/kmitl_exterior.blend"
+    python3 - "$ROOT/models/cameras.json" "$models_dir/v1_cameras.json" <<'PY'
 import json, os, sys
 src_p, dst_p = sys.argv[1], sys.argv[2]
 src = json.load(open(src_p, encoding='utf-8'))
