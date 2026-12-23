@@ -8,6 +8,29 @@
 
 ภาพนี้เรนเดอร์จากโมเดลทั้งหมด ไม่ใช่ภาพถ่าย
 
+## แบบสถาปัตยกรรมโรงอาหาร (8 แผ่น)
+
+> ดูแบบรวมทุกสถานที่พร้อมภาพอ้างอิงทั้งหมดได้ที่ [docs/DRAWINGS_AND_REFERENCES.md](../../docs/DRAWINGS_AND_REFERENCES.md) · สัญลักษณ์เส้นในแบบ: **ทึบดำ** = วัดได้ (`measured`), **ประส้ม** = ประมาณ (`estimated`), **จุดม่วง** = เดา (`guess`)
+
+### ผังพื้นและรูปตัด (Plans & Section)
+
+![ผังชั้น 1 โรงอาหาร iT FOOD CENTER](drawings/01_plan_floor1.png)
+![รูปตัด A-A ผ่านโถงกลาง](drawings/04_section_AA.png)
+
+| ผังชั้น 2 (`02_plan_floor2.png`) | ผังหลังคาและแผงโซลาร์ (`03_plan_roof.png`) |
+| :---: | :---: |
+| [![Floor 2 Plan](drawings/02_plan_floor2.png)](drawings/02_plan_floor2.png) | [![Roof Plan](drawings/03_plan_roof.png)](drawings/03_plan_roof.png) |
+
+### รูปด้านทั้ง 4 ทิศ (Elevations)
+
+| รูปด้านตะวันตก (`05_elevation_west.png`) | รูปด้านใต้ (`06_elevation_south.png`) |
+| :---: | :---: |
+| [![West Elevation](drawings/05_elevation_west.png)](drawings/05_elevation_west.png) | [![South Elevation](drawings/06_elevation_south.png)](drawings/06_elevation_south.png) |
+
+| รูปด้านเหนือ (`07_elevation_north.png`) | รูปด้านตะวันออก (`08_elevation_east.png`) |
+| :---: | :---: |
+| [![North Elevation](drawings/07_elevation_north.png)](drawings/07_elevation_north.png) | [![East Elevation](drawings/08_elevation_east.png)](drawings/08_elevation_east.png) |
+
 ## เปิดดูก่อน
 
 1. [drawings/](drawings/) แบบบอกขนาด 8 แผ่น: [ผังชั้น 1](drawings/01_plan_floor1.png), [ผังชั้น 2](drawings/02_plan_floor2.png), [ผังหลังคา](drawings/03_plan_roof.png), [รูปตัดผ่านโถง](drawings/04_section_AA.png), รูปด้าน[ตะวันตก](drawings/05_elevation_west.png) [ใต้](drawings/06_elevation_south.png) [เหนือ](drawings/07_elevation_north.png) [ตะวันออก](drawings/08_elevation_east.png)

@@ -6,6 +6,41 @@
 
 ![ภาพรวมบล็อกเอาต์จากค่าวัด](drawings/09_overview.jpg)
 
+## แบบสถาปัตยกรรมที่วัดขนาดจริง (8 แผ่น)
+
+> ดูแบบรวมทุกสถานที่และภาพอ้างอิงทั้งหมดได้ในหน้าเดียวที่ [docs/DRAWINGS_AND_REFERENCES.md](../../docs/DRAWINGS_AND_REFERENCES.md)
+
+### รูปด้านทั้ง 4 ทิศ (Elevations)
+
+![รูปด้านใต้ (South Elevation)](drawings/02_elevation_south.png)
+![รูปด้านเหนือ (North Elevation)](drawings/03_elevation_north.png)
+
+| รูปด้านตะวันออก (`04_elevation_east.png`) | รูปด้านตะวันตก (`05_elevation_west.png`) |
+| :---: | :---: |
+| [![East Elevation](drawings/04_elevation_east.png)](drawings/04_elevation_east.png) | [![West Elevation](drawings/05_elevation_west.png)](drawings/05_elevation_west.png) |
+
+### ผังพื้น ทางเข้า และโมดูลหน้าต่าง (Plans & Details)
+
+![ผังทางเข้าหลัก ล็อบบี้ และสระน้ำพุ](drawings/06_entrance_plan.png)
+
+| ผังหลังคา (`01_roof_plan.png`) | ผังชั้นจอดรถและกริดเสา (`08_parking_level_grid.png`) |
+| :---: | :---: |
+| [![Roof Plan](drawings/01_roof_plan.png)](drawings/01_roof_plan.png) | [![Parking Level Grid](drawings/08_parking_level_grid.png)](drawings/08_parking_level_grid.png) |
+
+![จังหวะโมดูลหน้าต่างและผนัง](drawings/07_facade_modules.png)
+
+## ภาพถ่ายอ้างอิงสาธารณะ (KartaView · CC BY-SA 4.0)
+
+> `Photos © KartaView contributors, CC BY-SA 4.0. Lens distortion removed, some straightened to the wall plane.`
+
+| ทิศ / กล้อง | ภาพแก้เลนส์ (`photos/matched/`) | ภาพดัดตรงระนาบผนัง (`photos/elevations/`) |
+| :--- | :---: | :---: |
+| **ตะวันออก (`CAM_SE`)** | [![CAM_SE](photos/matched/kartaview_2464553289_undistorted.jpg)](photos/matched/kartaview_2464553289_undistorted.jpg) | [![East](photos/elevations/east_kartaview_2464553289.jpg)](photos/elevations/east_kartaview_2464553289.jpg) |
+| **ใต้ 1 (`CAM_S1`)** | [![CAM_S1](photos/matched/kartaview_2480886105_undistorted.jpg)](photos/matched/kartaview_2480886105_undistorted.jpg) | [![South 1](photos/elevations/south_kartaview_2480886105.jpg)](photos/elevations/south_kartaview_2480886105.jpg) |
+| **ใต้ 2 (`CAM_S2`)** | [![CAM_S2](photos/matched/kartaview_2464553401_undistorted.jpg)](photos/matched/kartaview_2464553401_undistorted.jpg) | [![South 2](photos/elevations/south_kartaview_2464553401.jpg)](photos/elevations/south_kartaview_2464553401.jpg) |
+| **เหนือ 1 (`CAM_N1`)** | [![CAM_N1](photos/matched/kartaview_2573329417_undistorted.jpg)](photos/matched/kartaview_2573329417_undistorted.jpg) | [![North 1](photos/elevations/north_kartaview_2573329417.jpg)](photos/elevations/north_kartaview_2573329417.jpg) |
+| **เหนือ 2 (`CAM_N2`)** | [![CAM_N2](photos/matched/kartaview_2627171228_undistorted.jpg)](photos/matched/kartaview_2627171228_undistorted.jpg) | [![North 2](photos/elevations/north_kartaview_2627171228.jpg)](photos/elevations/north_kartaview_2627171228.jpg) |
+
 ## เปิดดูก่อน
 
 1. [ภาพจริง เทียบโมเดลเก่า เทียบค่าวัด](private/compare_photo_current_measured.jpg) 6 มุม จากกล้องเดียวกัน ช่องที่เขียนว่า "โมเดลปัจจุบัน" ในภาพคือโมเดลเก่า

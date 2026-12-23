@@ -36,6 +36,22 @@
 
 ---
 
+## แบบสถาปัตยกรรมที่วัดขนาดจริง & ภาพอ้างอิง (Architectural Drawings · 18 แผ่น)
+
+โมเดลทั้งหมดสร้างจากค่าวัดจริงและจัดทำเป็นแบบสถาปัตยกรรมบอกขนาดละเอียด (ผังพื้น, รูปด้าน 4 ทิศ, รูปตัด และจังหวะหน้าต่าง) พร้อมภาพถ่ายอ้างอิงสาธารณะ (`KartaView CC BY-SA 4.0`) — **เปิดดูครบทั้ง 18 แผ่นและภาพอ้างอิงทั้งหมดได้ที่ [`docs/DRAWINGS_AND_REFERENCES.md`](docs/DRAWINGS_AND_REFERENCES.md)**
+
+| อาคารคณะไอที สจล. — รูปด้านทิศใต้ (`data/it_kmitl/`) | อาคารคณะไอที สจล. — ผังทางเข้าและล็อบบี้ |
+| :---: | :---: |
+| [![IT KMITL South Elevation](data/it_kmitl/drawings/02_elevation_south.png)](data/it_kmitl/drawings/02_elevation_south.png) | [![IT KMITL Entrance Plan](data/it_kmitl/drawings/06_entrance_plan.png)](data/it_kmitl/drawings/06_entrance_plan.png) |
+
+| โรงอาหาร `iT FOOD CENTER` — ผังชั้น 1 (72 โต๊ะ, 11 ร้าน) | โรงอาหาร `iT FOOD CENTER` — รูปตัด A–A ผ่านโถงกลาง |
+| :---: | :---: |
+| [![Canteen Floor 1 Plan](data/it_canteen/drawings/01_plan_floor1.png)](data/it_canteen/drawings/01_plan_floor1.png) | [![Canteen Section A-A](data/it_canteen/drawings/04_section_AA.png)](data/it_canteen/drawings/04_section_AA.png) |
+
+- เอกสารรายสถานที่พร้อมแบบและภาพอ้างอิง: **[อาคารคณะไอที (`data/it_kmitl/README.md`)](data/it_kmitl/README.md)** · **[โรงอาหาร (`data/it_canteen/README.md`)](data/it_canteen/README.md)** · **[โลโก้คณะ 3D (`assets/logos/it_kmitl/README.md`)](assets/logos/it_kmitl/README.md)** · **[สมุดรวมแบบ 18 แผ่น (`docs/DRAWINGS_AND_REFERENCES.md`)](docs/DRAWINGS_AND_REFERENCES.md)**
+
+---
+
 ## อัลบั้มภาพตัวอย่าง (26 มุม Full HD)
 
 ดูภาพทั้งหมด 26 มุม (กลางวัน, แดดทอง, พระอาทิตย์ตก, กลางคืน, รอบอาคาร 4 ด้าน, มุมสูง, โถงทางเข้า และโรงอาหาร) ได้ที่ [`showcase/`](showcase/README.md) หรือเปิดดูแบบแกลเลอรีออฟไลน์ที่ [`showcase/gallery.html`](showcase/gallery.html)
@@ -67,8 +83,9 @@ it-kmitl-3d-map/
 │   └── cc0/                    # (gitignored) Poly Haven CC0 textures & skies โหลดอัตโนมัติตอน build
 ├── showcase/                   # อัลบั้มภาพ 26 มุม (1920×1080) + Contact Sheet + gallery.html
 ├── docs/
-│   ├── HANDOFF_AND_TODO.md     # ⭐ คู่มือส่งมอบและรายการงานที่ยังไม่เสร็จ
-│   ├── BUILD_PLAN.md           # แผนงาน กับดักที่เจอ และบันทึกความคืบหน้า
+│   ├── DRAWINGS_AND_REFERENCES.md  # 📐 สมุดรวมแบบสถาปัตยกรรม 18 แผ่นและภาพอ้างอิงสาธารณะ
+│   ├── HANDOFF_AND_TODO.md         # ⭐ คู่มือส่งมอบและรายการงานที่ยังไม่เสร็จ
+│   ├── BUILD_PLAN.md               # แผนงาน กับดักที่เจอ และบันทึกความคืบหน้า
 │   └── IT_KMITL_LOGO_ASSET_GUIDE.md
 ├── VERSION                     # เลขเวอร์ชันปัจจุบัน (SemVer: 0.2.0)
 ├── VERSION.md                  # มาตรฐานการควบคุมเวอร์ชันและขั้นตอนออกรุ่น Release
