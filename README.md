@@ -106,7 +106,7 @@ git lfs pull
 ./map sync ../chatan-video-engine
 ```
 
-หรือจากฝั่ง `Chatan Video Engine` (`chatan-video-engine`) สามารถรัน `./studio sync-kmitl` (หรือ `./studio build-kmitl`) ได้เช่นกัน และเปิดทั้ง 2 repo พร้อมกันได้ผ่าน `chatan-studio.code-workspace`
+หรือจากฝั่ง `Chatan Video Engine` (`chatan-video-engine`) สามารถรัน `./studio sync-kmitl` (หรือ `./studio build-kmitl`) ได้เช่นกัน และเปิดทั้ง 2 repo พร้อมกันได้ผ่าน `chatan_video_engine.code-workspace`
 
 ---
 
